@@ -1,0 +1,146 @@
+[
+  {
+    "name": "dag-1ch-10ms",
+    "events": 300,
+    "parameters": {
+      "channels": 1,
+      "seconds": 0.1,
+      "preload_seconds": 0,
+      "block_frames": 480,
+      "kind": "positive",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 1617,
+    "contributor_references": 3783,
+    "nonchronological_order": true
+  },
+  {
+    "name": "dag-2ch-10ms",
+    "events": 600,
+    "parameters": {
+      "channels": 2,
+      "seconds": 0.1,
+      "preload_seconds": 0,
+      "block_frames": 480,
+      "kind": "positive",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 6364,
+    "contributor_references": 14605,
+    "nonchronological_order": true
+  },
+  {
+    "name": "dag-4ch-10ms",
+    "events": 1200,
+    "parameters": {
+      "channels": 4,
+      "seconds": 0.1,
+      "preload_seconds": 0,
+      "block_frames": 480,
+      "kind": "positive",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 25248,
+    "contributor_references": 57366,
+    "nonchronological_order": true
+  },
+  {
+    "name": "dag-one-frame",
+    "events": 82,
+    "parameters": {
+      "channels": 1,
+      "seconds": 0.03,
+      "preload_seconds": 0,
+      "block_frames": 1,
+      "kind": "positive",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 56376,
+    "contributor_references": 100104,
+    "nonchronological_order": true
+  },
+  {
+    "name": "dag-history",
+    "events": 155,
+    "parameters": {
+      "channels": 1,
+      "seconds": 0.05,
+      "preload_seconds": 3,
+      "block_frames": 480,
+      "kind": "positive",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 34621,
+    "contributor_references": 36954,
+    "nonchronological_order": true
+  },
+  {
+    "name": "dag-silence-one-frame",
+    "events": 82,
+    "parameters": {
+      "channels": 1,
+      "seconds": 0.03,
+      "preload_seconds": 0,
+      "block_frames": 1,
+      "kind": "silence",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 43320,
+    "contributor_references": 67272,
+    "nonchronological_order": true
+  },
+  {
+    "name": "dag-lagged",
+    "events": 600,
+    "parameters": {
+      "channels": 2,
+      "seconds": 0.1,
+      "preload_seconds": 0,
+      "block_frames": 480,
+      "kind": "lagged",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 5214,
+    "contributor_references": 12339,
+    "nonchronological_order": true
+  },
+  {
+    "name": "dag-reset-epoch",
+    "events": 311,
+    "parameters": {
+      "channels": 1,
+      "seconds": 0.1,
+      "preload_seconds": 0,
+      "block_frames": 240,
+      "kind": "reset",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 1493,
+    "contributor_references": 2956,
+    "nonchronological_order": true
+  },
+  {
+    "name": "dag-irregular",
+    "events": 300,
+    "parameters": {
+      "channels": 1,
+      "seconds": 0.1,
+      "preload_seconds": 0,
+      "block_frames": 480,
+      "kind": "irregular",
+      "uid_permutation_multiplier": "210306068529402873157832282158608330339",
+      "uid_permutation_offset": 17
+    },
+    "aggregate_references": 3057,
+    "contributor_references": 6472,
+    "nonchronological_order": true
+  }
+]

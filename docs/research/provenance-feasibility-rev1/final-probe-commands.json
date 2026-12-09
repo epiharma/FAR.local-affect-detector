@@ -1,0 +1,58 @@
+[
+  {
+    "name": "dag-tests",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\test_dag.py"
+    ],
+    "returncode": 0,
+    "wall": 1.3298203999984253
+  },
+  {
+    "name": "metadata",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\misc_worker.py",
+      "system"
+    ],
+    "returncode": 0,
+    "wall": 1.35901069999818
+  },
+  {
+    "name": "capacity-production",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\misc_worker.py",
+      "capacity",
+      "production"
+    ],
+    "returncode": 0,
+    "wall": 2.3313932999990357
+  },
+  {
+    "name": "capacity-a",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\misc_worker.py",
+      "capacity",
+      "a"
+    ],
+    "returncode": 0,
+    "wall": 2.3188757999996596
+  },
+  {
+    "name": "native-exact",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\misc_worker.py",
+      "native-exact"
+    ],
+    "returncode": 0,
+    "wall": 9.887283999996725
+  }
+]

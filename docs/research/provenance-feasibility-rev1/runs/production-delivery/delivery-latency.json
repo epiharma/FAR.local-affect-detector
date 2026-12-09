@@ -1,0 +1,29 @@
+[
+  {
+    "block_frames": 480,
+    "states": 23,
+    "first_positive_endpoint": 288,
+    "internal_positive_after_entry_ms": 6.5821,
+    "positive_to_caller_access_ms": 7.8074,
+    "process_wall_ms": 14.3895,
+    "batch_validator_ms": 0.0132
+  },
+  {
+    "block_frames": 4800,
+    "states": 300,
+    "first_positive_endpoint": 288,
+    "internal_positive_after_entry_ms": 11.2816,
+    "positive_to_caller_access_ms": 188.6211,
+    "process_wall_ms": 199.9027,
+    "batch_validator_ms": 0.0223
+  },
+  {
+    "block_frames": 12000,
+    "states": 768,
+    "first_positive_endpoint": 288,
+    "internal_positive_after_entry_ms": 4.1724,
+    "positive_to_caller_access_ms": 263.116,
+    "process_wall_ms": 267.2884,
+    "batch_validator_ms": 0.1576
+  }
+]

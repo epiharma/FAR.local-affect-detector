@@ -1,0 +1,212 @@
+{
+  "passed": true,
+  "python_files_parsed": 45,
+  "json_files_parsed": 204,
+  "local_markdown_links_checked": 36,
+  "journals": {
+    "production-commands.json": {
+      "successful_tags": 38,
+      "retained_recovered_harness_failures": 1
+    },
+    "component-commands.json": {
+      "commands": 60,
+      "all_successful": true
+    },
+    "supplemental-commands.json": {
+      "commands": 9,
+      "all_successful": true
+    },
+    "layered-commands.json": {
+      "commands": 49,
+      "all_successful": true
+    },
+    "dag-commands.json": {
+      "commands": 21,
+      "all_successful": true
+    },
+    "final-probe-commands.json": {
+      "commands": 5,
+      "all_successful": true
+    }
+  },
+  "production_regressions_per_candidate": 69,
+  "independent_checks_per_candidate": 14,
+  "exact_fixtures": 10,
+  "exact_states": 3573,
+  "research_unit_cases": 16,
+  "prototype_tests": {
+    "prototype-tests.json": {
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    },
+    "layered-tests.json": {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    },
+    "dag-tests.json": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    }
+  },
+  "canonical_component_cases": 14,
+  "dependency_dag_cases": 9,
+  "graph_closures": 36,
+  "native_custom_execution": "UNAVAILABLE: App Control 4551; not a correctness/performance pass",
+  "limitations": [
+    "No complete new public contract or production root detector",
+    "No actual cognitive consumer access traces",
+    "Historical long exposure/mutation/full stress evidence preserved and inspected, not rerun"
+  ],
+  "links": [
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\audio-pain-detector-performance-feasibility-rev1.md"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.intellectual-artifacts\\FAR-architecture-and-design-specification.md"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.intellectual-artifacts\\FAR.core\\docs\\design\\FAR-audio-pain-streaming-state-implementation-proposal-rev1.md"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\source-review.json"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\baseline.json"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.thalamus\\src\\far_thalamus\\audio_binding.py"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.thalamus\\docs\\multi-stream.md"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.memory-core\\src\\far_memory_core\\domain.py"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.memory-core\\src\\far_memory_core\\snapshot.py"
+    },
+    {
+      "document": "FAR-provenance-architecture-assessment-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\corpus-size-summary.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\FAR-provenance-architecture-assessment-rev1.md"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-performance-optimization-rev1.md"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\source-review.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\baseline.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\integrity-verification.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\evidence-manifest.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\system-observations.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\inline-component-probes.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\positive-union-sites.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\native-build.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\research-summary.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag-graph-statistics.json"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\README.md"
+    },
+    {
+      "document": "audio-pain-detector-performance-feasibility-rev1.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\research-summary.json"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\FAR-provenance-architecture-assessment-rev1.md"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\audio-pain-detector-performance-feasibility-rev1.md"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\baseline.json"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\source"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\source-review.json"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\historical-manifest-verification.json"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\integrity-verification.json"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\evidence-manifest.json"
+    },
+    {
+      "document": "README.md",
+      "target": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\artifact-verification.json"
+    }
+  ]
+}

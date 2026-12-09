@@ -1,0 +1,296 @@
+[
+  {
+    "requirement": "LPB-01",
+    "subject": "Shared contracts, specialized independent detectors; R1:28\u201330",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-02",
+    "subject": "Immutable intrinsic profiles; R1:32\u201334",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-03",
+    "subject": "Independent state/context; temporal amendment EC-001; R1:36\u201338, R2:18\u201319",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Private state retained only for computation; historical evidence forbidden."
+  },
+  {
+    "requirement": "LPB-04",
+    "subject": "Normalized intensity, not confidence/damage probability; R1:40\u201342",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Unit magnitude preserved; None/zero scalar availability semantics replace positive occurrence restriction."
+  },
+  {
+    "requirement": "LPB-05",
+    "subject": "Positive, zero/multiple emissions; chunk attribution amended; R1:44\u201346",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Identity/repetition preserved; positive-only/chunk-trigger restrictions superseded."
+  },
+  {
+    "requirement": "LPB-06",
+    "subject": "Historical chunk bounds superseded by EC-001; R1:48\u201350",
+    "classification": "SUPERSEDED",
+    "scope": "Affect chunk-bound intervals replaced by one mandatory actual determination timestamp."
+  },
+  {
+    "requirement": "LPB-07",
+    "subject": "Signal/sensor/detector provenance, amended; R1:52\u201366, R4:100\u2013123",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "State/sensor/detector identity preserved; computational provenance removed."
+  },
+  {
+    "requirement": "LPB-08",
+    "subject": "Detector-defined segmentation/intensity; R1:68\u201370",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-09",
+    "subject": "Detector-owned discontinuity recovery; R1:72\u201374",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-10",
+    "subject": "Explicit evidence synchronization, later amended; R1:76\u201380, R3:167\u2013177",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Actual Shared Clock detection time preserved; affect capture/evidence reference removed. Raw capture time unchanged."
+  },
+  {
+    "requirement": "LPB-11",
+    "subject": "Independent Salience/Pain/Bliss; R1:82\u201384",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-12",
+    "subject": "Raw primary data and own preprocessing; R1:86\u201388",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-13",
+    "subject": "Synchronous immutable batches; R2:27/120\u2013150 supersedes R1 Proposed",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Synchronous immutable operation batches preserved; family becomes shared scalar state."
+  },
+  {
+    "requirement": "LPB-14",
+    "subject": "Actual Shared Clock detection, amended EC-001; R1:96\u2013111, R2:18",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-15",
+    "subject": "Shared temporal/output structures; R2:43\u201379, R4 extension",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Shared temporal primitives preserved; affect evidence intervals removed."
+  },
+  {
+    "requirement": "LPB-16",
+    "subject": "Single-use lifecycle; R2:94\u201396 extended by LPB-35",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-17",
+    "subject": "Recovery/no public reset; R2:98\u2013100",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Detector-owned gap recovery preserved; explicit acquisition transition added via existing notification."
+  },
+  {
+    "requirement": "LPB-18",
+    "subject": "Explicit plus inferred discontinuities; R2:102\u2013104",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Detected and notified gaps retained; historical refinement/dedup removed."
+  },
+  {
+    "requirement": "LPB-19",
+    "subject": "Final received-evidence processing/idempotent close; R2:106\u2013108",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Actual terminal fragment evaluation retained; no provenance replay."
+  },
+  {
+    "requirement": "LPB-20",
+    "subject": "Persistent logical detector UUID; R2:110\u2013112",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-21",
+    "subject": "Standalone common affect package; R2:114\u2013116",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-22",
+    "subject": "Typed immutable specialized profiles; R2:118",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-23",
+    "subject": "Public port/external serialization; R2:120\u2013138",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Operation serialization/lifecycle preserved; scalar batch surface replaces local state batch."
+  },
+  {
+    "requirement": "LPB-24",
+    "subject": "Batch versus independent cognitive streams; R2:140\u2013152",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Technical batch/cognitive separation retained with shared generic batch."
+  },
+  {
+    "requirement": "LPB-25",
+    "subject": "Shared sensory input/typed Audio; R2:154\u2013171",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-26",
+    "subject": "Contract ownership; R2:156",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-27",
+    "subject": "Deep immutable sensory publication; R2:173",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-28",
+    "subject": "Thalamus-owned Sensory Router; R2:175\u2013206",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-29",
+    "subject": "Exact envelope fields/UUIDs; R3:26\u201337",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-30",
+    "subject": "AudioRegistration/layout/payload fields; R3:39\u201372",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-31",
+    "subject": "Typed partial/multi-chunk evidence; R3:74\u201389 refined by R4",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Typed source-local evidence remains available as shared sensory metadata; affect dependency publication retired."
+  },
+  {
+    "requirement": "LPB-32",
+    "subject": "Shared discontinuity envelope/details; R3:91\u2013108",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Generic discontinuity envelope preserved; previous/next registration variant added; active-only gap semantics."
+  },
+  {
+    "requirement": "LPB-33",
+    "subject": "Shared six-class exception hierarchy; R3:116\u2013127",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-34",
+    "subject": "Validation atomicity/fail-stop/whole result; R3:129\u2013131",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-35",
+    "subject": "Exceptional lifecycle table; R3:133\u2013162",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-36",
+    "subject": "Modality-specific immutable bytes/no universal manager; R3:110\u2013112",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Immutable modality sensory representation retained; affect becomes scalar state."
+  },
+  {
+    "requirement": "LPB-37",
+    "subject": "Strict time validation/conservative aggregation; R3:167\u2013177",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Strict shared capture-time validation retained; affect hull/uncertainty aggregation removed."
+  },
+  {
+    "requirement": "LPB-38",
+    "subject": "Biological intrinsic Pain, hardware protection rejected; R3:181\u2013185",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-39",
+    "subject": "Independent initiation/combined effects; R3:187\u2013189",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-40",
+    "subject": "Multiplicative complement; R3:207\u2013213",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-41",
+    "subject": "All five feature groups; R4:25\u201327",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-42",
+    "subject": "Dual mode, first uncalibrated; R4:29\u201331",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-43",
+    "subject": "Composite immutable unit-qualified profile; R4:33\u201349",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-44",
+    "subject": "Configurable power law; R4:51\u201359",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Power response formula preserved; positive-only output clause superseded."
+  },
+  {
+    "requirement": "LPB-45",
+    "subject": "Instant plus leaky exposure, observed duration; R4:61\u201367",
+    "classification": "PRESERVED",
+    "scope": "Preserved as amended by later approved streaming Gates; no new cognitive integration or Bliss algorithm."
+  },
+  {
+    "requirement": "LPB-46",
+    "subject": "Onset/change/sustained independent occurrences; R4:69\u201382",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Adaptive/change/positive suppression superseded by every-evaluation zero/repeated states; actual detection time retained."
+  },
+  {
+    "requirement": "LPB-47",
+    "subject": "Short freeze, long/unknown reset, epoch reset; R4:84\u201394",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "150ms boundary/freeze/reset preserved; history/refinement ownership superseded; unknown immediate reset/resume."
+  },
+  {
+    "requirement": "LPB-48",
+    "subject": "Generic signals/epoch-qualified spans/reasons/dedup/failed close; R4:96\u2013138",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Shared sensory/Clock/error/lifecycle primitives preserved; old local occurrences/provenance batches replaced."
+  },
+  {
+    "requirement": "LPB-49",
+    "subject": "Experimental scope/tests/owner gate; R4:140\u2013189",
+    "classification": "PARTIALLY SUPERSEDED",
+    "scope": "Standalone scope/DSP verification retained; exact historical evidence acceptance superseded by bounded computational-state checks."
+  }
+]

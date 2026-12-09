@@ -1,0 +1,35 @@
+{
+  "commands": [
+    {
+      "command": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+        "/nologo",
+        "/O2",
+        "/GS-",
+        "/Zl",
+        "/c",
+        "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\native_union.c",
+        "/FoC:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\native_union.obj"
+      ],
+      "returncode": 0,
+      "output": "native_union.c\n"
+    },
+    {
+      "command": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe",
+        "/NOLOGO",
+        "/DLL",
+        "/NOENTRY",
+        "/NODEFAULTLIB",
+        "/MACHINE:X64",
+        "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\native_union.obj",
+        "/OUT:C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\native_union.dll"
+      ],
+      "returncode": 0,
+      "output": "   Creating library C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\native_union.lib and object C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\native_union.exp\n"
+    }
+  ],
+  "built": true,
+  "loaded": false,
+  "load_error": "OSError(22, 'An Application Control policy has blocked this file', None, 4551, None)"
+}

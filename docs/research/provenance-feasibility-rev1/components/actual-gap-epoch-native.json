@@ -1,0 +1,57 @@
+{
+  "trials": [
+    {
+      "kind": "python",
+      "repeat": 0,
+      "wall": 0.005324199999449775,
+      "cpu": 0.0,
+      "updates": 288,
+      "exact_equivalence": true
+    },
+    {
+      "kind": "numpy",
+      "repeat": 0,
+      "wall": 0.040074800002912525,
+      "cpu": 0.046875,
+      "updates": 288,
+      "exact_equivalence": true
+    },
+    {
+      "kind": "numpy",
+      "repeat": 1,
+      "wall": 0.030371299999387702,
+      "cpu": 0.03125,
+      "updates": 288,
+      "exact_equivalence": true
+    },
+    {
+      "kind": "python",
+      "repeat": 1,
+      "wall": 0.005052900000009686,
+      "cpu": 0.0,
+      "updates": 288,
+      "exact_equivalence": true
+    },
+    {
+      "kind": "python",
+      "repeat": 2,
+      "wall": 0.003575400001864182,
+      "cpu": 0.0,
+      "updates": 288,
+      "exact_equivalence": true
+    },
+    {
+      "kind": "numpy",
+      "repeat": 2,
+      "wall": 0.032468400000652764,
+      "cpu": 0.03125,
+      "updates": 288,
+      "exact_equivalence": true
+    }
+  ],
+  "packing_wall": 0.013389399995503481,
+  "native_array_kernel_wall": 0.03325439997934154,
+  "python_materialization_wall": 0.021142700028576655,
+  "conservative_array_nbytes_peak": 7264,
+  "fallbacks": 0
+}

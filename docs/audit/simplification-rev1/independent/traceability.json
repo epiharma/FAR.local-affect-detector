@@ -1,0 +1,92 @@
+[
+  {
+    "decision": 1,
+    "status": "COMPLIANT",
+    "implementation": "Shared five-field LocalPainState has no computational evidence fields.",
+    "evidence": "test_exact_contracts_ownership_and_retirement; source review"
+  },
+  {
+    "decision": 2,
+    "status": "COMPLIANT",
+    "implementation": "Lane retains samples, scalar exposure/previous transient context, schedules and one active gap. No chunk/provenance/lineage containers or union methods.",
+    "evidence": "test_no_provenance_or_lifetime_state; test_many_active_gap_and_epoch_cycles_are_bounded; source proof"
+  },
+  {
+    "decision": 3,
+    "status": "COMPLIANT",
+    "implementation": "Exact id,sensor_id,detector_id,detected_at,intensity fields; None or finite unit intensity.",
+    "evidence": "test_exact_contracts_ownership_and_retirement; test_public_validation"
+  },
+  {
+    "decision": 4,
+    "status": "COMPLIANT",
+    "implementation": "Per-channel LPB40 over valid subset and cross-channel max; None iff no valid term, zero remains numeric.",
+    "evidence": "test_explicit_lpb40_subset_and_expiry_oracle; test_partial_zero_repeated_cadence_and_timestamp; test_unavailable_lagged_snapshot_has_actual_timestamp"
+  },
+  {
+    "decision": 5,
+    "status": "COMPLIANT",
+    "implementation": "One _now read after aggregate determination, before UUID/state allocation; mandatory for None/zero/positive.",
+    "evidence": "test_partial_zero_repeated_cadence_and_timestamp; test_unavailable_lagged_snapshot_has_actual_timestamp; source order"
+  },
+  {
+    "decision": 6,
+    "status": "COMPLIANT",
+    "implementation": "Two distinct frozen shared state classes, same fields; no Bliss algorithm.",
+    "evidence": "test_exact_contracts_ownership_and_retirement; source scope"
+  },
+  {
+    "decision": 7,
+    "status": "COMPLIANT",
+    "implementation": "Legacy affect exports/types/batch removed; unrelated shared sensory types retained. Memory not part of implementation.",
+    "evidence": "test_exact_contracts_ownership_and_retirement; static imports; final repository integrity needs parent evidence"
+  },
+  {
+    "decision": 8,
+    "status": "COMPLIANT",
+    "implementation": "Only per-lane active gap retained, cleared when valid samples resume; repeated active facts idempotent and historical facts reject.",
+    "evidence": "test_active_gap_idempotence_and_historical_rejection; test_future_notification_and_historical_refinement_atomicity; cycle probe"
+  },
+  {
+    "decision": 9,
+    "status": "COMPLIANT",
+    "implementation": "Preflight compares per-channel received cursor; missing range classified before new samples; no reorder wait/buffer.",
+    "evidence": "test_received_cursor_rejection_atomicity; test_future_notification_and_historical_refinement_atomicity; source review"
+  },
+  {
+    "decision": 10,
+    "status": "COMPLIANT",
+    "implementation": "Transition _bind replaces lanes/current contributions/frontier without transferring exposure or completing old fragments.",
+    "evidence": "test_explicit_transition_complete_reset; test_many_active_gap_and_epoch_cycles_are_bounded; source review"
+  },
+  {
+    "decision": 11,
+    "status": "COMPLIANT",
+    "implementation": "Unknown epoch chunk rejects; only restart/reconfiguration typed transition can bind next.",
+    "evidence": "test_unknown_epoch_chunk_rejected_atomicity; test_explicit_transition_complete_reset; shared reason validation"
+  },
+  {
+    "decision": 12,
+    "status": "COMPLIANT",
+    "implementation": "registration=previous and optional next_registration typed variant; same physical source/new acquisition identity; previous must match current; no old epoch set.",
+    "evidence": "test_explicit_transition_complete_reset; test_transition_rejects_nonoperative_gap_coordinates; source review"
+  },
+  {
+    "decision": 13,
+    "status": "COMPLIANT",
+    "implementation": "Unknown gap resets affected exposure/context; next forward valid samples resume; other channels unchanged.",
+    "evidence": "test_unknown_reset_resume_independent_channel; test_unavailable_lagged_snapshot_has_actual_timestamp"
+  },
+  {
+    "decision": 14,
+    "status": "COMPLIANT",
+    "implementation": "Shared frozen homogeneous affect batch; synchronous operation/no partial successful failure result, distinct empty/None states.",
+    "evidence": "test_public_validation; test_output_resource_failure_no_partial_batch; test_cleanup_failure_retry; source methods"
+  },
+  {
+    "decision": 15,
+    "status": "COMPLIANT",
+    "implementation": "Standalone refactor, unchanged DSP, approved design15+LPB49/Gates, complete exposure/stress and sustained/repeated recovery experiments verified/source-data reviewed. Readiness limitations and final repository integrity remain separate verdicts.",
+    "evidence": "static-review.json; long-exposure.json; stress.json; repeated-recovery.json; final18 AgentClock timing trials; source/design review"
+  }
+]

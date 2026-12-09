@@ -1,0 +1,242 @@
+[
+  {
+    "case": "dag-1ch-10ms",
+    "updates": 300,
+    "rows": [
+      {
+        "kind": "python",
+        "repeat": 0,
+        "wall": 0.009358899998915149,
+        "cpu": 0.0,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 0,
+        "wall": 0.10669950000010431,
+        "cpu": 0.109375,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 1,
+        "wall": 0.10022380000009434,
+        "cpu": 0.078125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 1,
+        "wall": 0.009437700002308702,
+        "cpu": 0.0,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 2,
+        "wall": 0.00811020000037388,
+        "cpu": 0.015625,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 2,
+        "wall": 0.11664000000018859,
+        "cpu": 0.09375,
+        "exact_equivalence": true
+      }
+    ]
+  },
+  {
+    "case": "dag-4ch-10ms",
+    "updates": 1200,
+    "rows": [
+      {
+        "kind": "python",
+        "repeat": 0,
+        "wall": 0.1324693999995361,
+        "cpu": 0.125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 0,
+        "wall": 0.6540387999993982,
+        "cpu": 0.640625,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 1,
+        "wall": 0.6786686000014015,
+        "cpu": 0.625,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 1,
+        "wall": 0.13215180000042892,
+        "cpu": 0.125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 2,
+        "wall": 0.1333167999982834,
+        "cpu": 0.125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 2,
+        "wall": 0.6668596999988949,
+        "cpu": 0.65625,
+        "exact_equivalence": true
+      }
+    ]
+  },
+  {
+    "case": "dag-one-frame",
+    "updates": 82,
+    "rows": [
+      {
+        "kind": "python",
+        "repeat": 0,
+        "wall": 0.23360870000033174,
+        "cpu": 0.21875,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 0,
+        "wall": 0.6586225999999442,
+        "cpu": 0.671875,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 1,
+        "wall": 0.7043897999974433,
+        "cpu": 0.671875,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 1,
+        "wall": 0.25645540000186884,
+        "cpu": 0.25,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 2,
+        "wall": 0.23005810000177007,
+        "cpu": 0.21875,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 2,
+        "wall": 0.6261279999998806,
+        "cpu": 0.59375,
+        "exact_equivalence": true
+      }
+    ]
+  },
+  {
+    "case": "dag-history",
+    "updates": 155,
+    "rows": [
+      {
+        "kind": "python",
+        "repeat": 0,
+        "wall": 0.0851911999998265,
+        "cpu": 0.0625,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 0,
+        "wall": 0.2949177000009513,
+        "cpu": 0.296875,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 1,
+        "wall": 0.3016132999982801,
+        "cpu": 0.28125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 1,
+        "wall": 0.07669729999906849,
+        "cpu": 0.078125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 2,
+        "wall": 0.07354699999996228,
+        "cpu": 0.078125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 2,
+        "wall": 0.31029169999965234,
+        "cpu": 0.3125,
+        "exact_equivalence": true
+      }
+    ]
+  },
+  {
+    "case": "dag-lagged",
+    "updates": 600,
+    "rows": [
+      {
+        "kind": "python",
+        "repeat": 0,
+        "wall": 0.02914230000169482,
+        "cpu": 0.015625,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 0,
+        "wall": 0.26125189999947906,
+        "cpu": 0.234375,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 1,
+        "wall": 0.22517960000186577,
+        "cpu": 0.234375,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 1,
+        "wall": 0.02492069999789237,
+        "cpu": 0.03125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "python",
+        "repeat": 2,
+        "wall": 0.024675500000739703,
+        "cpu": 0.03125,
+        "exact_equivalence": true
+      },
+      {
+        "kind": "numpy",
+        "repeat": 2,
+        "wall": 0.2263544000015827,
+        "cpu": 0.203125,
+        "exact_equivalence": true
+      }
+    ]
+  }
+]

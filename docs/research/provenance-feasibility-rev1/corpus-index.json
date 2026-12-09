@@ -1,0 +1,270 @@
+[
+  {
+    "name": "actual-1ch-10ms",
+    "kind": "actual-detector",
+    "events": 300,
+    "published_aggregate_references": 1617,
+    "published_contributor_references": 3783,
+    "unique_span_objects": 351,
+    "max_spans": 11,
+    "corpus_bytes": 143187,
+    "parameters": {
+      "channels": 1,
+      "kind": "positive",
+      "seconds": 0.1,
+      "block_frames": 480,
+      "preload_seconds": 0,
+      "seed": 20261209
+    },
+    "delta_derivation_wall": 0.03892660000201431,
+    "delta_derivation_cpu": 0.015625
+  },
+  {
+    "name": "actual-2ch-10ms",
+    "kind": "actual-detector",
+    "events": 600,
+    "published_aggregate_references": 6364,
+    "published_contributor_references": 14605,
+    "unique_span_objects": 904,
+    "max_spans": 22,
+    "corpus_bytes": 402817,
+    "parameters": {
+      "channels": 2,
+      "kind": "positive",
+      "seconds": 0.1,
+      "block_frames": 480,
+      "preload_seconds": 0,
+      "seed": 20261209
+    },
+    "delta_derivation_wall": 0.07784929999979795,
+    "delta_derivation_cpu": 0.0625
+  },
+  {
+    "name": "actual-4ch-10ms",
+    "kind": "actual-detector",
+    "events": 1200,
+    "published_aggregate_references": 25248,
+    "published_contributor_references": 57366,
+    "unique_span_objects": 2616,
+    "max_spans": 44,
+    "corpus_bytes": 1237751,
+    "parameters": {
+      "channels": 4,
+      "kind": "positive",
+      "seconds": 0.1,
+      "block_frames": 480,
+      "preload_seconds": 0,
+      "seed": 20261209
+    },
+    "delta_derivation_wall": 0.09032070000102976,
+    "delta_derivation_cpu": 0.09375
+  },
+  {
+    "name": "actual-irregular",
+    "kind": "actual-detector",
+    "events": 300,
+    "published_aggregate_references": 3057,
+    "published_contributor_references": 6472,
+    "unique_span_objects": 475,
+    "max_spans": 18,
+    "corpus_bytes": 170220,
+    "parameters": {
+      "channels": 1,
+      "kind": "irregular",
+      "seconds": 0.1,
+      "block_frames": 480,
+      "preload_seconds": 0,
+      "seed": 20261209
+    },
+    "delta_derivation_wall": 0.011103299999376759,
+    "delta_derivation_cpu": 0.0
+  },
+  {
+    "name": "actual-one-frame",
+    "kind": "actual-detector",
+    "events": 82,
+    "published_aggregate_references": 56376,
+    "published_contributor_references": 100104,
+    "unique_span_objects": 10104,
+    "max_spans": 1440,
+    "corpus_bytes": 1402865,
+    "parameters": {
+      "channels": 1,
+      "kind": "positive",
+      "seconds": 0.03,
+      "block_frames": 1,
+      "preload_seconds": 0,
+      "seed": 20261209
+    },
+    "delta_derivation_wall": 0.13334019999820157,
+    "delta_derivation_cpu": 0.125
+  },
+  {
+    "name": "actual-positive-history",
+    "kind": "actual-detector",
+    "events": 155,
+    "published_aggregate_references": 34621,
+    "published_contributor_references": 36954,
+    "unique_span_objects": 490,
+    "max_spans": 305,
+    "corpus_bytes": 652866,
+    "parameters": {
+      "channels": 1,
+      "kind": "positive",
+      "seconds": 0.05,
+      "block_frames": 480,
+      "preload_seconds": 3,
+      "seed": 20261209
+    },
+    "delta_derivation_wall": 0.09160920000067563,
+    "delta_derivation_cpu": 0.09375
+  },
+  {
+    "name": "actual-lagged",
+    "kind": "actual-detector",
+    "events": 600,
+    "published_aggregate_references": 5214,
+    "published_contributor_references": 12339,
+    "unique_span_objects": 762,
+    "max_spans": 20,
+    "corpus_bytes": 363246,
+    "parameters": {
+      "channels": 2,
+      "kind": "lagged",
+      "seconds": 0.1,
+      "block_frames": 480,
+      "preload_seconds": 0,
+      "seed": 20261209
+    },
+    "delta_derivation_wall": 0.06738799999948242,
+    "delta_derivation_cpu": 0.03125
+  },
+  {
+    "name": "actual-gap-epoch",
+    "kind": "actual-detector",
+    "events": 288,
+    "published_aggregate_references": 2201,
+    "published_contributor_references": 3304,
+    "unique_span_objects": 354,
+    "max_spans": 20,
+    "corpus_bytes": 151080,
+    "parameters": {
+      "channels": 1,
+      "kind": "gap-epoch",
+      "seconds": 0.1,
+      "block_frames": 240,
+      "preload_seconds": 0,
+      "seed": 20261209
+    },
+    "delta_derivation_wall": 0.007453000001987675,
+    "delta_derivation_cpu": 0.015625
+  },
+  {
+    "name": "history-100",
+    "kind": "synthetic-history",
+    "events": 50,
+    "published_aggregate_references": 3775,
+    "published_contributor_references": 0,
+    "unique_span_objects": 100,
+    "max_spans": 100,
+    "corpus_bytes": 16233,
+    "parameters": {
+      "total_chunks": 100,
+      "base_chunks": 50,
+      "updates": 50,
+      "pattern": "append full distinct chunk"
+    },
+    "delta_derivation_wall": null,
+    "delta_derivation_cpu": null
+  },
+  {
+    "name": "history-100-repeated",
+    "kind": "synthetic-history",
+    "events": 200,
+    "published_aggregate_references": 15100,
+    "published_contributor_references": 0,
+    "unique_span_objects": 100,
+    "max_spans": 100,
+    "corpus_bytes": 19403,
+    "parameters": {
+      "total_chunks": 100,
+      "base_chunks": 50,
+      "updates": 200,
+      "pattern": "append then three identical-evidence state publications"
+    },
+    "delta_derivation_wall": null,
+    "delta_derivation_cpu": null
+  },
+  {
+    "name": "history-1000",
+    "kind": "synthetic-history",
+    "events": 64,
+    "published_aggregate_references": 61984,
+    "published_contributor_references": 0,
+    "unique_span_objects": 1000,
+    "max_spans": 1000,
+    "corpus_bytes": 339317,
+    "parameters": {
+      "total_chunks": 1000,
+      "base_chunks": 936,
+      "updates": 64,
+      "pattern": "append full distinct chunk"
+    },
+    "delta_derivation_wall": null,
+    "delta_derivation_cpu": null
+  },
+  {
+    "name": "history-1000-repeated",
+    "kind": "synthetic-history",
+    "events": 256,
+    "published_aggregate_references": 247936,
+    "published_contributor_references": 0,
+    "unique_span_objects": 1000,
+    "max_spans": 1000,
+    "corpus_bytes": 345683,
+    "parameters": {
+      "total_chunks": 1000,
+      "base_chunks": 936,
+      "updates": 256,
+      "pattern": "append then three identical-evidence state publications"
+    },
+    "delta_derivation_wall": null,
+    "delta_derivation_cpu": null
+  },
+  {
+    "name": "history-10000",
+    "kind": "synthetic-history",
+    "events": 64,
+    "published_aggregate_references": 637984,
+    "published_contributor_references": 0,
+    "unique_span_objects": 10000,
+    "max_spans": 10000,
+    "corpus_bytes": 3561758,
+    "parameters": {
+      "total_chunks": 10000,
+      "base_chunks": 9936,
+      "updates": 64,
+      "pattern": "append full distinct chunk"
+    },
+    "delta_derivation_wall": null,
+    "delta_derivation_cpu": null
+  },
+  {
+    "name": "history-10000-repeated",
+    "kind": "synthetic-history",
+    "events": 256,
+    "published_aggregate_references": 2551936,
+    "published_contributor_references": 0,
+    "unique_span_objects": 10000,
+    "max_spans": 10000,
+    "corpus_bytes": 3568124,
+    "parameters": {
+      "total_chunks": 10000,
+      "base_chunks": 9936,
+      "updates": 256,
+      "pattern": "append then three identical-evidence state publications"
+    },
+    "delta_derivation_wall": null,
+    "delta_derivation_cpu": null
+  }
+]

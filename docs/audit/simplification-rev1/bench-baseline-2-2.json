@@ -1,0 +1,69 @@
+{
+  "kind": "silence",
+  "baseline": true,
+  "clock": "AgentClock(ManualTimeSource)",
+  "source_fingerprints": {
+    "far_local_affect_detector.detector": "38d35cf30a8e528125e34d9d66a82c886dbfe629237dee52b465a0093e5b4fc5",
+    "far_local_affect_detector.profile": "5214a16c30f552db58bc36e406aaf65b452b214ce2f3d04937e364dd84859667",
+    "far_local_affect_detector._spectral": "597b9f154ab17ef8b4ce87473d8ff19357734b0585929b3736de96c260924ca9",
+    "far_contracts.sensory": "cdb9661210c1e3f1cadfc7d6151ad65b620a5b7adc90c3316f59d7cab40b912b"
+  },
+  "limits": {
+    "max_channels": 4,
+    "max_input_duration_ns": 250000000,
+    "max_raw_lookback_duration_ns": 100000000,
+    "max_retained_chunk_records": 20000,
+    "max_retained_source_spans": 40000,
+    "max_discontinuity_ids": 4000,
+    "max_states_per_operation": 8192,
+    "max_batch_span_references": 1000000,
+    "max_logical_state_bytes": 50331648,
+    "max_identity_utf8_bytes": 192,
+    "max_integer_bits": 128,
+    "max_frequency_knots": 32
+  },
+  "channels": 2,
+  "seconds": 1,
+  "completed_frames": 48000,
+  "wall": 1.270609200000763,
+  "cpu": 1.203125,
+  "rtf": 0.7870240511397206,
+  "states": 6240,
+  "latency_ms": {
+    "p50": 12.251750000359607,
+    "p95": 17.227205000926915,
+    "p99": 19.115416002168796,
+    "max": 21.2455000000773
+  },
+  "retained": {
+    "raw": 9600,
+    "values": 12,
+    "lanes": 2,
+    "active_gaps": 0,
+    "registration": true,
+    "owner_keys": [
+      "_chunks",
+      "_clock",
+      "_detector_id",
+      "_epochs",
+      "_frontier",
+      "_gaps",
+      "_lanes",
+      "_last_time",
+      "_limits",
+      "_notifications",
+      "_profile",
+      "_registration",
+      "_sensor_id",
+      "_sequence",
+      "_specs",
+      "_state",
+      "_timeline",
+      "_values"
+    ]
+  },
+  "checkpoints": [],
+  "traced_current_peak": null,
+  "exposure_error": null,
+  "exposure_onset": null
+}

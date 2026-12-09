@@ -1,0 +1,3 @@
+"""Standalone acoustic pain computation with shared scalar affect states."""
+from .detector import AudioPainDetector
+from .profile import *

@@ -1,0 +1,165 @@
+{
+  "registry": {
+    "ProcessorNameString": "Intel(R) Core(TM) Ultra 7 155U",
+    "~MHz": 2688,
+    "Identifier": "Intel64 Family 6 Model 170 Stepping 4"
+  },
+  "commands": [
+    {
+      "command": [
+        "powercfg",
+        "/getactivescheme"
+      ],
+      "returncode": 0,
+      "output": "Power Scheme GUID: fb5220ff-7e1a-47aa-9a42-50ffbf45c673  (HP Optimized (Modern Standby))"
+    },
+    {
+      "command": [
+        "C:/Program Files (x86)/Microsoft Visual Studio/Installer/vswhere.exe",
+        "-all",
+        "-products",
+        "*",
+        "-format",
+        "json"
+      ],
+      "returncode": 0,
+      "output": "[\n  {\n    \"instanceId\": \"a1377ad4\",\n    \"installDate\": \"2026-01-29T13:56:06Z\",\n    \"installationName\": \"VisualStudio/17.14.25+36915.13.-january.2026-\",\n    \"installationPath\": \"C:\\\\Program Files (x86)\\\\Microsoft Visual Studio\\\\2022\\\\BuildTools\",\n    \"installationVersion\": \"17.14.36915.13\",\n    \"productId\": \"Microsoft.VisualStudio.Product.BuildTools\",\n    \"productPath\": \"C:\\\\Program Files (x86)\\\\Microsoft Visual Studio\\\\2022\\\\BuildTools\\\\Common7\\\\Tools\\\\LaunchDevCmd.bat\",\n    \"state\": 13,\n    \"isComplete\": false,\n    \"isLaunchable\": false,\n    \"isPrerelease\": false,\n    \"isRebootRequired\": false,\n    \"displayName\": \"Visual Studio Build Tools 2022\",\n    \"description\": \"The Visual Studio Build Tools allows you to build native and managed MSBuild-based applications without requiring the Visual Studio IDE. There are options to install the Visual C++ compilers and libraries, MFC, ATL, and C++/CLI support.\",\n    \"channelId\": \"VisualStudio.17.Release\",\n    \"channelUri\": \"https://aka.ms/vs/17/release/channel\",\n    \"enginePath\": \"C:\\\\Program Files (x86)\\\\Microsoft Visual Studio\\\\Installer\\\\resources\\\\app\\\\ServiceHub\\\\Services\\\\Microsoft.VisualStudio.Setup.Service\",\n    \"installedChannelId\": \"VisualStudio.17.Release\",\n    \"installedChannelUri\": \"https://aka.ms/vs/17/release/channel\",\n    \"releaseNotes\": \"https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-v17.14#17.14.25\",\n    \"resolvedInstallationPath\": \"C:\\\\Program Files (x86)\\\\Microsoft Visual Studio\\\\2022\\\\BuildTools\",\n    \"thirdPartyNotices\": \"https://go.microsoft.com/fwlink/?LinkId=661288\",\n    \"updateDate\": \"2026-01-29T13:56:06.5527705Z\",\n    \"catalog\": {\n      \"buildBranch\": \"d17.14\",\n      \"buildVersion\": \"17.14.36915.13\",\n      \"id\": \"VisualStudio/17.14.25+36915.13.-january.2026-\",\n      \"localBuild\": \"build-lab\",\n      \"manifestName\": \"VisualStudio\",\n      \"manifestType\": \"installer\",\n      \"productDisplayVersion\": \"17.14.25 (January 2026)\",\n      \"productLine\": \"Dev17\",\n      \"productLineVersion\": \"2022\",\n      \"productMilestone\": \"RTW\",\n      \"productMilestoneIsPreRelease\": \"False\",\n      \"productName\": \"Visual Studio\",\n      \"productPatchVersion\": \"25\",\n      \"productPreReleaseMilestoneSuffix\": \"1.0\",\n      \"productReleaseNameSuffix\": \"(January 2026)\",\n      \"productSemanticVersion\": \"17.14.25+36915.13.-january.2026-\",\n      \"requiredEngineVersion\": \"3.14.2086.54749\"\n    },\n    \"properties\": {\n      \"appLocalWPF\": \"false\",\n      \"campaignId\": \"\",\n      \"canceled\": \"1\",\n      \"channelManifestId\": \"VisualStudio.17.Release/17.14.25+36915.13.-january.2026-\",\n      \"includeRecommended\": \"0\",\n      \"nickname\": \"\",\n      \"operationMode\": \"0\",\n      \"setupEngineFilePath\": \"C:\\\\Program Files (x86)\\\\Microsoft Visual Studio\\\\Installer\\\\setup.exe\"\n    }\n  }\n]\n"
+    }
+  ],
+  "telemetry": {
+    "perf_counter": 28501.1467102,
+    "process_time": 1.109375,
+    "logical_cpus": 14,
+    "affinity_mask": 16383,
+    "system_times_100ns": {
+      "idle": 3692828750000,
+      "kernel": 3800059843750,
+      "user": 190040468750
+    },
+    "power_query_status": 0,
+    "reported_processor_power": [
+      {
+        "number": 0,
+        "max_mhz": 1700,
+        "current_mhz": 1700,
+        "limit_mhz": 1700,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 1,
+        "max_mhz": 1700,
+        "current_mhz": 1700,
+        "limit_mhz": 1700,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 2,
+        "max_mhz": 1200,
+        "current_mhz": 1200,
+        "limit_mhz": 1200,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 3,
+        "max_mhz": 1200,
+        "current_mhz": 1200,
+        "limit_mhz": 1200,
+        "max_idle": 11,
+        "current_idle": 1
+      },
+      {
+        "number": 4,
+        "max_mhz": 1200,
+        "current_mhz": 1200,
+        "limit_mhz": 1200,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 5,
+        "max_mhz": 1200,
+        "current_mhz": 1200,
+        "limit_mhz": 1200,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 6,
+        "max_mhz": 1200,
+        "current_mhz": 1200,
+        "limit_mhz": 1200,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 7,
+        "max_mhz": 1200,
+        "current_mhz": 1200,
+        "limit_mhz": 1200,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 8,
+        "max_mhz": 1200,
+        "current_mhz": 1200,
+        "limit_mhz": 1200,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 9,
+        "max_mhz": 1200,
+        "current_mhz": 1200,
+        "limit_mhz": 1200,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 10,
+        "max_mhz": 1700,
+        "current_mhz": 1700,
+        "limit_mhz": 1700,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 11,
+        "max_mhz": 1700,
+        "current_mhz": 1700,
+        "limit_mhz": 1700,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 12,
+        "max_mhz": 700,
+        "current_mhz": 700,
+        "limit_mhz": 700,
+        "max_idle": 11,
+        "current_idle": 3
+      },
+      {
+        "number": 13,
+        "max_mhz": 700,
+        "current_mhz": 700,
+        "limit_mhz": 700,
+        "max_idle": 11,
+        "current_idle": 3
+      }
+    ]
+  },
+  "numpy_configuration": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35226\",\n      \"commands\": \"cl\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.2.4\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35226\",\n      \"commands\": \"cl\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    }\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.31.188.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-58rizu_g/cp314-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-58rizu_g/cp314-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.31.188.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    },\n    \"lapack\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.31.188.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-58rizu_g/cp314-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-58rizu_g/cp314-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.31.188.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"C:\\\\Users\\\\runneradmin\\\\AppData\\\\Local\\\\Temp\\\\build-env-r84kc4bu\\\\Scripts\\\\python.exe\",\n    \"version\": \"3.14\"\n  },\n  \"SIMD Extensions\": {\n    \"baseline\": [\n      \"X86_V2\"\n    ],\n    \"found\": [\n      \"X86_V3\"\n    ]\n  }\n}\n",
+  "unavailable": [
+    "Win32_Processor CIM query denied",
+    "Processor Information performance counter c0000bb8",
+    "No per-trial actual core residency or temperature trace"
+  ],
+  "source_context": {
+    "module": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\__init__.py",
+    "production_hash": "38d35cf30a8e528125e34d9d66a82c886dbfe629237dee52b465a0093e5b4fc5"
+  }
+}

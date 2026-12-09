@@ -1,0 +1,29 @@
+{
+  "preload_seconds": 3,
+  "measured_seconds": 0.05,
+  "states": 155,
+  "sites": {
+    "_evaluate:transient": {
+      "calls": 100,
+      "input_span_positions": 220,
+      "output_span_positions": 115,
+      "cpu_ns": 0,
+      "wall_ns": 2752400
+    },
+    "_snapshot": {
+      "calls": 155,
+      "input_span_positions": 40808,
+      "output_span_positions": 34621,
+      "cpu_ns": 46875000,
+      "wall_ns": 138719900
+    },
+    "_evaluate:exposure": {
+      "calls": 12,
+      "input_span_positions": 3645,
+      "output_span_positions": 3636,
+      "cpu_ns": 0,
+      "wall_ns": 17388500
+    }
+  },
+  "interpretation": "inclusive per-union call-site times, not disjoint categories; positions are inputs/outputs, not inferred total visits"
+}

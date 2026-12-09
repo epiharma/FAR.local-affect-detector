@@ -1,0 +1,24 @@
+--- baseline/far_contracts/__init__.py
++++ current/far_contracts/__init__.py
+@@ -22,8 +22,8 @@
+     AudioPayload,
+     SensoryChunk,
+     AudioEvidenceSpan,
+-    LocalPain,
+-    LocalBliss,
++    LocalPainState,
++    LocalBlissState,
+     DetectorResultBatch,
+     DiscontinuityReason,
+     AudioDiscontinuityDetails,
+@@ -48,8 +48,8 @@
+     "AudioPayload",
+     "SensoryChunk",
+     "AudioEvidenceSpan",
+-    "LocalPain",
+-    "LocalBliss",
++    "LocalPainState",
++    "LocalBlissState",
+     "DetectorResultBatch",
+     "DiscontinuityReason",
+     "AudioDiscontinuityDetails",

@@ -1,0 +1,30 @@
+{
+  "tests": 19,
+  "passed": false,
+  "failures": [],
+  "errors": [
+    {
+      "test": "test_explicit_transition_complete_reset (__main__.IndependentAudit.test_explicit_transition_complete_reset)",
+      "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\independent\\audit.py\", line 172, in test_explicit_transition_complete_reset\n    notification=gap(r,s,480,reason=fc.DiscontinuityReason.SOURCE_RESTART,next_reg=new)\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\independent\\audit.py\", line 53, in gap\n    details=fc.AudioDiscontinuityDetails(**kwargs)\n  File \"<string>\", line 9, in __init__\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py\", line 162, in __post_init__\n    _validate(self)\n    ~~~~~~~~~^^^^^^\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py\", line 316, in _validate\n    raise ValueError('epoch transition cannot carry gap coordinates')\nValueError: epoch transition cannot carry gap coordinates\n"
+    },
+    {
+      "test": "test_many_active_gap_and_epoch_cycles_are_bounded (__main__.IndependentAudit.test_many_active_gap_and_epoch_cycles_are_bounded)",
+      "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\independent\\audit.py\", line 247, in test_many_active_gap_and_epoch_cycles_are_bounded\n    d.notify_discontinuity(gap(r,s,480,reason=fc.DiscontinuityReason.SOURCE_RECONFIGURATION,next_reg=new))\n                           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\independent\\audit.py\", line 53, in gap\n    details=fc.AudioDiscontinuityDetails(**kwargs)\n  File \"<string>\", line 9, in __init__\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py\", line 162, in __post_init__\n    _validate(self)\n    ~~~~~~~~~^^^^^^\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py\", line 316, in _validate\n    raise ValueError('epoch transition cannot carry gap coordinates')\nValueError: epoch transition cannot carry gap coordinates\n"
+    }
+  ],
+  "wall": 0.7192708000002312,
+  "cpu": 0.65625,
+  "fingerprints": {
+    "FAR.contracts\\src\\far_contracts\\clock.py": "6a9aaf12a30a24c7d11036783ed01cc7633602f3055f7b0829bc8276f2e5a160",
+    "FAR.contracts\\src\\far_contracts\\detector.py": "c54679748b0c5f5c46ad7c1c98d09c492840d097f76de844ca1684f996f8284c",
+    "FAR.contracts\\src\\far_contracts\\sensitivity.py": "d2cf9881d8ba2c05c7ae34badf6561b5a970d7abf1e9de151f53177ad96d842d",
+    "FAR.contracts\\src\\far_contracts\\sensory.py": "5133398fcebd905619bf12e947a4846ad8964ca427de41dcc1dd50a3d77b1f5b",
+    "FAR.contracts\\src\\far_contracts\\__init__.py": "e342d0790d560956edf17709b31152daaed917cd8238bd93c12553a40c3fe6ab",
+    "FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py": "5f459eb01791da6119775614598ed6f24874fabe094679c61e85ada4b16a7649",
+    "FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py": "35637aa710b97f90f43a684a991e7102d5ed3db5b0ad13fdd0f5a2639d5c2885",
+    "FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py": "bb32089203e6786ea0f19b22adbf2bf6679c78d41e8a15342a70a89ee7a59ea9",
+    "FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py": "597b9f154ab17ef8b4ce87473d8ff19357734b0585929b3736de96c260924ca9",
+    "FAR.local-affect-detector\\src\\far_local_affect_detector\\__init__.py": "77b9f4e06ea82e4c8a0af6b28da0f4f293a0e913669d643e4b83341cf8f1892d"
+  },
+  "independence": "Reviewer agent did not implement refactor or use implementation-side expected outputs; numerical short fixture analytic, schedule count locally derived. Does not replace complete stress/exposure/performance evidence."
+}

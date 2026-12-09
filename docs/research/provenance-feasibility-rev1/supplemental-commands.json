@@ -1,0 +1,117 @@
+[
+  {
+    "name": "process-profile-1",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "profile-process",
+      "production",
+      "production-1ch-process-profile",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 9.982371000001876
+  },
+  {
+    "name": "process-profile-4",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "profile-process",
+      "production",
+      "production-4ch-process-profile",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 47.79363620000004
+  },
+  {
+    "name": "union-sites",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\supplemental.py",
+      "sites"
+    ],
+    "returncode": 0,
+    "wall": 13.732176999998046
+  },
+  {
+    "name": "inline",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\supplemental.py",
+      "inline"
+    ],
+    "returncode": 0,
+    "wall": 3.492250299997977
+  },
+  {
+    "name": "actual-4ch-10ms-paired-update",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-paired-update"
+    ],
+    "returncode": 0,
+    "wall": 2.6000974000016868
+  },
+  {
+    "name": "actual-positive-history-paired-update",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "actual-positive-history",
+      "actual-positive-history-paired-update"
+    ],
+    "returncode": 0,
+    "wall": 4.713379500000883
+  },
+  {
+    "name": "actual-one-frame-paired-update",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "actual-one-frame",
+      "actual-one-frame-paired-update"
+    ],
+    "returncode": 0,
+    "wall": 9.114342799999577
+  },
+  {
+    "name": "history-10000-paired-update",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "history-10000",
+      "history-10000-paired-update"
+    ],
+    "returncode": 0,
+    "wall": 8.13614079999752
+  },
+  {
+    "name": "history-10000-repeated-paired-update",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "history-10000-repeated",
+      "history-10000-repeated-paired-update"
+    ],
+    "returncode": 0,
+    "wall": 16.471152599999186
+  }
+]

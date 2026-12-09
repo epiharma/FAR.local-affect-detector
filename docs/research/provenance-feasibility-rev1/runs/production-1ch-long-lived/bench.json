@@ -1,0 +1,944 @@
+[
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 8.383050000702497,
+      "p95": 19.500695001988785,
+      "p99": 26.51934599925882
+    },
+    "wall_seconds": 0.9997741000006499,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45502464,
+      "peak_working_set_bytes": 46194688
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "candidate": "production",
+    "condition": "long-lived",
+    "repeat": 0,
+    "cpu_seconds": 0.515625,
+    "rtf": 1.0002259510416902,
+    "gc_before": [
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      },
+      {
+        "collections": 6,
+        "collected": 179,
+        "uncollectable": 0
+      },
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      }
+    ],
+    "gc_after": [
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      },
+      {
+        "collections": 6,
+        "collected": 179,
+        "uncollectable": 0
+      },
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      }
+    ],
+    "telemetry_before": {
+      "perf_counter": 26085.6187473,
+      "process_time": 1.125,
+      "logical_cpus": 14,
+      "affinity_mask": 16383,
+      "system_times_100ns": {
+        "idle": 3406975000000,
+        "kernel": 3499829687500,
+        "user": 152097187500
+      },
+      "power_query_status": 0,
+      "reported_processor_power": [
+        {
+          "number": 0,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 1,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 1
+        },
+        {
+          "number": 2,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 2
+        },
+        {
+          "number": 3,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 4,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 5,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 6,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 7,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 8,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 9,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 10,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 11,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 1
+        },
+        {
+          "number": 12,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 13,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        }
+      ]
+    },
+    "telemetry_after": {
+      "perf_counter": 26086.6322267,
+      "process_time": 1.640625,
+      "logical_cpus": 14,
+      "affinity_mask": 16383,
+      "system_times_100ns": {
+        "idle": 3407084218750,
+        "kernel": 3499948906250,
+        "user": 152118593750
+      },
+      "power_query_status": 0,
+      "reported_processor_power": [
+        {
+          "number": 0,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 1,
+          "max_mhz": 1700,
+          "current_mhz": 1457,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 2
+        },
+        {
+          "number": 2,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 2
+        },
+        {
+          "number": 3,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 4,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 5,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 6,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 7,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 8,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 9,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 10,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 11,
+          "max_mhz": 1700,
+          "current_mhz": 1457,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 2
+        },
+        {
+          "number": 12,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 13,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        }
+      ]
+    }
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 17.175199998746393,
+      "p95": 49.11606000023311,
+      "p99": 56.235431999994184
+    },
+    "wall_seconds": 2.224875800002337,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45604864,
+      "peak_working_set_bytes": 46194688
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "candidate": "production",
+    "condition": "long-lived",
+    "repeat": 1,
+    "cpu_seconds": 0.515625,
+    "rtf": 0.44946329138864716,
+    "gc_before": [
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      },
+      {
+        "collections": 6,
+        "collected": 179,
+        "uncollectable": 0
+      },
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      }
+    ],
+    "gc_after": [
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      },
+      {
+        "collections": 6,
+        "collected": 179,
+        "uncollectable": 0
+      },
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      }
+    ],
+    "telemetry_before": {
+      "perf_counter": 26086.664549,
+      "process_time": 1.640625,
+      "logical_cpus": 14,
+      "affinity_mask": 16383,
+      "system_times_100ns": {
+        "idle": 3407087500000,
+        "kernel": 3499952500000,
+        "user": 152119375000
+      },
+      "power_query_status": 0,
+      "reported_processor_power": [
+        {
+          "number": 0,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 1,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 2
+        },
+        {
+          "number": 2,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 2
+        },
+        {
+          "number": 3,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 4,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 5,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 6,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 7,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 8,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 9,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 10,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 11,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 1
+        },
+        {
+          "number": 12,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 13,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        }
+      ]
+    },
+    "telemetry_after": {
+      "perf_counter": 26088.8913197,
+      "process_time": 2.15625,
+      "logical_cpus": 14,
+      "affinity_mask": 16383,
+      "system_times_100ns": {
+        "idle": 3407348593750,
+        "kernel": 3500228281250,
+        "user": 152150781250
+      },
+      "power_query_status": 0,
+      "reported_processor_power": [
+        {
+          "number": 0,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 1,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 2,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 3,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 4,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 5,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 6,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 7,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 8,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 9,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 10,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 11,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 1
+        },
+        {
+          "number": 12,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 13,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        }
+      ]
+    }
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 10.251700001390418,
+      "p95": 27.243235001515124,
+      "p99": 37.0148660014823
+    },
+    "wall_seconds": 1.2890454999978829,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45789184,
+      "peak_working_set_bytes": 46194688
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "candidate": "production",
+    "condition": "long-lived",
+    "repeat": 2,
+    "cpu_seconds": 0.59375,
+    "rtf": 0.7757678064906494,
+    "gc_before": [
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      },
+      {
+        "collections": 6,
+        "collected": 179,
+        "uncollectable": 0
+      },
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      }
+    ],
+    "gc_after": [
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      },
+      {
+        "collections": 6,
+        "collected": 179,
+        "uncollectable": 0
+      },
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      }
+    ],
+    "telemetry_before": {
+      "perf_counter": 26088.9563524,
+      "process_time": 2.171875,
+      "logical_cpus": 14,
+      "affinity_mask": 16383,
+      "system_times_100ns": {
+        "idle": 3407356562500,
+        "kernel": 3500236406250,
+        "user": 152152187500
+      },
+      "power_query_status": 0,
+      "reported_processor_power": [
+        {
+          "number": 0,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 1,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 2,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 3,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 4,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 5,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 6,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 7,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 8,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 9,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 10,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 11,
+          "max_mhz": 1700,
+          "current_mhz": 1457,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 1
+        },
+        {
+          "number": 12,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 13,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        }
+      ]
+    },
+    "telemetry_after": {
+      "perf_counter": 26090.2497533,
+      "process_time": 2.765625,
+      "logical_cpus": 14,
+      "affinity_mask": 16383,
+      "system_times_100ns": {
+        "idle": 3407494218750,
+        "kernel": 3500385937500,
+        "user": 152182968750
+      },
+      "power_query_status": 0,
+      "reported_processor_power": [
+        {
+          "number": 0,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 1,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 2,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 3,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 4,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 5,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 6,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 7,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 8,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 9,
+          "max_mhz": 1200,
+          "current_mhz": 1200,
+          "limit_mhz": 1200,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 10,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 11,
+          "max_mhz": 1700,
+          "current_mhz": 1700,
+          "limit_mhz": 1700,
+          "max_idle": 11,
+          "current_idle": 2
+        },
+        {
+          "number": 12,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        },
+        {
+          "number": 13,
+          "max_mhz": 700,
+          "current_mhz": 700,
+          "limit_mhz": 700,
+          "max_idle": 11,
+          "current_idle": 3
+        }
+      ]
+    }
+  }
+]

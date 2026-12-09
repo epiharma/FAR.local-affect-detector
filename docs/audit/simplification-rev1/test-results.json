@@ -1,0 +1,27 @@
+{
+  "baseline_regressions": {
+    "tests": 69,
+    "passed": true,
+    "wall_seconds": 44.324,
+    "source": "executed before migration; tool session90734"
+  },
+  "baseline_independent": {
+    "tests": 14,
+    "passed": true
+  },
+  "current_regressions": {
+    "tests": 23,
+    "passed": true,
+    "log": "current-regressions.log"
+  },
+  "equivalence": {
+    "cases": 18,
+    "evaluations": 10577,
+    "scalar_states": 10577,
+    "exact": true
+  },
+  "known_harness_events": [
+    "First regression run: retired occurrence test needed migration; gap-boundary fixture needed valid terminal-fragment decay in expectation. Both corrected without changing numerical code.",
+    "Initial .1s four-channel one-frame differential fixture hit frozen baseline default logical capacity; selected differential one-frame cases use .03s on both sides. Mandatory full5s candidate stress was never shortened."
+  ]
+}

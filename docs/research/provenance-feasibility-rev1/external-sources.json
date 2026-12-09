@@ -1,0 +1,21 @@
+{
+  "review_date": "2026-12-09",
+  "sources": [
+    {
+      "url": "https://docs.python.org/3.14/c-api/threads.html",
+      "purpose": "Python object access, attached state and GIL; owned-buffer native sections"
+    },
+    {
+      "url": "https://docs.python.org/3.14/library/ctypes.html",
+      "purpose": "CDLL foreign calls and GIL"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/power/processor-power-information-str",
+      "purpose": "Interpret advisory processor power fields"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/powerbase/nf-powerbase-callntpowerinformation",
+      "purpose": "Read-only ProcessorInformation query interface"
+    }
+  ]
+}

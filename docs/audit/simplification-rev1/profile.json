@@ -1,0 +1,2114 @@
+{
+  "result": {
+    "kind": "silence",
+    "baseline": false,
+    "clock": "incrementing structural Clock",
+    "source_fingerprints": {
+      "far_local_affect_detector.detector": "56e032266d7f92e9b3c18f0fd2dbbed54456bb2f1a56fe307cb1ef710dca1b49",
+      "far_local_affect_detector.profile": "bb32089203e6786ea0f19b22adbf2bf6679c78d41e8a15342a70a89ee7a59ea9",
+      "far_local_affect_detector._spectral": "597b9f154ab17ef8b4ce87473d8ff19357734b0585929b3736de96c260924ca9",
+      "far_contracts.sensory": "5133398fcebd905619bf12e947a4846ad8964ca427de41dcc1dd50a3d77b1f5b"
+    },
+    "limits": {
+      "max_channels": 4,
+      "max_input_duration_ns": 250000000,
+      "max_raw_lookback_duration_ns": 100000000,
+      "max_states_per_operation": 8192,
+      "max_logical_state_bytes": 50331648,
+      "max_identity_utf8_bytes": 192,
+      "max_integer_bits": 128,
+      "max_frequency_knots": 32
+    },
+    "channels": 4,
+    "seconds": 1,
+    "completed_frames": 48000,
+    "wall": 5.525047399998584,
+    "cpu": 5.421875,
+    "rtf": 0.1809939223327308,
+    "states": 12480,
+    "latency_ms": {
+      "p50": 54.90124999960244,
+      "p95": 67.4678599983963,
+      "p99": 80.2327030014203,
+      "max": 80.8071999999811
+    },
+    "retained": {
+      "raw": 19200,
+      "values": 24,
+      "lanes": 4,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    "checkpoints": [],
+    "traced_current_peak": null,
+    "exposure_error": null,
+    "exposure_onset": null
+  },
+  "total_self": 5.34375,
+  "entries": [
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 251,
+      "name": "_snapshot",
+      "calls": 12480,
+      "self": 0.9218750000000001,
+      "cumulative": 3.25
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'get' of 'dict' objects>",
+      "calls": 341780,
+      "self": 0.5,
+      "cumulative": 0.9687500000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 197,
+      "name": "_evaluate",
+      "calls": 12480,
+      "self": 0.390625,
+      "cumulative": 4.40625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 263,
+      "name": "<genexpr>",
+      "calls": 287668,
+      "self": 0.328125,
+      "cumulative": 0.421875
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 1298,
+      "name": "__hash__",
+      "calls": 427124,
+      "self": 0.296875,
+      "cumulative": 0.53125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.hash>",
+      "calls": 427124,
+      "self": 0.23437500000000003,
+      "cumulative": 0.23437500000000003
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 780,
+      "name": "<genexpr>",
+      "calls": 352268,
+      "self": 0.203125,
+      "cumulative": 0.203125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asarray>",
+      "calls": 14616,
+      "self": 0.203125,
+      "cumulative": 0.203125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 269,
+      "name": "_drain",
+      "calls": 100,
+      "self": 0.171875,
+      "cumulative": 5.25
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.fsum>",
+      "calls": 49716,
+      "self": 0.171875,
+      "cumulative": 0.59375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 290,
+      "name": "_check_limits",
+      "calls": 12580,
+      "self": 0.15625,
+      "cumulative": 0.48437500000000006
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'append' of 'list' objects>",
+      "calls": 302297,
+      "self": 0.15625,
+      "cumulative": 0.15625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+      "line": 4,
+      "name": "spectrum",
+      "calls": 1496,
+      "self": 0.125,
+      "cumulative": 0.23437500000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.max>",
+      "calls": 131138,
+      "self": 0.125,
+      "cumulative": 0.203125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 102,
+      "name": "_now",
+      "calls": 12480,
+      "self": 0.09375,
+      "cumulative": 0.140625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 245,
+      "name": "_due",
+      "calls": 27360,
+      "self": 0.09375,
+      "cumulative": 0.1875
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 141,
+      "name": "_validate_affect",
+      "calls": 12480,
+      "self": 0.09375,
+      "cumulative": 0.140625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log1p>",
+      "calls": 237952,
+      "self": 0.09375,
+      "cumulative": 0.09375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 294,
+      "name": "<genexpr>",
+      "calls": 88060,
+      "self": 0.078125,
+      "cumulative": 0.078125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.len>",
+      "calls": 106165,
+      "self": 0.0625,
+      "cumulative": 0.0625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 66,
+      "name": "_wrapreduction",
+      "calls": 12800,
+      "self": 0.046875,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 267,
+      "name": "_from_int",
+      "calls": 12480,
+      "self": 0.046875,
+      "cumulative": 0.0625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 58,
+      "name": "_raw_fft",
+      "calls": 1496,
+      "self": 0.046875,
+      "cumulative": 0.0625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 113,
+      "name": "__post_init__",
+      "calls": 12480,
+      "self": 0.046875,
+      "cumulative": 0.1875
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 297,
+      "name": "<genexpr>",
+      "calls": 62900,
+      "self": 0.046875,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 143,
+      "name": "<genexpr>",
+      "calls": 49920,
+      "self": 0.046875,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 145,
+      "name": "_resource",
+      "calls": 40040,
+      "self": 0.046875,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sum>",
+      "calls": 12681,
+      "self": 0.046875,
+      "cumulative": 0.09375
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 291,
+      "name": "__eq__",
+      "calls": 12580,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 3006,
+      "name": "_max_dispatcher",
+      "calls": 12480,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reduce' of 'numpy.ufunc' objects>",
+      "calls": 14484,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 149,
+      "name": "_preflight",
+      "calls": 100,
+      "self": 0.015625,
+      "cumulative": 0.0625
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1468,
+      "name": "is_dataclass",
+      "calls": 300,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 774,
+      "name": "uuid4",
+      "calls": 12480,
+      "self": 0.015625,
+      "cumulative": 0.109375
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 710,
+      "name": "result_type",
+      "calls": 2992,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 748,
+      "name": "dot",
+      "calls": 13976,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_methods.py",
+      "line": 47,
+      "name": "_sum",
+      "calls": 1684,
+      "self": 0.015625,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 338,
+      "name": "_immutable",
+      "calls": 2400,
+      "self": 0.015625,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 335,
+      "name": "_ingest_slice",
+      "calls": 100,
+      "self": 0.015625,
+      "cumulative": 5.28125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 78,
+      "name": "detector_id",
+      "calls": 12480,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 172,
+      "name": "<genexpr>",
+      "calls": 495,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 82,
+      "name": "clock",
+      "calls": 24960,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 90,
+      "name": "profile",
+      "calls": 13081,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 94,
+      "name": "limits",
+      "calls": 25760,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.arange>",
+      "calls": 2992,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method __new__ of type object at 0x00007FFF00E56D90>",
+      "calls": 12521,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heappop>",
+      "calls": 12480,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.expm1>",
+      "calls": 50716,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.isfinite>",
+      "calls": 24960,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.stat>",
+      "calls": 15,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.urandom>",
+      "calls": 12480,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'values' of 'dict' objects>",
+      "calls": 26060,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'bit_length' of 'int' objects>",
+      "calls": 26956,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method from_bytes>",
+      "calls": 12489,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "calls": 100,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 424,
+      "name": "_classify_pyc",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1401,
+      "name": "_handle_fromlist",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 429,
+      "name": "_get_module_lock",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 304,
+      "name": "acquire",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 372,
+      "name": "release",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 736,
+      "name": "_init_module_attrs",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 914,
+      "name": "_load_unlocked",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1308,
+      "name": "_find_and_load_unlocked",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1360,
+      "name": "_find_and_load",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1131,
+      "name": "find_spec",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1243,
+      "name": "_find_spec",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 101,
+      "name": "_path_join",
+      "calls": 17,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 560,
+      "name": "spec_from_file_location",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 239,
+      "name": "cache_from_source",
+      "calls": 6,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 826,
+      "name": "get_code",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 947,
+      "name": "get_data",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1255,
+      "name": "_get_spec",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1357,
+      "name": "find_spec",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<frozen zipimport>",
+      "line": 67,
+      "name": "__init__",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1408,
+      "name": "_fill_cache",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 750,
+      "name": "create_module",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 457,
+      "name": "_validate_timestamp_pyc",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1331,
+      "name": "__init__",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 48,
+      "name": "_new_module",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1225,
+      "name": "__enter__",
+      "calls": 12,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1229,
+      "name": "__exit__",
+      "calls": 12,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 145,
+      "name": "_path_stat",
+      "calls": 15,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1337,
+      "name": "<genexpr>",
+      "calls": 8,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1352,
+      "name": "_get_spec",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 648,
+      "name": "parent",
+      "calls": 8,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 67,
+      "name": "_relax_case",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 448,
+      "name": "cb",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 466,
+      "name": "_lock_unlock_module",
+      "calls": 5,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 602,
+      "name": "__init__",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 79,
+      "name": "__init__",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 423,
+      "name": "__exit__",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 74,
+      "name": "__new__",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 173,
+      "name": "__exit__",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 139,
+      "name": "<genexpr>",
+      "calls": 18,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 966,
+      "name": "path_stats",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "line": 16,
+      "name": "now",
+      "calls": 12480,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 82,
+      "name": "remove",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 124,
+      "name": "setdefault",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 177,
+      "name": "_path_isabs",
+      "calls": 5,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1220,
+      "name": "_path_hooks",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1284,
+      "name": "find_spec",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 162,
+      "name": "__enter__",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 190,
+      "name": "_path_abspath",
+      "calls": 5,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1051,
+      "name": "create_module",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1059,
+      "name": "exec_module",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 809,
+      "name": "module_from_spec",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1233,
+      "name": "_path_importer_cache",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 158,
+      "name": "__init__",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 164,
+      "name": "_path_isfile",
+      "calls": 6,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 415,
+      "name": "__init__",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 483,
+      "name": "_call_with_frames_removed",
+      "calls": 15,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 656,
+      "name": "has_location",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 917,
+      "name": "__init__",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 942,
+      "name": "get_filename",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1040,
+      "name": "__init__",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 753,
+      "name": "exec_module",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 419,
+      "name": "__enter__",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 985,
+      "name": "find_spec",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 137,
+      "name": "_path_split",
+      "calls": 6,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 155,
+      "name": "_path_is_mode_type",
+      "calls": 7,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 89,
+      "name": "_unpack_uint32",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 169,
+      "name": "_path_isdir",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1449,
+      "name": "path_hook_for_FileFinder",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 232,
+      "name": "__init__",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 401,
+      "name": "_check_name_wrapper",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 494,
+      "name": "_verbose_message",
+      "calls": 19,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 635,
+      "name": "cached",
+      "calls": 7,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 369,
+      "name": "_get_cached",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 509,
+      "name": "_compile_bytecode",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Python314\\Lib\\functools.py",
+      "line": 35,
+      "name": "update_wrapper",
+      "calls": 16,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 776,
+      "name": "__iter__",
+      "calls": 50324,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 1,
+      "name": "<module>",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\__init__.py",
+      "line": 717,
+      "name": "__getattr__",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 1538,
+      "name": "interp",
+      "calls": 320,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\overrides.py",
+      "line": 86,
+      "name": "verify_matching_signatures",
+      "calls": 16,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\overrides.py",
+      "line": 145,
+      "name": "decorator",
+      "calls": 16,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\_inspect.py",
+      "line": 66,
+      "name": "getargs",
+      "calls": 32,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 133,
+      "name": "__post_init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1445,
+      "name": "fields",
+      "calls": 800,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1460,
+      "name": "<genexpr>",
+      "calls": 4800,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1879,
+      "name": "ravel",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\__init__.py",
+      "line": 28,
+      "name": "decorator",
+      "calls": 2,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2304,
+      "name": "sum",
+      "calls": 320,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\_inspect.py",
+      "line": 41,
+      "name": "iscode",
+      "calls": 32,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\_inspect.py",
+      "line": 13,
+      "name": "ismethod",
+      "calls": 32,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\_inspect.py",
+      "line": 26,
+      "name": "isfunction",
+      "calls": 32,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\__init__.py",
+      "line": 17,
+      "name": "set_module",
+      "calls": 2,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\overrides.py",
+      "line": 108,
+      "name": "array_function_dispatch",
+      "calls": 16,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<string>",
+      "line": 1,
+      "name": "<lambda>",
+      "calls": 32,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1993,
+      "name": "nonzero",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 679,
+      "name": "flatnonzero",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 48,
+      "name": "_wrapfunc",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 115,
+      "name": "empty_like",
+      "calls": 1496,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 675,
+      "name": "_flatnonzero_dispatcher",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\_inspect.py",
+      "line": 97,
+      "name": "getargspec",
+      "calls": 32,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 3011,
+      "name": "max",
+      "calls": 12480,
+      "self": 0.0,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1875,
+      "name": "_ravel_dispatcher",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1989,
+      "name": "_nonzero_dispatcher",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2299,
+      "name": "_sum_dispatcher",
+      "calls": 320,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_pytesttester.py",
+      "line": 75,
+      "name": "__init__",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py",
+      "line": 270,
+      "name": "iscomplexobj",
+      "calls": 320,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 191,
+      "name": "_bind",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 129,
+      "name": "_registration_size",
+      "calls": 101,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 23,
+      "name": "__call__",
+      "calls": 38948,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "__init__",
+      "calls": 12480,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_helper.py",
+      "line": 1,
+      "name": "<module>",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 1534,
+      "name": "_interp_dispatcher",
+      "calls": 320,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<string>",
+      "line": 13,
+      "name": "__eq__",
+      "calls": 397,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+      "line": 15,
+      "name": "concentration",
+      "calls": 188,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 301,
+      "name": "_trim",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 110,
+      "name": "_registration_preflight",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 235,
+      "name": "_validate",
+      "calls": 500,
+      "self": 0.0,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 385,
+      "name": "process",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 5.34375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 138,
+      "name": "<genexpr>",
+      "calls": 12580,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 232,
+      "name": "_integer",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 344,
+      "name": "<genexpr>",
+      "calls": 1000,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 345,
+      "name": "<lambda>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py",
+      "line": 171,
+      "name": "_is_type_dispatcher",
+      "calls": 320,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 46,
+      "name": "__post_init__",
+      "calls": 200,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 58,
+      "name": "__post_init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 74,
+      "name": "__post_init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 87,
+      "name": "__post_init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 74,
+      "name": "sensor_id",
+      "calls": 12580,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 268,
+      "name": "<genexpr>",
+      "calls": 1000,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 303,
+      "name": "<genexpr>",
+      "calls": 200,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 279,
+      "name": "<genexpr>",
+      "calls": 1500,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 346,
+      "name": "<genexpr>",
+      "calls": 1800,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 131,
+      "name": "<genexpr>",
+      "calls": 909,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 98,
+      "name": "_active",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 324,
+      "name": "rfft",
+      "calls": 1496,
+      "self": 0.0,
+      "cumulative": 0.0625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_helper.py",
+      "line": 180,
+      "name": "rfftfreq",
+      "calls": 1496,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 86,
+      "name": "state",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\__init__.py",
+      "line": 1,
+      "name": "<module>",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 116,
+      "name": "_fft_dispatcher",
+      "calls": 1496,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 360,
+      "name": "<genexpr>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'nonzero' of 'numpy.ndarray' objects>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'ravel' of 'numpy.ndarray' objects>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reshape' of 'numpy.ndarray' objects>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sum' of 'numpy.ndarray' objects>",
+      "calls": 1684,
+      "self": 0.0,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'tolist' of 'numpy.ndarray' objects>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asanyarray>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.frombuffer>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy._core._multiarray_umath.interp>",
+      "calls": 320,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.lib.array_utils.normalize_axis_index>",
+      "calls": 1496,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heappush>",
+      "calls": 10376,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heapify>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _weakref._remove_dead_weakref>",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.exp>",
+      "calls": 1000,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log10>",
+      "calls": 20792,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.listdir>",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt._path_splitroot>",
+      "calls": 5,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.fspath>",
+      "calls": 10,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__enter__' of '_thread.RLock' objects>",
+      "calls": 18,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__exit__' of '_thread.RLock' objects>",
+      "calls": 18,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _thread.allocate_lock>",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _thread.get_ident>",
+      "calls": 18,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'read' of '_io.BufferedReader' objects>",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__enter__' of '_io._IOBase' objects>",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__exit__' of '_io._IOBase' objects>",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _io.open_code>",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'pop' of 'dict' objects>",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'items' of 'dict' objects>",
+      "calls": 12900,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'update' of 'dict' objects>",
+      "calls": 16,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'copy' of 'list' objects>",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'extend' of 'list' objects>",
+      "calls": 403,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'pop' of 'list' objects>",
+      "calls": 13,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'remove' of 'list' objects>",
+      "calls": 9,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'add' of 'set' objects>",
+      "calls": 26,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'update' of 'set' objects>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'encode' of 'str' objects>",
+      "calls": 1600,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'replace' of 'str' objects>",
+      "calls": 6,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'join' of 'str' objects>",
+      "calls": 23,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'partition' of 'str' objects>",
+      "calls": 10,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'lower' of 'str' objects>",
+      "calls": 18,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'rfind' of 'str' objects>",
+      "calls": 12,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'rstrip' of 'str' objects>",
+      "calls": 57,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'rpartition' of 'str' objects>",
+      "calls": 22,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'startswith' of 'str' objects>",
+      "calls": 47,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'endswith' of 'str' objects>",
+      "calls": 73,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.__import__>",
+      "calls": 6,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.exec>",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.getattr>",
+      "calls": 6956,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.hasattr>",
+      "calls": 824,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.isinstance>",
+      "calls": 17621,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.issubclass>",
+      "calls": 320,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.min>",
+      "calls": 2184,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.setattr>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sorted>",
+      "calls": 200,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _imp.acquire_lock>",
+      "calls": 25,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _imp.release_lock>",
+      "calls": 25,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _imp.find_frozen>",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _imp.is_builtin>",
+      "calls": 4,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _imp.create_dynamic>",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _imp.exec_dynamic>",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _imp._fix_co_filename>",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method marshal.loads>",
+      "calls": 3,
+      "self": 0.0,
+      "cumulative": 0.0
+    }
+  ]
+}

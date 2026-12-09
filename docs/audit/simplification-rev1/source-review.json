@@ -1,0 +1,90 @@
+[
+  {
+    "path": "FAR.intellectual-artifacts\\FAR-architecture-and-design-specification.md",
+    "sha256": "13e8dd6f30b8851a8e7f389205c59fb7d797d8b9fb40820cd89831958c489f62"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-23-FAR-pain-bliss-design.md",
+    "sha256": "fa646fbf993a91bcd5ebcba8af85305e668d6bb0ed758ac11c0db47d63edcc29"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-24-FAR-clock-design.md",
+    "sha256": "80c027379c4a8ca6d210640ec7cc29b5f5f441c7f7b60ac54ca20bb0ba1bcb79"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-26-FAR-local-affect-detectors-design-rev2.md",
+    "sha256": "2b3dd2a927b87defc0ab04910f50c598403eb7b49948aff747b74cc53adb7db5"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-26-FAR-local-pain-bliss-design-rev1.md",
+    "sha256": "8eabdc602efeefbc8e31f8bbaf7b86f48d0d43095afc1cb6285375e467c11ec1"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-27-FAR-local-affect-detectors-design-rev3.md",
+    "sha256": "5c1f147234a3604b568e31f03b8c676a1784de0d817531649facf52566c93c8b"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-28-FAR-local-affect-detectors-design-rev4.md",
+    "sha256": "05793ca1ea0631cbc64581846d6c625d46255bd7da984c9913b035f3fb7016a5"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-29-FAR-acoustic-pain-detector-algorithmic-specification-rev1.md",
+    "sha256": "cadda26892c95c9ef61272ae5e2c7a6dcf0896ca1f65852d4b1d02466d6c691e"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-29-FAR-acoustic-pain-detector-implementation-readiness-review-rev1.md",
+    "sha256": "1587720ab94348e97a63cde0274f4f0401ad66542a172370fa29dbad2f6be729"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\FAR-audio-pain-streaming-state-compatibility-assessment-rev1.md",
+    "sha256": "826ed8738fb9a8696a395b43b3ec17eb1b835ad2cf9aeadbec770b124df62a36"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\FAR-audio-pain-streaming-state-implementation-proposal-rev1.md",
+    "sha256": "1676458aa0b3db9b1be32d7dada1849845380ea2b05047aa8ef5d8286e3d49e2"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\FAR-local-pain-streaming-state-design-rev1.md",
+    "sha256": "3474f63a5a6049a768f8416eeddb24d9885fd976859c06ba7256c4a70f5467f8"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\implementation-verification.md",
+    "sha256": "8d83904f1eea25a2c550369fd3258df87e59bbe5a76ee58a49b79fac3f7817cf"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-architecture-simplification-rev1.md",
+    "sha256": "f149f3666a51855d671e4d7cf73dcddafbfc1d407f40bc53adf40bd911159510"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-correctness-remediation-rev1.md",
+    "sha256": "e2cc63b93cadf6a83dbce2747497fc4a835cd6077c3def0278dcc4c54d89e770"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-independent-technical-audit-rev1.md",
+    "sha256": "83f3e39335480ba132053f8ecbd521251275106fd6c07792b65a3175cdb54757"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-performance-optimization-rev1.md",
+    "sha256": "e548bdbcb18f08dba6ac353b7404d2e4bd8b2fff34adbf42fb4a3795a6d8b065"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-performance-profiling-rev1.md",
+    "sha256": "b9e5f7752f39a853b87f9fd0422b1e4a80ce2edfbfa3ea87278d456863bcb471"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-simplified-architecture-audit-rev1.md",
+    "sha256": "0f09971d43af9e249dc56fe449ae048da1746d483114d3ed5d2bb56f0bd822d1"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\README.md",
+    "sha256": "d4edfdd5400ccf79f54ec2e5cfb360e6b140d8d6724a3ce074b6a295fef63efa"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\research\\audio-pain-detector-performance-feasibility-rev1.md",
+    "sha256": "834f3930760fec47556b388e6c2d07cd9ae1806bce77fef1b3ffa9bacba0f46b"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\research\\FAR-provenance-architecture-assessment-rev1.md",
+    "sha256": "b89dd754fc146d2370f6ba1c6c332cd1a89da184c3d3d03c110964f4761afe2d"
+  }
+]

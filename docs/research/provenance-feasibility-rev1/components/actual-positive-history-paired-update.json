@@ -1,0 +1,104 @@
+[
+  {
+    "representation": "flat",
+    "case": "actual-positive-history",
+    "logical_updates": 155,
+    "setup_wall": 3.479999941191636e-05,
+    "setup_cpu": 0.0,
+    "update_wall": 0.028182599999126978,
+    "update_cpu": 0.03125,
+    "update_latency_us": {
+      "p50": 91.8,
+      "p95": 860.5099999999989,
+      "p99": 1874.5200000000061,
+      "max": 2794.1
+    },
+    "repeat": 0,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "actual-positive-history",
+    "logical_updates": 155,
+    "setup_wall": 1.340000017080456e-05,
+    "setup_cpu": 0.0,
+    "update_wall": 0.6846196000005875,
+    "update_cpu": 0.484375,
+    "update_latency_us": {
+      "p50": 57.4,
+      "p95": 29469.309999999998,
+      "p99": 50251.17000000015,
+      "max": 80952.5
+    },
+    "repeat": 0,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "actual-positive-history",
+    "logical_updates": 155,
+    "setup_wall": 1.3500000932253897e-05,
+    "setup_cpu": 0.0,
+    "update_wall": 0.9825545999992755,
+    "update_cpu": 0.359375,
+    "update_latency_us": {
+      "p50": 28.9,
+      "p95": 30873.389999999905,
+      "p99": 118835.19000000035,
+      "max": 170059.2
+    },
+    "repeat": 1,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "flat",
+    "case": "actual-positive-history",
+    "logical_updates": 155,
+    "setup_wall": 9.300001693191007e-06,
+    "setup_cpu": 0.0,
+    "update_wall": 0.03744469999946887,
+    "update_cpu": 0.015625,
+    "update_latency_us": {
+      "p50": 75.7,
+      "p95": 693.7299999999999,
+      "p99": 3756.2680000000005,
+      "max": 5831.4
+    },
+    "repeat": 1,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "flat",
+    "case": "actual-positive-history",
+    "logical_updates": 155,
+    "setup_wall": 8.299997716676444e-06,
+    "setup_cpu": 0.0,
+    "update_wall": 0.03601729999718373,
+    "update_cpu": 0.015625,
+    "update_latency_us": {
+      "p50": 34.6,
+      "p95": 871.9999999999922,
+      "p99": 4830.376000000017,
+      "max": 6566.7
+    },
+    "repeat": 2,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "actual-positive-history",
+    "logical_updates": 155,
+    "setup_wall": 9.199997293762863e-06,
+    "setup_cpu": 0.0,
+    "update_wall": 1.1592987000003632,
+    "update_cpu": 0.421875,
+    "update_latency_us": {
+      "p50": 40.1,
+      "p95": 54612.92999999997,
+      "p99": 97225.56000000008,
+      "max": 124474.6
+    },
+    "repeat": 2,
+    "exact_equivalence": true
+  }
+]

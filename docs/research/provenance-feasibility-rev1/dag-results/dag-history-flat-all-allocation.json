@@ -1,0 +1,23 @@
+{
+  "kind": "flat",
+  "case": "dag-history",
+  "trace_replays": 1,
+  "updates": 155,
+  "versions_in_last_replay": 155,
+  "setup_wall": 7.74000000092201e-05,
+  "setup_cpu": 0.0,
+  "update_wall": 0.59770109999954,
+  "update_cpu": 0.578125,
+  "latency_us": {
+    "p50": 4239.5,
+    "p95": 9360.039999999995,
+    "p99": 11864.074000000002,
+    "max": 13051.6
+  },
+  "retention": "all",
+  "traced_current_peak": [
+    1481777,
+    1537114
+  ],
+  "allocation_scope": "active-producer-and-published-graphs"
+}

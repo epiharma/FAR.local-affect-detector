@@ -1,0 +1,14 @@
+--- baseline/far_local_affect_detector/profile.py
++++ current/far_local_affect_detector/profile.py
+@@ -153,11 +153,7 @@
+     max_channels: int = 4
+     max_input_duration_ns: int = 250000000
+     max_raw_lookback_duration_ns: int = 100000000
+-    max_retained_chunk_records: int = 20000
+-    max_retained_source_spans: int = 40000
+-    max_discontinuity_ids: int = 4000
+     max_states_per_operation: int = 8192
+-    max_batch_span_references: int = 1000000
+     max_logical_state_bytes: int = 50331648
+     max_identity_utf8_bytes: int = 192
+     max_integer_bits: int = 128

@@ -1,4 +1,3 @@
-"""Experimental uncalibrated Audio Pain state streaming."""
+"""Standalone acoustic pain computation with shared scalar affect states."""
 from .detector import AudioPainDetector
-from .contracts import LocalPainState, AudioPainStateBatch, AssessmentStatus, ContributionStatus, MechanismId, MechanismContribution, AudioEvaluationContext
 from .profile import *

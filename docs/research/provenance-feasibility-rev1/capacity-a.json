@@ -1,0 +1,10 @@
+{
+  "candidate": "a",
+  "keys_before": 10000,
+  "keys_after": 0,
+  "dict_bytes_before": 294992,
+  "dict_bytes_after": 294992,
+  "logical_chunk_charge_after": 0,
+  "source_file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\candidate-a\\far_local_affect_detector\\__init__.py",
+  "scope": "isolated private metadata retirement, not a sensor workload"
+}

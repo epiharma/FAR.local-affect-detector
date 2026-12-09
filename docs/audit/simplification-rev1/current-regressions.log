@@ -1,0 +1,28 @@
+test_clock_fault_fail_stop (test_simplified.ScalarTests.test_clock_fault_fail_stop) ... ok
+test_epoch_and_gap_no_ledgers (test_simplified.ScalarTests.test_epoch_and_gap_no_ledgers) ... ok
+test_exact_shared_shapes (test_simplified.ScalarTests.test_exact_shared_shapes) ... ok
+test_explicit_transition_atomic_reset (test_simplified.ScalarTests.test_explicit_transition_atomic_reset) ... ok
+test_gap_boundary (test_simplified.ScalarTests.test_gap_boundary) ... ok
+test_gap_f01_f02 (test_simplified.ScalarTests.test_gap_f01_f02) ... ok
+test_layout_and_partition_scalar_equivalence (test_simplified.ScalarTests.test_layout_and_partition_scalar_equivalence) ... ok
+test_lifecycle_and_cleanup_retry (test_simplified.ScalarTests.test_lifecycle_and_cleanup_retry) ... ok
+test_progressive_zero_repeated_time (test_simplified.ScalarTests.test_progressive_zero_repeated_time) ... ok
+test_received_cursor_not_evaluation_frontier (test_simplified.ScalarTests.test_received_cursor_not_evaluation_frontier) ... ok
+test_reject_contract_mutations (test_simplified.ScalarTests.test_reject_contract_mutations) ... ok
+test_resource_failure (test_simplified.ScalarTests.test_resource_failure) ... ok
+test_schedule_counts_all_rates_channels (test_simplified.ScalarTests.test_schedule_counts_all_rates_channels) ... ok
+test_transition_contract_rejects_coordinates (test_simplified.ScalarTests.test_transition_contract_rejects_coordinates) ... ok
+test_unknown_reset_resume (test_simplified.ScalarTests.test_unknown_reset_resume) ... ok
+test_valid_states_and_freezing (test_simplified.ScalarTests.test_valid_states_and_freezing) ... ok
+test_valid_subset_none_and_channel_max (test_simplified.ScalarTests.test_valid_subset_none_and_channel_max) ... ok
+test_anchored_unknown_gaps (test_sensory.SensoryContractsTests.test_anchored_unknown_gaps) ... ok
+test_existing_time_and_sensitivity_ports (test_sensory.SensoryContractsTests.test_existing_time_and_sensitivity_ports) ... ok
+test_immutable_generic_envelopes (test_sensory.SensoryContractsTests.test_immutable_generic_envelopes) ... ok
+test_scalar_affect_states_allow_zero_and_none (test_sensory.SensoryContractsTests.test_scalar_affect_states_allow_zero_and_none) ... ok
+test_strict_shapes_frames_and_time (test_sensory.SensoryContractsTests.test_strict_shapes_frames_and_time) ... ok
+unittest.case.FunctionTestCase (test_semantic_integer_types_and_structural_read_only_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.741s
+
+OK

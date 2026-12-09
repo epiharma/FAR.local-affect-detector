@@ -1,0 +1,155 @@
+[
+  {
+    "representation": "flat",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 0.020179099999950267,
+    "setup_cpu": 0.015625,
+    "update_wall": 0.1590777999990678,
+    "update_cpu": 0.125,
+    "update_latency_us": {
+      "p50": 2110.0,
+      "p95": 4413.719999999998,
+      "p99": 5878.430999999999,
+      "max": 6121.8
+    },
+    "repeat": 0,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 1.3407159999987925,
+    "setup_cpu": 0.421875,
+    "update_wall": 0.0027627999988908414,
+    "update_cpu": 0.0,
+    "update_latency_us": {
+      "p50": 29.1,
+      "p95": 40.57,
+      "p99": 348.6979999999984,
+      "max": 742.7
+    },
+    "repeat": 0,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "layer",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 0.025995500000135507,
+    "setup_cpu": 0.015625,
+    "update_wall": 0.006366500001604436,
+    "update_cpu": 0.015625,
+    "update_latency_us": {
+      "p50": 4.0,
+      "p95": 7.684999999999988,
+      "p99": 2255.972999999985,
+      "max": 5981.1
+    },
+    "repeat": 0,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "layer",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 0.03256070000134059,
+    "setup_cpu": 0.03125,
+    "update_wall": 0.009234299999661744,
+    "update_cpu": 0.0,
+    "update_latency_us": {
+      "p50": 8.8,
+      "p95": 31.094999999999885,
+      "p99": 3193.6479999999788,
+      "max": 8498.5
+    },
+    "repeat": 1,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 0.6528691999992589,
+    "setup_cpu": 0.5625,
+    "update_wall": 0.008965600001829443,
+    "update_cpu": 0.0,
+    "update_latency_us": {
+      "p50": 46.0,
+      "p95": 129.9849999999999,
+      "p99": 2136.080999999987,
+      "max": 5343.6
+    },
+    "repeat": 1,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "flat",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 0.02246180000292952,
+    "setup_cpu": 0.015625,
+    "update_wall": 0.10983850000047823,
+    "update_cpu": 0.09375,
+    "update_latency_us": {
+      "p50": 1586.85,
+      "p95": 3878.2599999999984,
+      "p99": 4410.839,
+      "max": 4420.1
+    },
+    "repeat": 1,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "flat",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 0.028683600001386367,
+    "setup_cpu": 0.03125,
+    "update_wall": 0.12221780000254512,
+    "update_cpu": 0.046875,
+    "update_latency_us": {
+      "p50": 1480.5,
+      "p95": 4198.694999999995,
+      "p99": 8720.114999999998,
+      "max": 9041.1
+    },
+    "repeat": 2,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 1.3040481000025466,
+    "setup_cpu": 0.5,
+    "update_wall": 0.006293899998127017,
+    "update_cpu": 0.0,
+    "update_latency_us": {
+      "p50": 43.8,
+      "p95": 64.195,
+      "p99": 1306.5559999999923,
+      "max": 3183.2
+    },
+    "repeat": 2,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "layer",
+    "case": "history-10000",
+    "logical_updates": 64,
+    "setup_wall": 0.03542300000117393,
+    "setup_cpu": 0.015625,
+    "update_wall": 0.007312800000363495,
+    "update_cpu": 0.0,
+    "update_latency_us": {
+      "p50": 4.1,
+      "p95": 6.234999999999993,
+      "p99": 2606.074999999982,
+      "max": 7001.9
+    },
+    "repeat": 2,
+    "exact_equivalence": true
+  }
+]

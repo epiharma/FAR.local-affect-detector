@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "local_links": 11,
+  "python311_syntax": true,
+  "independent_final_source_fingerprints_match": true,
+  "actual_agent_clock_pairs": 18,
+  "baseline_files": 1314,
+  "current_regressions": 23,
+  "independent_tests": 20,
+  "exact_evaluations": 10577,
+  "full_exposure": true,
+  "full_stress": true,
+  "packaging": "BLOCKED setuptools.build_meta",
+  "integration": "EXCLUDED"
+}

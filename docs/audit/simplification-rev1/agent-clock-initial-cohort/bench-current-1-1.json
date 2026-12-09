@@ -1,0 +1,43 @@
+{
+  "kind": "silence",
+  "baseline": false,
+  "channels": 1,
+  "seconds": 1,
+  "completed_frames": 48000,
+  "wall": 0.6414612999978999,
+  "cpu": 0.625,
+  "rtf": 1.5589405003907078,
+  "states": 3120,
+  "latency_ms": {
+    "p50": 5.930249999437365,
+    "p95": 9.52687000062724,
+    "p99": 11.605516998752138,
+    "max": 11.716099998011487
+  },
+  "retained": {
+    "raw": 4800,
+    "values": 6,
+    "lanes": 1,
+    "active_gaps": 0,
+    "registration": true,
+    "owner_keys": [
+      "_clock",
+      "_detector_id",
+      "_frontier",
+      "_lanes",
+      "_last_time",
+      "_limits",
+      "_profile",
+      "_registration",
+      "_sensor_id",
+      "_specs",
+      "_state",
+      "_timeline",
+      "_values"
+    ]
+  },
+  "checkpoints": [],
+  "traced_current_peak": null,
+  "exposure_error": null,
+  "exposure_onset": null
+}

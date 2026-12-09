@@ -1,0 +1,104 @@
+[
+  {
+    "representation": "flat",
+    "case": "history-10000-repeated",
+    "logical_updates": 256,
+    "setup_wall": 0.030256199999712408,
+    "setup_cpu": 0.015625,
+    "update_wall": 0.19780309999987367,
+    "update_cpu": 0.109375,
+    "update_latency_us": {
+      "p50": 1.65,
+      "p95": 4219.825,
+      "p99": 7596.624999999995,
+      "max": 13593.2
+    },
+    "repeat": 0,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "history-10000-repeated",
+    "logical_updates": 256,
+    "setup_wall": 0.6217121999980009,
+    "setup_cpu": 0.515625,
+    "update_wall": 0.0028423000003385823,
+    "update_cpu": 0.0,
+    "update_latency_us": {
+      "p50": 0.4,
+      "p95": 41.6,
+      "p99": 45.34499999999998,
+      "max": 53.6
+    },
+    "repeat": 0,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "history-10000-repeated",
+    "logical_updates": 256,
+    "setup_wall": 0.7986598999996204,
+    "setup_cpu": 0.5,
+    "update_wall": 0.004121099998883437,
+    "update_cpu": 0.0,
+    "update_latency_us": {
+      "p50": 0.3,
+      "p95": 30.925,
+      "p99": 225.9799999999979,
+      "max": 1213.8
+    },
+    "repeat": 1,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "flat",
+    "case": "history-10000-repeated",
+    "logical_updates": 256,
+    "setup_wall": 0.036121400000411086,
+    "setup_cpu": 0.046875,
+    "update_wall": 0.35409949999666424,
+    "update_cpu": 0.1875,
+    "update_latency_us": {
+      "p50": 2.5,
+      "p95": 10549.8,
+      "p99": 14917.284999999998,
+      "max": 18020.3
+    },
+    "repeat": 1,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "flat",
+    "case": "history-10000-repeated",
+    "logical_updates": 256,
+    "setup_wall": 0.029744299998128554,
+    "setup_cpu": 0.03125,
+    "update_wall": 0.13811470000291592,
+    "update_cpu": 0.109375,
+    "update_latency_us": {
+      "p50": 1.5,
+      "p95": 2435.725,
+      "p99": 5459.804999999981,
+      "max": 10433.6
+    },
+    "repeat": 2,
+    "exact_equivalence": true
+  },
+  {
+    "representation": "tree",
+    "case": "history-10000-repeated",
+    "logical_updates": 256,
+    "setup_wall": 0.8791184000001522,
+    "setup_cpu": 0.46875,
+    "update_wall": 0.004961999999068212,
+    "update_cpu": 0.015625,
+    "update_latency_us": {
+      "p50": 0.5,
+      "p95": 52.1,
+      "p99": 80.5,
+      "max": 2203.7
+    },
+    "repeat": 2,
+    "exact_equivalence": true
+  }
+]

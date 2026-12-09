@@ -1,0 +1,669 @@
+[
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "actual-1ch-10ms",
+      "actual-1ch-10ms-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 1.5515704000026744
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "actual-2ch-10ms",
+      "actual-2ch-10ms-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 2.466845299997658
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 13.368143399999099
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "actual-irregular",
+      "actual-irregular-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 1.398503399999754
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "actual-one-frame",
+      "actual-one-frame-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 3.7808803000007174
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "actual-positive-history",
+      "actual-positive-history-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 3.0455060999993293
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "actual-lagged",
+      "actual-lagged-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 2.5797772000005352
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "actual-gap-epoch",
+      "actual-gap-epoch-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 1.4658941000016057
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "history-100",
+      "history-100-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 1.5981659999997646
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "history-100-repeated",
+      "history-100-repeated-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 2.918765100002929
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "history-1000",
+      "history-1000-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 1.9960376000017277
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "history-1000-repeated",
+      "history-1000-repeated-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 4.276418899997225
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "history-10000",
+      "history-10000-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 10.111647099998663
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "bench",
+      "history-10000-repeated",
+      "history-10000-repeated-bench-layer",
+      "layer"
+    ],
+    "returncode": 0,
+    "wall": 31.528296299999056
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-three-way-paired",
+      "include-layer"
+    ],
+    "returncode": 0,
+    "wall": 4.87510690000272
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-allocation-active-flat-last",
+      "flat",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 1.3469633999993675
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-allocation-active-flat-all",
+      "flat",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 1.3359386999982235
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-allocation-active-tree-last",
+      "tree",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 1.3025027999974554
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-allocation-active-tree-all",
+      "tree",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 3.4572041999999783
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-allocation-active-layer-last",
+      "layer",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 2.276771099997859
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-4ch-10ms",
+      "actual-4ch-10ms-allocation-active-layer-all",
+      "layer",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 3.6012432000025
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "actual-positive-history",
+      "actual-positive-history-three-way-paired",
+      "include-layer"
+    ],
+    "returncode": 0,
+    "wall": 2.732012100001157
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-positive-history",
+      "actual-positive-history-allocation-active-flat-last",
+      "flat",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 1.1130595999966317
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-positive-history",
+      "actual-positive-history-allocation-active-flat-all",
+      "flat",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 2.4905776000014157
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-positive-history",
+      "actual-positive-history-allocation-active-tree-last",
+      "tree",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 2.9839548999989347
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-positive-history",
+      "actual-positive-history-allocation-active-tree-all",
+      "tree",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 3.1649843999985023
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-positive-history",
+      "actual-positive-history-allocation-active-layer-last",
+      "layer",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 0.8649499999992258
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-positive-history",
+      "actual-positive-history-allocation-active-layer-all",
+      "layer",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 0.8495695000019623
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "actual-one-frame",
+      "actual-one-frame-three-way-paired",
+      "include-layer"
+    ],
+    "returncode": 0,
+    "wall": 7.781848599999648
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-one-frame",
+      "actual-one-frame-allocation-active-flat-last",
+      "flat",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 2.1072816000014427
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-one-frame",
+      "actual-one-frame-allocation-active-flat-all",
+      "flat",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 1.0383366999994905
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-one-frame",
+      "actual-one-frame-allocation-active-tree-last",
+      "tree",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 10.041182900000422
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-one-frame",
+      "actual-one-frame-allocation-active-tree-all",
+      "tree",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 11.538705899998604
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-one-frame",
+      "actual-one-frame-allocation-active-layer-last",
+      "layer",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 1.718415899998945
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "actual-one-frame",
+      "actual-one-frame-allocation-active-layer-all",
+      "layer",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 1.4086655999999493
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "history-10000",
+      "history-10000-three-way-paired",
+      "include-layer"
+    ],
+    "returncode": 0,
+    "wall": 7.475774399998045
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000",
+      "history-10000-allocation-active-flat-last",
+      "flat",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 2.1327590000000782
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000",
+      "history-10000-allocation-active-flat-all",
+      "flat",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 2.0561726999985694
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000",
+      "history-10000-allocation-active-tree-last",
+      "tree",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 3.761021599999367
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000",
+      "history-10000-allocation-active-tree-all",
+      "tree",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 4.131164700000227
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000",
+      "history-10000-allocation-active-layer-last",
+      "layer",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 2.593591299999389
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000",
+      "history-10000-allocation-active-layer-all",
+      "layer",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 2.983190700000705
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "paired-update",
+      "history-10000-repeated",
+      "history-10000-repeated-three-way-paired",
+      "include-layer"
+    ],
+    "returncode": 0,
+    "wall": 18.73793239999941
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000-repeated",
+      "history-10000-repeated-allocation-active-flat-last",
+      "flat",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 4.784764100000757
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000-repeated",
+      "history-10000-repeated-allocation-active-flat-all",
+      "flat",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 3.5151982999996108
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000-repeated",
+      "history-10000-repeated-allocation-active-tree-last",
+      "tree",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 7.440142799998284
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000-repeated",
+      "history-10000-repeated-allocation-active-tree-all",
+      "tree",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 6.28368380000029
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000-repeated",
+      "history-10000-repeated-allocation-active-layer-last",
+      "layer",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 4.096634199999244
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\component_worker.py",
+      "allocation-active",
+      "history-10000-repeated",
+      "history-10000-repeated-allocation-active-layer-all",
+      "layer",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 4.015340000001743
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "timer": "process_time_ns; process calls only",
+  "total_self": 5.34375,
+  "categories": {
+    "Scalar aggregation/validity": 0.9218750000000001,
+    "Shared containers/hash/support": 2.265625,
+    "DSP/window extraction/math": 1.234375,
+    "Scheduling": 0.265625,
+    "Resource accounting": 0.203125,
+    "Clock reads": 0.09375,
+    "Shared public validation/input shape support": 0.21875,
+    "UUID generation": 0.109375,
+    "Input validation": 0.015625,
+    "Sample ingestion/continuity": 0.015625,
+    "Immutable record construction": 0.0,
+    "Process/batch assembly self": 0.0
+  },
+  "retired_operations_executed": false
+}

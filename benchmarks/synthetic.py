@@ -41,7 +41,15 @@ def run(seconds, channels, block_ms, exposure=False, trace=False):
     source=ManualTimeSource();clock=AgentClock(source);clock.start()
     reg=AudioRegistration('synthetic','session','epoch','adc',rate,ids);sensor=uuid4()
     detector=AudioPainDetector(sensor_id=sensor,detector_id=uuid4(),clock=clock.view,profile=profile);detector.start()
-    times=[];states=refs=peak_chunks=peak_spans=0;positive_frame=None;max_error=0.;last_e=0.
+    times=[];states=0;peak_raw=0;positive_frame=None;max_error=0.;last_e=0.
+    if exposure:
+        original=detector._evaluate
+        def observe(c,m,a,b):
+            nonlocal positive_frame
+            result=original(c,m,a,b)
+            if m.value=='exposure' and positive_frame is None and detector.profile.exposure.exposure_response(detector._lanes[c].exposure)>0:positive_frame=b
+            return result
+        detector._evaluate=observe
     if trace:tracemalloc.start()
     start=time.perf_counter()
     for frame in range(0,int(seconds*rate),block):
@@ -51,11 +59,9 @@ def run(seconds, channels, block_ms, exposure=False, trace=False):
         audio=InterleavedAudio(ids,np.repeat(x.astype(np.float32)[:,None],channels,axis=1).tobytes())
         chunk=SensoryChunk(uuid4(),sensor,EvidenceInterval(TemporalStatus.UNSYNCHRONIZED,None,None,None),AudioPayload(reg,frame,frame+n,audio))
         before=time.perf_counter();out=detector.process(chunk);times.append(time.perf_counter()-before)
-        states+=len(out.states);refs+=sum(len(s.source_evidence)+sum(len(v.source_evidence) for v in s.mechanisms) for s in out.states)
-        peak_chunks=max(peak_chunks,len(detector._chunks));peak_spans=max(peak_spans,sum(len(l.lineage) for l in detector._lanes.values()))
+        states+=len(out.signals)
+        peak_raw=max(peak_raw,sum(len(l.raw) for l in detector._lanes.values()))
         if exposure:
-            for state in out.states:
-                if positive_frame is None and state.known_intensity_lower_bound>0:positive_frame=state.context.frontier_frame
             last_e=detector._lanes['ch0'].exposure
             elapsed=detector._lanes['ch0'].exposure_end/rate;load=(18/35)**1.1
             expected=3.5*load*(-math.expm1(-min(elapsed,30)/35))*math.exp(-max(0,elapsed-30)/35)
@@ -64,7 +70,7 @@ def run(seconds, channels, block_ms, exposure=False, trace=False):
     wall=time.perf_counter()-start;heap=tracemalloc.get_traced_memory() if trace else None
     if trace:tracemalloc.stop()
     detector.close();assert detector.state is DetectorState.CLOSED
-    result=dict(seconds=seconds,channels=channels,block_ms=block_ms,traced=trace,process_ms_percentiles=dict(zip(('p50','p95','p99'),[float(v) for v in np.percentile(times,[50,95,99])*1000])),wall_seconds=wall,states=states,span_references=refs,peak_retained_chunks=peak_chunks,peak_exposure_spans=peak_spans,traced_current_peak_bytes=heap,process_memory=process_memory(),last_borrowed_pcm_bytes=len(audio.samples),retained_ndarray_bytes=0)
+    result=dict(seconds=seconds,channels=channels,block_ms=block_ms,traced=trace,process_ms_percentiles=dict(zip(('p50','p95','p99'),[float(v) for v in np.percentile(times,[50,95,99])*1000])),wall_seconds=wall,states=states,peak_retained_sample_count=peak_raw,traced_current_peak_bytes=heap,process_memory=process_memory(),last_borrowed_pcm_bytes=len(audio.samples),retained_ndarray_bytes=0)
     if exposure:
         load=(18/35)**1.1;crossing=-35*math.log(1-.75/(3.5*load));expected_first=(math.floor(crossing/.004)+1)*192
         assert positive_frame==expected_first,(positive_frame,expected_first)

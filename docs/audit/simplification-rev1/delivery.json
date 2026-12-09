@@ -1,0 +1,32 @@
+[
+  {
+    "frames": 480,
+    "input_ms": 10.0,
+    "states": 23,
+    "wall_ms": 1.0402,
+    "first_positive_after_entry_ms": 0.7121,
+    "positive_snapshot_return_to_caller_ms": 0.3281,
+    "detected_at_to_clock_after_return_ms": 0.3367,
+    "actual_AgentClock": true
+  },
+  {
+    "frames": 4800,
+    "input_ms": 100.0,
+    "states": 300,
+    "wall_ms": 18.7514,
+    "first_positive_after_entry_ms": 0.4985,
+    "positive_snapshot_return_to_caller_ms": 18.2529,
+    "detected_at_to_clock_after_return_ms": 18.262,
+    "actual_AgentClock": true
+  },
+  {
+    "frames": 12000,
+    "input_ms": 250.0,
+    "states": 768,
+    "wall_ms": 43.5045,
+    "first_positive_after_entry_ms": 0.4401,
+    "positive_snapshot_return_to_caller_ms": 43.0644,
+    "detected_at_to_clock_after_return_ms": 43.0718,
+    "actual_AgentClock": true
+  }
+]

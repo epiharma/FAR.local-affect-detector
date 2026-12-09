@@ -1,0 +1,1472 @@
+{
+  "documents": [
+    {
+      "path": "FAR.local-affect-detector/docs/implementation-verification.md",
+      "role": "historical implementation verification",
+      "exists": true,
+      "sha256": "8d83904f1eea25a2c550369fd3258df87e59bbe5a76ee58a49b79fac3f7817cf",
+      "lines": 233,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# Audio Pain streaming-state implementation and verification"
+        },
+        {
+          "line": 9,
+          "text": "## Authority and revisions"
+        },
+        {
+          "line": 36,
+          "text": "## Design evidence actually reviewed"
+        },
+        {
+          "line": 56,
+          "text": "## Applied approvals and superseded requirements"
+        },
+        {
+          "line": 74,
+          "text": "## Implemented files and interfaces"
+        },
+        {
+          "line": 107,
+          "text": "## DSP, source time and resources"
+        },
+        {
+          "line": 143,
+          "text": "## Verification performed"
+        },
+        {
+          "line": 198,
+          "text": "## Measured runtime limits and final verdict"
+        }
+      ]
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/audio-pain-detector-independent-technical-audit-rev1.md",
+      "role": "historical independent audit",
+      "exists": true,
+      "sha256": "83f3e39335480ba132053f8ecbd521251275106fd6c07792b65a3175cdb54757",
+      "lines": 190,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# Audio Pain Detector \u2014 Independent Technical Audit, Revision 1"
+        },
+        {
+          "line": 5,
+          "text": "## Executive summary and separate verdicts"
+        },
+        {
+          "line": 19,
+          "text": "## Baseline and authority"
+        },
+        {
+          "line": 51,
+          "text": "## Requirement \u2192 implementation \u2192 evidence matrix"
+        },
+        {
+          "line": 81,
+          "text": "## DSP and numerical audit"
+        },
+        {
+          "line": 102,
+          "text": "## Confirmed findings register"
+        },
+        {
+          "line": 104,
+          "text": "### F01 \u2014 P1: future notification silently skips an unclassified missing interval"
+        },
+        {
+          "line": 114,
+          "text": "### F02 \u2014 P1: a different open gap disables rejection of an old contradictory refinement"
+        },
+        {
+          "line": 124,
+          "text": "### F03 \u2014 P2: LocalPainState constructor does not establish contributor provenance consistency"
+        },
+        {
+          "line": 134,
+          "text": "### F04 \u2014 P2: identical duplicate evidence spans are accepted by public constructors"
+        },
+        {
+          "line": 144,
+          "text": "### F05 \u2014 P2: measured real-time target remains unmet"
+        },
+        {
+          "line": 154,
+          "text": "### F06 \u2014 P4: installed packaging and historical performance reproducibility remain unverified"
+        },
+        {
+          "line": 158,
+          "text": "### F07 \u2014 P4: historical \u201ctraversals\u201d metric overstates what was instrumented"
+        },
+        {
+          "line": 162,
+          "text": "### H01 \u2014 P3 documentary ambiguity (UNVERIFIED), not a confirmed numerical defect"
+        },
+        {
+          "line": 166,
+          "text": "## Provenance, resource, lifecycle and test assessment"
+        },
+        {
+          "line": 178,
+          "text": "## Packaging and compatibility assessment"
+        },
+        {
+          "line": 188,
+          "text": "## Remediation boundary"
+        }
+      ]
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/audio-pain-detector-performance-profiling-rev1.md",
+      "role": "historical pre-remediation profile",
+      "exists": true,
+      "sha256": "b9e5f7752f39a853b87f9fd0422b1e4a80ce2edfbfa3ea87278d456863bcb471",
+      "lines": 198,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# Audio Pain Detector \u2014 Performance Profiling, Revision 1"
+        },
+        {
+          "line": 5,
+          "text": "## Method and environment"
+        },
+        {
+          "line": 20,
+          "text": "## Baseline reproduction and variability"
+        },
+        {
+          "line": 43,
+          "text": "## Representative benchmark matrix"
+        },
+        {
+          "line": 67,
+          "text": "## CPU attribution"
+        },
+        {
+          "line": 109,
+          "text": "## Allocation and immutable publication"
+        },
+        {
+          "line": 130,
+          "text": "## Provenance and history scaling"
+        },
+        {
+          "line": 148,
+          "text": "## Channel scaling and output costs"
+        },
+        {
+          "line": 158,
+          "text": "## Internal detection versus caller visibility"
+        },
+        {
+          "line": 172,
+          "text": "## Real-time/backlog assessment"
+        },
+        {
+          "line": 180,
+          "text": "## Prioritized optimization backlog \u2014 recommendations only"
+        }
+      ]
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/audio-pain-detector-correctness-remediation-rev1.md",
+      "role": "historical correctness remediation",
+      "exists": true,
+      "sha256": "e2cc63b93cadf6a83dbce2747497fc4a835cd6077c3def0278dcc4c54d89e770",
+      "lines": 146,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# Audio Pain Detector \u2014 Correctness Remediation, Revision 1"
+        },
+        {
+          "line": 5,
+          "text": "## Executive summary and verdicts"
+        },
+        {
+          "line": 20,
+          "text": "## Baseline and reviewed authority"
+        },
+        {
+          "line": 38,
+          "text": "## Defects, root causes and applied fixes"
+        },
+        {
+          "line": 47,
+          "text": "### F01/F02 admission details"
+        },
+        {
+          "line": 57,
+          "text": "### F03/F04 validation details"
+        },
+        {
+          "line": 65,
+          "text": "## Exact source changes"
+        },
+        {
+          "line": 75,
+          "text": "## Permanent regression tests"
+        },
+        {
+          "line": 89,
+          "text": "## Verification results"
+        },
+        {
+          "line": 102,
+          "text": "### Numerical equivalence"
+        },
+        {
+          "line": 110,
+          "text": "### Long exposure"
+        },
+        {
+          "line": 123,
+          "text": "## Failure atomicity and resource implications"
+        },
+        {
+          "line": 129,
+          "text": "## Correctness-verified performance baseline"
+        },
+        {
+          "line": 140,
+          "text": "## Repository integrity and remaining limits"
+        }
+      ]
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/audio-pain-detector-performance-optimization-rev1.md",
+      "role": "latest optimization report",
+      "exists": true,
+      "sha256": "e548bdbcb18f08dba6ac353b7404d2e4bd8b2fff34adbf42fb4a3795a6d8b065",
+      "lines": 259,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# Audio Pain Detector Performance Optimization \u2014 Revision 1"
+        },
+        {
+          "line": 5,
+          "text": "## Executive summary and verdicts"
+        },
+        {
+          "line": 13,
+          "text": "## Reference implementation and controlled methodology"
+        },
+        {
+          "line": 25,
+          "text": "## Corrected baseline reproduction and phase history"
+        },
+        {
+          "line": 40,
+          "text": "### Implementation and complexity"
+        },
+        {
+          "line": 52,
+          "text": "## Correctness verification"
+        },
+        {
+          "line": 63,
+          "text": "### Complete long exposure/decay fixture"
+        },
+        {
+          "line": 69,
+          "text": "## Final primary performance"
+        },
+        {
+          "line": 79,
+          "text": "### Alternating fresh-process baseline/final comparison"
+        },
+        {
+          "line": 90,
+          "text": "### Sustained execution and headroom"
+        },
+        {
+          "line": 102,
+          "text": "## Representative stimuli, partitions and channel scaling"
+        },
+        {
+          "line": 146,
+          "text": "## Final CPU breakdown and operation counts"
+        },
+        {
+          "line": 178,
+          "text": "### Measured retirement refinement"
+        },
+        {
+          "line": 193,
+          "text": "## Allocations, ownership and resource accounting"
+        },
+        {
+          "line": 212,
+          "text": "## Mandatory complete-target one-frame stress attempt"
+        },
+        {
+          "line": 226,
+          "text": "## Internal detection-to-return latency"
+        },
+        {
+          "line": 238,
+          "text": "## Prioritized remaining work"
+        },
+        {
+          "line": 250,
+          "text": "## Artifacts, production scope and repository integrity"
+        }
+      ]
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/optimization-rev1/README.md",
+      "role": "latest evidence methodology",
+      "exists": true,
+      "sha256": "e43a84a6915b1d235942e41fa687bf53125188b9bccc51b68a3eb13c4ca43526",
+      "lines": 43,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# Performance optimization evidence \u2014 revision 1"
+        }
+      ]
+    },
+    {
+      "path": "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-local-pain-streaming-state-design-rev1.md",
+      "role": "approved temporal/state principles; withdrawn numerical choices distinguished",
+      "exists": true,
+      "sha256": "3474f63a5a6049a768f8416eeddb24d9885fd976859c06ba7256c4a70f5467f8",
+      "lines": 167,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# FAR \u2014 Local Pain Detector: Streaming State Design"
+        },
+        {
+          "line": 8,
+          "text": "## 1. Context and change of direction"
+        },
+        {
+          "line": 16,
+          "text": "## 2. Parallel sensory streams \u2014 approved conceptual model"
+        },
+        {
+          "line": 34,
+          "text": "## 3. Decision 1 \u2014 Mechanism-specific temporal processing (APPROVED)"
+        },
+        {
+          "line": 43,
+          "text": "## 4. Decision 2 \u2014 Progressive asynchronous pain detection (APPROVED)"
+        },
+        {
+          "line": 55,
+          "text": "## 5. Decision 3 \u2014 Mechanism-owned contribution lifecycle (APPROVED)"
+        },
+        {
+          "line": 69,
+          "text": "## 6. Decision 4 \u2014 Pain as a state stream; explicit zero (APPROVED)"
+        },
+        {
+          "line": 84,
+          "text": "## 7. Decision 5 \u2014 Output on every completed evaluation (APPROVED)"
+        },
+        {
+          "line": 99,
+          "text": "### Pending clarification \u2014 evaluation boundary (NOT APPROVED)"
+        },
+        {
+          "line": 109,
+          "text": "## 8. Conceptual dataflow"
+        },
+        {
+          "line": 130,
+          "text": "## 9. Decision register"
+        },
+        {
+          "line": 144,
+          "text": "## 10. Conflicts and implementation blockers"
+        },
+        {
+          "line": 146,
+          "text": "### Architectural contract reconciliation \u2014 OPEN"
+        },
+        {
+          "line": 155,
+          "text": "### Previously identified implementation blockers \u2014 STILL OPEN"
+        },
+        {
+          "line": 163,
+          "text": "## 11. Implementation status"
+        }
+      ]
+    },
+    {
+      "path": "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-audio-pain-streaming-state-implementation-proposal-rev1.md",
+      "role": "A/B/C/D1/D2/D3/E approval updates supersede earlier blocked sections",
+      "exists": true,
+      "sha256": "1676458aa0b3db9b1be32d7dada1849845380ea2b05047aa8ef5d8286e3d49e2",
+      "lines": 413,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# FAR Audio Pain Streaming State \u2014 Implementation Proposal"
+        },
+        {
+          "line": 10,
+          "text": "## 1. Scope and approval boundary"
+        },
+        {
+          "line": 30,
+          "text": "## 2. Gate A \u2014 output boundary choices"
+        },
+        {
+          "line": 41,
+          "text": "## 3. Gate B \u2014 approved state representation; implementation gated by D/E"
+        },
+        {
+          "line": 43,
+          "text": "### 3.1 Preserve occurrence semantics"
+        },
+        {
+          "line": 49,
+          "text": "### 3.2 Incomplete assessments need an explicit contract decision"
+        },
+        {
+          "line": 53,
+          "text": "### 3.3 Gate B state declarations (Python >=3.11)"
+        },
+        {
+          "line": 130,
+          "text": "### 3.4 Validation, ownership and timestamp semantics"
+        },
+        {
+          "line": 166,
+          "text": "## 4. Gate C \u2014 approved asynchronous aggregation and validity"
+        },
+        {
+          "line": 174,
+          "text": "### Per-mechanism contribution lifecycle"
+        },
+        {
+          "line": 186,
+          "text": "### Processing order and intervals"
+        },
+        {
+          "line": 192,
+          "text": "## 5. Gate E \u2014 new proposed DSP and intrinsic profile"
+        },
+        {
+          "line": 194,
+          "text": "### 5.1 Common numerical/format conventions"
+        },
+        {
+          "line": 206,
+          "text": "### 5.2 Complete candidate schedule/response fixture"
+        },
+        {
+          "line": 221,
+          "text": "### 5.3 Typed configuration proposal"
+        },
+        {
+          "line": 255,
+          "text": "## 6. Gate D \u2014 blockers under streaming-state output"
+        },
+        {
+          "line": 257,
+          "text": "### D1 Exact exposure lineage \u2014 finite-session policy approved"
+        },
+        {
+          "line": 269,
+          "text": "### D2 Unknown gap aliases \u2014 anchored policy approved"
+        },
+        {
+          "line": 275,
+          "text": "#### Approved D2 policy \u2014 caller-qualified gap correlation"
+        },
+        {
+          "line": 283,
+          "text": "### D3 Partial temporal mapping \u2014 UNSYNCHRONIZED-only initial scope approved"
+        },
+        {
+          "line": 289,
+          "text": "## 7. Discontinuity, errors and finalization \u2014 conditional proposal"
+        },
+        {
+          "line": 299,
+          "text": "## 8. Proposed resource/performance policy"
+        },
+        {
+          "line": 323,
+          "text": "## 9. Concrete future file/dependency plan"
+        },
+        {
+          "line": 339,
+          "text": "## 10. Conditional A processing outline"
+        },
+        {
+          "line": 361,
+          "text": "## 11. Deterministic test and verification plan"
+        },
+        {
+          "line": 387,
+          "text": "## 12. Approval checklist \u2014 A/B/C/D1/D2/D3 approved; E remains OPEN"
+        },
+        {
+          "line": 399,
+          "text": "## 13. Current verification and final verdict"
+        },
+        {
+          "line": 406,
+          "text": "## Implementation authorization update \u2014 2026-12-09"
+        },
+        {
+          "line": 411,
+          "text": "## Phase 3/4 completion update \u2014 2026-12-09"
+        }
+      ]
+    },
+    {
+      "path": "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-audio-pain-streaming-state-compatibility-assessment-rev1.md",
+      "role": "compatibility and integration exclusions",
+      "exists": true,
+      "sha256": "826ed8738fb9a8696a395b43b3ec17eb1b835ad2cf9aeadbec770b124df62a36",
+      "lines": 148,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# FAR Audio Pain Streaming State \u2014 Compatibility and Gate Assessment"
+        },
+        {
+          "line": 10,
+          "text": "## 1. Outcome and authorization"
+        },
+        {
+          "line": 30,
+          "text": "## 2. Current repository baseline"
+        },
+        {
+          "line": 62,
+          "text": "## 3. Architectural authority and documents read"
+        },
+        {
+          "line": 81,
+          "text": "## 4. Explicit conflict assessment"
+        },
+        {
+          "line": 96,
+          "text": "## 5. Verified current source contracts and boundaries"
+        },
+        {
+          "line": 112,
+          "text": "## 6. Gate status"
+        },
+        {
+          "line": 126,
+          "text": "## 7. Changes and verification"
+        },
+        {
+          "line": 136,
+          "text": "## 8. Verdict and requested review"
+        },
+        {
+          "line": 141,
+          "text": "## Implementation authorization update \u2014 2026-12-09"
+        },
+        {
+          "line": 146,
+          "text": "## Phase 3/4 completion update \u2014 2026-12-09"
+        }
+      ]
+    },
+    {
+      "path": "FAR.intellectual-artifacts/FAR.core/docs/design/DESIGN-27-FAR-local-affect-detectors-design-rev3.md",
+      "role": "LPB-29\u201340",
+      "exists": true,
+      "sha256": "5c1f147234a3604b568e31f03b8c676a1784de0d817531649facf52566c93c8b",
+      "lines": 233,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# FAR \u2014 Local Affect Detectors Detailed Design"
+        },
+        {
+          "line": 7,
+          "text": "## 1. Decision register"
+        },
+        {
+          "line": 24,
+          "text": "## 2. Shared sensory input"
+        },
+        {
+          "line": 26,
+          "text": "### LPB-29 \u2014 Shared SensoryChunk Schema"
+        },
+        {
+          "line": 39,
+          "text": "### LPB-30 \u2014 AudioPayload Schema"
+        },
+        {
+          "line": 74,
+          "text": "### LPB-31 \u2014 Typed Source-local Evidence"
+        },
+        {
+          "line": 91,
+          "text": "### LPB-32 \u2014 Shared Discontinuity Envelope + Typed Details"
+        },
+        {
+          "line": 110,
+          "text": "### LPB-36 \u2014 Modality-specific Immutable Representation"
+        },
+        {
+          "line": 114,
+          "text": "## 3. Errors and lifecycle"
+        },
+        {
+          "line": 116,
+          "text": "### LPB-33 \u2014 Minimal Shared Exception Hierarchy"
+        },
+        {
+          "line": 129,
+          "text": "### LPB-34 \u2014 Validation Atomicity + Fail-stop Processing"
+        },
+        {
+          "line": 133,
+          "text": "### LPB-35 \u2014 Exceptional Detector Lifecycle"
+        },
+        {
+          "line": 165,
+          "text": "## 4. Temporal validation"
+        },
+        {
+          "line": 167,
+          "text": "### LPB-37 \u2014 Strict Temporal Validation + Conservative Temporal Aggregation"
+        },
+        {
+          "line": 179,
+          "text": "## 5. Acoustic Pain"
+        },
+        {
+          "line": 181,
+          "text": "### LPB-38 \u2014 Biologically Inspired Intrinsic Pain"
+        },
+        {
+          "line": 187,
+          "text": "### LPB-39 \u2014 Independent Pain Mechanisms with Combined Effects"
+        },
+        {
+          "line": 207,
+          "text": "### LPB-40 \u2014 Multiplicative Complement Integration"
+        },
+        {
+          "line": 215,
+          "text": "## 6. Remaining implementation decisions"
+        },
+        {
+          "line": 231,
+          "text": "## 7. Consolidation notes"
+        }
+      ]
+    },
+    {
+      "path": "FAR.intellectual-artifacts/FAR.core/docs/design/DESIGN-28-FAR-local-affect-detectors-design-rev4.md",
+      "role": "LPB-41\u201349; event-cadence clauses superseded by later state stream",
+      "exists": true,
+      "sha256": "05793ca1ea0631cbc64581846d6c625d46255bd7da984c9913b035f3fb7016a5",
+      "lines": 189,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# FAR \u2014 Local Affect Detectors Detailed Design"
+        },
+        {
+          "line": 7,
+          "text": "## Scope and authority"
+        },
+        {
+          "line": 11,
+          "text": "## Decision register"
+        },
+        {
+          "line": 25,
+          "text": "## LPB-41 \u2014 Acoustic Feature Model"
+        },
+        {
+          "line": 29,
+          "text": "## LPB-42 \u2014 Dual Measurement Mode"
+        },
+        {
+          "line": 33,
+          "text": "## LPB-43 \u2014 Composite Intrinsic Acoustic Pain Profile"
+        },
+        {
+          "line": 51,
+          "text": "## LPB-44 \u2014 Configurable Power Response"
+        },
+        {
+          "line": 61,
+          "text": "## LPB-45 \u2014 Instantaneous Response and Leaky Exposure Accumulator"
+        },
+        {
+          "line": 69,
+          "text": "## LPB-46 \u2014 Adaptive Pain Emission"
+        },
+        {
+          "line": 84,
+          "text": "## LPB-47 \u2014 Conditional Discontinuity Recovery"
+        },
+        {
+          "line": 96,
+          "text": "## LPB-48 \u2014 Finalization of Shared Contracts"
+        },
+        {
+          "line": 140,
+          "text": "## LPB-49 \u2014 Experimental Implementation Scope and Acceptance Criteria"
+        },
+        {
+          "line": 146,
+          "text": "### Mandatory acceptance criteria"
+        },
+        {
+          "line": 172,
+          "text": "### Implementation gates"
+        },
+        {
+          "line": 183,
+          "text": "## Remaining open technical details"
+        }
+      ]
+    },
+    {
+      "path": "FAR.intellectual-artifacts/FAR-architecture-and-design-specification.md",
+      "role": "consolidated architecture and FAR-EC authority; later streaming gates specialize producer",
+      "exists": true,
+      "sha256": "13e8dd6f30b8851a8e7f389205c59fb7d797d8b9fb40820cd89831958c489f62",
+      "lines": 1956,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# FAR Architecture & Design Specification"
+        },
+        {
+          "line": 4,
+          "text": "## 1. Document Metadata and Status"
+        },
+        {
+          "line": 22,
+          "text": "### Navigation"
+        },
+        {
+          "line": 58,
+          "text": "## 2. Purpose and Scope"
+        },
+        {
+          "line": 64,
+          "text": "### Authority and historical treatment"
+        },
+        {
+          "line": 85,
+          "text": "### Intellectual-property boundary"
+        },
+        {
+          "line": 90,
+          "text": "## 3. Research Objectives"
+        },
+        {
+          "line": 101,
+          "text": "## 4. Architectural Principles"
+        },
+        {
+          "line": 125,
+          "text": "## 5. Canonical Terminology and Definitions"
+        },
+        {
+          "line": 160,
+          "text": "## 6. High-Level System Architecture"
+        },
+        {
+          "line": 196,
+          "text": "## 7. Component Inventory and Responsibility Boundaries"
+        },
+        {
+          "line": 231,
+          "text": "## 8. Sensory Acquisition and Primary Sensory Processing"
+        },
+        {
+          "line": 254,
+          "text": "## 9. Local Salience, Pain and Bliss"
+        },
+        {
+          "line": 256,
+          "text": "### 9.1 General local salience"
+        },
+        {
+          "line": 260,
+          "text": "### 9.2 Audio high-level requirements and scope"
+        },
+        {
+          "line": 285,
+          "text": "### 9.3 Local intrinsic affect"
+        },
+        {
+          "line": 314,
+          "text": "### 9.4 Historical affect formulas and central regulation"
+        },
+        {
+          "line": 330,
+          "text": "## 10. Thalamus"
+        },
+        {
+          "line": 348,
+          "text": "## 11. Subconsciousness"
+        },
+        {
+          "line": 350,
+          "text": "### 11.1 Independent sensory and context integration"
+        },
+        {
+          "line": 356,
+          "text": "### 11.2 Memory Stream and background work"
+        },
+        {
+          "line": 362,
+          "text": "### 11.3 Situation Recognition and LRM"
+        },
+        {
+          "line": 371,
+          "text": "## 12. Global Salience and Global Affect"
+        },
+        {
+          "line": 373,
+          "text": "### 12.1 Global salience and baseline revision"
+        },
+        {
+          "line": 396,
+          "text": "### 12.2 Global affect"
+        },
+        {
+          "line": 402,
+          "text": "### 12.3 Escalation and attention control"
+        },
+        {
+          "line": 415,
+          "text": "# Illustrative for positive coefficient only:"
+        },
+        {
+          "line": 422,
+          "text": "## 13. Consciousness"
+        },
+        {
+          "line": 424,
+          "text": "### 13.1 Activation, perception and focus"
+        },
+        {
+          "line": 432,
+          "text": "### 13.2 Predictive cognition (C-01\u2013C-08)"
+        },
+        {
+          "line": 438,
+          "text": "### 13.3 Cognitive learning and motivation (C-09\u2013C-20)"
+        },
+        {
+          "line": 446,
+          "text": "### 13.4 Cognitive workspaces (C-21\u2013C-29)"
+        },
+        {
+          "line": 469,
+          "text": "## 14. Memory Architecture"
+        },
+        {
+          "line": 471,
+          "text": "### 14.1 Authority, scope and historical boundary"
+        },
+        {
+          "line": 477,
+          "text": "### 14.2 Primitive nodes and approved logical schema"
+        },
+        {
+          "line": 503,
+          "text": "### 14.3 Acquisition and historical withdrawals"
+        },
+        {
+          "line": 507,
+          "text": "### 14.4 Temporal graph rules"
+        },
+        {
+          "line": 538,
+          "text": "### 14.5 Persistent weight"
+        },
+        {
+          "line": 550,
+          "text": "### 14.6 Retention and forgetting"
+        },
+        {
+          "line": 587,
+          "text": "### 14.7 Write/read/search contracts"
+        },
+        {
+          "line": 625,
+          "text": "### 14.8 Storage, indexing and expiration infrastructure"
+        },
+        {
+          "line": 652,
+          "text": "### 14.9 Historical TTL and cognitive graph proposals"
+        },
+        {
+          "line": 682,
+          "text": "### 14.10 Standalone Memory and centralized experience ownership"
+        },
+        {
+          "line": 689,
+          "text": "## 15. Experience Formation and Memory Recording"
+        },
+        {
+          "line": 713,
+          "text": "## 16. Cognitive Scheduling"
+        },
+        {
+          "line": 722,
+          "text": "## 17. Action Planning and Execution"
+        },
+        {
+          "line": 747,
+          "text": "## 18. Cerebellum and Actuators"
+        },
+        {
+          "line": 756,
+          "text": "## 19. Shared Agent Clock and Temporal Semantics"
+        },
+        {
+          "line": 758,
+          "text": "### 19.1 Authoritative timeline and ownership (CLK-01\u2013CLK-04)"
+        },
+        {
+          "line": 797,
+          "text": "### 19.2 Lifecycle and physical source (CLK-05\u2013CLK-10)"
+        },
+        {
+          "line": 812,
+          "text": "### 19.3 Capture, detection and delivery"
+        },
+        {
+          "line": 846,
+          "text": "### 19.4 Recovery constraints"
+        },
+        {
+          "line": 851,
+          "text": "## 20. Inter-Component Communication and Data Flow"
+        },
+        {
+          "line": 853,
+          "text": "### 20.1 Agent-wide logical contracts"
+        },
+        {
+          "line": 859,
+          "text": "### 20.2 Approved independent Audio streaming behavior"
+        },
+        {
+          "line": 894,
+          "text": "### 20.3 Reported implementation contract \u2014 not architectural approval"
+        },
+        {
+          "line": 943,
+          "text": "### 20.4 Segmented Audio history"
+        },
+        {
+          "line": 951,
+          "text": "### 20.5 Additional reported Audio record details"
+        },
+        {
+          "line": 962,
+          "text": "## 21. Core Composition and Runtime Lifecycle"
+        },
+        {
+          "line": 987,
+          "text": "## 22. Configuration and Dependency Management"
+        },
+        {
+          "line": 1023,
+          "text": "## 23. Persistence, Snapshots and Restoration"
+        },
+        {
+          "line": 1025,
+          "text": "### 23.1 Memory portable snapshot \u2014 Approved"
+        },
+        {
+          "line": 1029,
+          "text": "### 23.2 Clock, cognition and agent checkpoint"
+        },
+        {
+          "line": 1033,
+          "text": "### 23.3 Audio learned-state persistence and resets"
+        },
+        {
+          "line": 1050,
+          "text": "## 24. Concurrency and Execution Models"
+        },
+        {
+          "line": 1067,
+          "text": "## 25. Failure Handling and Degradation"
+        },
+        {
+          "line": 1076,
+          "text": "## 26. Observability"
+        },
+        {
+          "line": 1087,
+          "text": "## 27. Physical and Distributed Deployment"
+        },
+        {
+          "line": 1115,
+          "text": "## 28. Cross-Component Architectural Invariants"
+        },
+        {
+          "line": 1154,
+          "text": "## 29. Architectural Decision Register"
+        },
+        {
+          "line": 1510,
+          "text": "## 30. Architecture Review Register"
+        },
+        {
+          "line": 1527,
+          "text": "### R1 \u2014 FAR-EC-001: Temporal semantics"
+        },
+        {
+          "line": 1536,
+          "text": "### R2 \u2014 FAR-EC-002: Legacy Memory architecture retired"
+        },
+        {
+          "line": 1540,
+          "text": "### R3 \u2014 Global-only attention modulation versus detector Control Plane"
+        },
+        {
+          "line": 1546,
+          "text": "### R4 \u2014 Escalation Manager, Attention Gate and direct Global Salience escalation"
+        },
+        {
+          "line": 1552,
+          "text": "### R5 \u2014 Experience write ownership and proposed manager placement"
+        },
+        {
+          "line": 1558,
+          "text": "### R6 \u2014 One active thought versus multiple workspaces"
+        },
+        {
+          "line": 1564,
+          "text": "### R7 \u2014 Approved independent global affect components versus proposed decomposition"
+        },
+        {
+          "line": 1570,
+          "text": "### R8 \u2014 FAR-EC-008: Dynamic Local Bliss"
+        },
+        {
+          "line": 1574,
+          "text": "### R9 \u2014 Global Salience ownership reopened after explicit assignment"
+        },
+        {
+          "line": 1580,
+          "text": "### Gaps and historical changes that are not additional contradictions"
+        },
+        {
+          "line": 1600,
+          "text": "## 31. Open Questions and Deferred Decisions"
+        },
+        {
+          "line": 1719,
+          "text": "## 32. Source Traceability Matrix and Validation"
+        },
+        {
+          "line": 1721,
+          "text": "### 32.1 Inventory and precedence audit"
+        },
+        {
+          "line": 1777,
+          "text": "### 32.2 Original diagram and Canvas artifacts"
+        },
+        {
+          "line": 1794,
+          "text": "### 32.3 Experimental Audio detail preserved as implementation evidence"
+        },
+        {
+          "line": 1874,
+          "text": "### 32.4 Completeness and architectural fidelity review"
+        },
+        {
+          "line": 1905,
+          "text": "### 32.5 Editorial decisions and explicit limitations"
+        },
+        {
+          "line": 1913,
+          "text": "### Source link definitions"
+        }
+      ]
+    },
+    {
+      "path": "FAR.intellectual-artifacts/FAR-architecture-consolidation-remediation-rev1.md",
+      "role": "authority/conflict remediation context",
+      "exists": true,
+      "sha256": "4e7399f02a2ec26dddf029d5acf3e656fe5810321622dc79364d1d00c0499114",
+      "lines": 274,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# FAR Architecture Consolidation Remediation \u2014 Revision 1"
+        },
+        {
+          "line": 3,
+          "text": "## 1. Result and Scope"
+        },
+        {
+          "line": 20,
+          "text": "## 2. Baseline Verification and Fingerprints"
+        },
+        {
+          "line": 37,
+          "text": "## 3. Finding Closure Evidence"
+        },
+        {
+          "line": 39,
+          "text": "### 3.1 FAR-AUD-001 \u2014 Historical TTL mathematics"
+        },
+        {
+          "line": 71,
+          "text": "### 3.2 FAR-AUD-002 \u2014 Proposed deadline representation"
+        },
+        {
+          "line": 89,
+          "text": "### 3.3 FAR-AUD-003 \u2014 Unsupported C04 supersession"
+        },
+        {
+          "line": 105,
+          "text": "### 3.4 FAR-AUD-004 \u2014 GC ownership terminology"
+        },
+        {
+          "line": 121,
+          "text": "## 4. Complete Change Attribution"
+        },
+        {
+          "line": 149,
+          "text": "## 5. Regression Validation"
+        },
+        {
+          "line": 176,
+          "text": "## 6. Preserved Unresolved Architecture Cases"
+        },
+        {
+          "line": 194,
+          "text": "## 7. Original Source Fingerprint Verification"
+        },
+        {
+          "line": 251,
+          "text": "## 8. Remaining Limitations"
+        },
+        {
+          "line": 261,
+          "text": "## 9. Final Verdict and Preservation Confirmation"
+        }
+      ]
+    },
+    {
+      "path": "FAR.thalamus/docs/multi-stream.md",
+      "role": "implemented transport scope",
+      "exists": true,
+      "sha256": "7384a0e38f54c900858b5d1a667ffe9aebe7460608cc1ede3adc3e8a99b2be73",
+      "lines": 44,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# Process-local multi-stream implementation"
+        },
+        {
+          "line": 3,
+          "text": "## Public API and ownership"
+        },
+        {
+          "line": 22,
+          "text": "## Stop, failures and delivery"
+        },
+        {
+          "line": 34,
+          "text": "## Integration and scope"
+        },
+        {
+          "line": 40,
+          "text": "## Verification"
+        }
+      ]
+    },
+    {
+      "path": "FAR.thalamus/src/far_thalamus/audio_binding.py",
+      "role": "actual AS-only asdict adapter",
+      "exists": true,
+      "sha256": "f6fd4f234aeb57b9abafa0766fcc7ea1920540389ac494b4001c208b0495ccdb",
+      "lines": 86,
+      "headings": []
+    },
+    {
+      "path": "FAR.thalamus/src/far_thalamus/feed.py",
+      "role": "opaque bounded transport and failure prefix",
+      "exists": true,
+      "sha256": "28a360d9f775ecc75d789f7174acba3dffaebc6fce2d259ebd6a631f9ce4d085",
+      "lines": 187,
+      "headings": [
+        {
+          "line": 12,
+          "text": "# A consumer can outlive its producer during a timed-out callback. Hold only"
+        },
+        {
+          "line": 13,
+          "text": "# identity keys, and release them from the worker after the last callback."
+        }
+      ]
+    },
+    {
+      "path": "FAR.core/docs/cleanup.md",
+      "role": "removed legacy cognitive path",
+      "exists": true,
+      "sha256": "a30401e6605b85f696d7cc63f30d42700aba4fc62744c7d6520abed9e86c5a61",
+      "lines": 126,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# FAR.core cleanup report"
+        },
+        {
+          "line": 3,
+          "text": "## Scope and baseline"
+        },
+        {
+          "line": 11,
+          "text": "## Reachability review and removals"
+        },
+        {
+          "line": 29,
+          "text": "## Structure"
+        },
+        {
+          "line": 78,
+          "text": "## Measured comparison"
+        },
+        {
+          "line": 98,
+          "text": "## Validation and migrated coverage"
+        },
+        {
+          "line": 112,
+          "text": "## Limits and unresolved candidates"
+        },
+        {
+          "line": 122,
+          "text": "## Composition root and working tree"
+        }
+      ]
+    },
+    {
+      "path": "FAR.core/docs/runtime-composition.md",
+      "role": "gated proposal, not current full runtime",
+      "exists": true,
+      "sha256": "8e8d85ab01be1a3eacc13ced5445bcb62c481f4e89412bf3b033f4351a9a5282",
+      "lines": 130,
+      "headings": [
+        {
+          "line": 1,
+          "text": "# Fresh-agent runtime composition \u2014 gated proposal"
+        },
+        {
+          "line": 8,
+          "text": "## Configuration proposal"
+        },
+        {
+          "line": 55,
+          "text": "## Required lifecycle, pending compatible component APIs"
+        },
+        {
+          "line": 94,
+          "text": "## Failure and ownership decisions"
+        },
+        {
+          "line": 116,
+          "text": "## Entry points and future handoff"
+        }
+      ]
+    },
+    {
+      "path": "FAR.memory-core/src/far_memory_core/domain.py",
+      "role": "actual Memory types; Pain/Bliss omit provenance payload",
+      "exists": true,
+      "sha256": "13e1489a72afb70f7545f6250bac79e1b538db44f5a0cf7302726afc076ff9e5",
+      "lines": 159,
+      "headings": []
+    },
+    {
+      "path": "FAR.memory-core/src/far_memory_core/snapshot.py",
+      "role": "actual serialization schema",
+      "exists": true,
+      "sha256": "e1178f901468b188b0b512f8a0e7800636d878a9dd48e6889e781b7ad274e0fc",
+      "lines": 221,
+      "headings": []
+    },
+    {
+      "path": "FAR.memory-core/src/far_memory_core/memory.py",
+      "role": "actual write/write_batch boundary",
+      "exists": true,
+      "sha256": "6c942639339c3bdc37d37264c0ed56084e790855654032b0976ace5b9373aaf1",
+      "lines": 356,
+      "headings": []
+    },
+    {
+      "path": "FAR.audio-salience-detector/src/far_audio_salience/contracts.py",
+      "role": "modality-native provenance and revisions",
+      "exists": true,
+      "sha256": "bb4a822ef95868b8e939adfc076cdab4e7b80bed75761681c96fc625e1e771d3",
+      "lines": 530,
+      "headings": []
+    },
+    {
+      "path": "FAR.clock/src/far_clock/clock.py",
+      "role": "actual Clock owner/view implementation",
+      "exists": true,
+      "sha256": "0426513325eb86547dbcf482c99abbf470a78b948eeaf961922f8398d69e664a",
+      "lines": 137,
+      "headings": []
+    },
+    {
+      "path": "FAR.local-affect-detector/src/far_local_affect_detector/detector.py",
+      "role": "current production",
+      "exists": true,
+      "sha256": "38d35cf30a8e528125e34d9d66a82c886dbfe629237dee52b465a0093e5b4fc5",
+      "lines": 685,
+      "headings": []
+    },
+    {
+      "path": "FAR.local-affect-detector/src/far_local_affect_detector/contracts.py",
+      "role": "current production",
+      "exists": true,
+      "sha256": "5a7b5ab6a518044c92bc076864e7b02fe9d16589b4771edfae1ab54d7a8d734f",
+      "lines": 240,
+      "headings": []
+    },
+    {
+      "path": "FAR.contracts/src/far_contracts/sensory.py",
+      "role": "current shared contracts",
+      "exists": true,
+      "sha256": "cdb9661210c1e3f1cadfc7d6151ad65b620a5b7adc90c3316f59d7cab40b912b",
+      "lines": 349,
+      "headings": []
+    }
+  ],
+  "historical_evidence": {
+    "performance-summary.json": {
+      "sha256": "205730608ab1790bf5b1725035e206493ba40fad90c0f659904694e0d42f770c",
+      "type": "dict"
+    },
+    "final-verification.json": {
+      "sha256": "8ebb174ed7c3b62553212414073fa73eedd23a3336ec56be7d766b80aaf15208",
+      "type": "dict"
+    },
+    "opt04/constructor-before.json": {
+      "sha256": "0994d08e23806294b12a9c75a502d864f8914215d59c5b7b40f2f69ad1d4869c",
+      "type": "dict"
+    },
+    "opt04/constructor-after.json": {
+      "sha256": "0994d08e23806294b12a9c75a502d864f8914215d59c5b7b40f2f69ad1d4869c",
+      "type": "dict"
+    },
+    "final-source.json": {
+      "sha256": "a82769ef29d8bae3973557f2f42eab658d8b4e60c16da528df406f068dbab423",
+      "type": "dict"
+    },
+    "final03b/long-exposure.json": {
+      "sha256": "b2cb72e2b13eded71180ce8665ba141a743b30e6a93a7066c57b18f69335e547",
+      "type": "dict"
+    },
+    "final03b-experiments/five-second-one-frame-stress.json": {
+      "sha256": "142b7b86f2c99953eb560c278bc31489e93632c74934316933aa971a946ec32e",
+      "type": "dict"
+    },
+    "stress-plan.json": {
+      "sha256": "227f7951644ddd37e358e8a2d6bfc867ed3cd1bd89eb1810f83024c300110cda",
+      "type": "dict"
+    },
+    "integrity-verification.json": {
+      "sha256": "4c37480750a9320cb2957b8b69326156c96ebf5ef08491ee2bf6004859642ec7",
+      "type": "dict"
+    }
+  },
+  "historical_profiles": [
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline\\1ch.pstats",
+      "sha256": "b52546083b83e53e41122dbca7ee106c19d013d39ebdb0b89a562d6f0b3833b0",
+      "total_profiled_elapsed_self": 6.792171299999997,
+      "total_calls": 7001913
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline\\4ch.pstats",
+      "sha256": "b355574a86d7e199339dfefd6267033b4fb20053ccffd464d1d33b3d2a6000c6",
+      "total_profiled_elapsed_self": 54.083900600000014,
+      "total_calls": 73097850
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt01\\1ch.pstats",
+      "sha256": "73cf145eefcc4cca6c17fdc16f5fbbbba564653057928e9f2f47bfde765d9478",
+      "total_profiled_elapsed_self": 5.155759300000007,
+      "total_calls": 4335428
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt01\\4ch.pstats",
+      "sha256": "6ad9bdacdd79c8956bc2e145dd66d8ab984f1c9f1572ec3315b7238cf5351ab6",
+      "total_profiled_elapsed_self": 42.00794550000003,
+      "total_calls": 62469350
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt02\\1ch.pstats",
+      "sha256": "bc145a922db173ef7dae8e66d541f3b70cda84b93144a9260bfba05249597746",
+      "total_profiled_elapsed_self": 4.765464099999996,
+      "total_calls": 3524301
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt02\\4ch.pstats",
+      "sha256": "2ae681cc4315a057b5d039858ca2c698b54d715e91e4a2e724c8363c09c3c88f",
+      "total_profiled_elapsed_self": 42.999195500000006,
+      "total_calls": 51980044
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt04\\1ch.pstats",
+      "sha256": "c98b9a87871d350c8e4984bddad84320fe598732f48f54aaef5a7691f8572a42",
+      "total_profiled_elapsed_self": 2.478670499999999,
+      "total_calls": 2300659
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt04\\4ch.pstats",
+      "sha256": "d6f5e432bed767752890b45a8e96bcd198063d5bf475c436efccd39f217caa01",
+      "total_profiled_elapsed_self": 24.877490699999996,
+      "total_calls": 24727586
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt05\\1ch.pstats",
+      "sha256": "b3468018b14d0a3e65d443564a56c3a34a484e1168ec9d175000d263f05c5855",
+      "total_profiled_elapsed_self": 3.873139299999995,
+      "total_calls": 2057718
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt05\\4ch.pstats",
+      "sha256": "4ead9c02e839f0d0772664795672333f21b2d84f0778e355a2fde73b4c61e342",
+      "total_profiled_elapsed_self": 23.4898251,
+      "total_calls": 20484540
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt03b\\1ch.pstats",
+      "sha256": "14adbf8d3bf85d893b34d72886ed63dd3a0bbb448fae02dfd5b6f8f2206b92b3",
+      "total_profiled_elapsed_self": 3.205888299999998,
+      "total_calls": 2049960
+    },
+    {
+      "path": "FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt03b\\4ch.pstats",
+      "sha256": "da750d50505c571266b4fb5451922ee2fe66351d758b7a13a1826bef908a16d0",
+      "total_profiled_elapsed_self": 20.978337300000007,
+      "total_calls": 20459802
+    }
+  ],
+  "constructor_mutations": 1078,
+  "constructor_acceptance_equal": true,
+  "authority_note": "No withdrawn numerical proposal is treated as current approval. New research choices remain PROPOSED/OPEN."
+}

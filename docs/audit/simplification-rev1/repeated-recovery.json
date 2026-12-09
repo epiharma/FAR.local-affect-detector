@@ -1,0 +1,300 @@
+{
+  "cycles": 500,
+  "known_gaps": 1500,
+  "unknown_gaps": 500,
+  "epochs": 500,
+  "checkpoints": [
+    {
+      "cycle": 0,
+      "owner_shallow_bytes": 1486,
+      "working_set": {
+        "working_set_bytes": 34848768,
+        "peak_working_set_bytes": 34934784
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 50,
+      "owner_shallow_bytes": 1487,
+      "working_set": {
+        "working_set_bytes": 34856960,
+        "peak_working_set_bytes": 34934784
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 100,
+      "owner_shallow_bytes": 1488,
+      "working_set": {
+        "working_set_bytes": 34889728,
+        "peak_working_set_bytes": 34934784
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 150,
+      "owner_shallow_bytes": 1488,
+      "working_set": {
+        "working_set_bytes": 34922496,
+        "peak_working_set_bytes": 34934784
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 200,
+      "owner_shallow_bytes": 1488,
+      "working_set": {
+        "working_set_bytes": 34922496,
+        "peak_working_set_bytes": 34934784
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 250,
+      "owner_shallow_bytes": 1488,
+      "working_set": {
+        "working_set_bytes": 34926592,
+        "peak_working_set_bytes": 34934784
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 300,
+      "owner_shallow_bytes": 1488,
+      "working_set": {
+        "working_set_bytes": 34934784,
+        "peak_working_set_bytes": 34934784
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 350,
+      "owner_shallow_bytes": 1488,
+      "working_set": {
+        "working_set_bytes": 34942976,
+        "peak_working_set_bytes": 34942976
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 400,
+      "owner_shallow_bytes": 1488,
+      "working_set": {
+        "working_set_bytes": 34979840,
+        "peak_working_set_bytes": 34979840
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    },
+    {
+      "cycle": 450,
+      "owner_shallow_bytes": 1488,
+      "working_set": {
+        "working_set_bytes": 34988032,
+        "peak_working_set_bytes": 34988032
+      },
+      "raw": 0,
+      "values": 0,
+      "lanes": 1,
+      "active_gaps": 0,
+      "registration": true,
+      "owner_keys": [
+        "_clock",
+        "_detector_id",
+        "_frontier",
+        "_lanes",
+        "_last_time",
+        "_limits",
+        "_profile",
+        "_registration",
+        "_registration_charge",
+        "_sensor_id",
+        "_specs",
+        "_state",
+        "_timeline",
+        "_values"
+      ]
+    }
+  ],
+  "wall": 2.5641791999987618,
+  "cpu": 2.53125
+}

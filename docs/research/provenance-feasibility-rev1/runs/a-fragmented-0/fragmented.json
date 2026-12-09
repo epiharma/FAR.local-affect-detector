@@ -1,0 +1,39 @@
+{
+  "kind": "positive",
+  "seconds": 0.03,
+  "preload_seconds": 0,
+  "rate": 48000,
+  "channels": 1,
+  "block_frames": 1,
+  "layout": "interleaved",
+  "traced": false,
+  "profiled": false,
+  "wall_seconds": 2.9943373999994947,
+  "cpu_seconds": 1.0,
+  "rtf": 0.010018911028531741,
+  "latency_ms": {
+    "p50": 0.2977,
+    "p95": 5.877004999999997,
+    "p99": 32.04277099999986,
+    "max": 132.1487
+  },
+  "states": 82,
+  "evidence_references": 156480,
+  "max_batch": 4,
+  "retained": [
+    {
+      "at_frame": 1,
+      "chunks": 1,
+      "lineage": 0,
+      "raw_frames": 1
+    },
+    {
+      "at_frame": 1440,
+      "chunks": 1440,
+      "lineage": 1344,
+      "raw_frames": 1440
+    }
+  ],
+  "resource_outcome": "SUCCESS",
+  "candidate": "a"
+}

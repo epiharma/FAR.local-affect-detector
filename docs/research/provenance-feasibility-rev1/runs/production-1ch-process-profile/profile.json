@@ -1,0 +1,3405 @@
+{
+  "candidate": "production",
+  "channels": 1,
+  "timer": "process_time_ns",
+  "scope": "process-only",
+  "module_file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\__init__.py",
+  "result": {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 46.61169999963022,
+      "p95": 161.92712000010943,
+      "p99": 196.76700499800077
+    },
+    "wall_seconds": 6.488073299999087,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45203456,
+      "peak_working_set_bytes": 45203456
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0
+  },
+  "total_self": 3.0625,
+  "entries": [
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 78,
+      "name": "_validate_state",
+      "calls": 10584,
+      "self": 0.45312500000000006,
+      "cumulative": 1.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 258,
+      "name": "AudioPainDetector._union",
+      "calls": 5117,
+      "self": 0.3125,
+      "cumulative": 0.5625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 302,
+      "name": "AudioPainDetector._evaluate",
+      "calls": 3120,
+      "self": 0.1875,
+      "cumulative": 2.765625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 363,
+      "name": "AudioPainDetector._snapshot",
+      "calls": 3120,
+      "self": 0.171875,
+      "cumulative": 2.03125
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 1298,
+      "name": "AssessmentStatus.__hash__",
+      "calls": 86570,
+      "self": 0.09375,
+      "cumulative": 0.140625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 218,
+      "name": "_validate_coverage",
+      "calls": 3005,
+      "self": 0.09375,
+      "cumulative": 0.15625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.len>",
+      "calls": 189579,
+      "self": 0.09375,
+      "cumulative": 0.09375
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.max>",
+      "calls": 93363,
+      "self": 0.09375,
+      "cumulative": 0.140625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asarray>",
+      "calls": 3654,
+      "self": 0.078125,
+      "cumulative": 0.078125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'append' of 'list' objects>",
+      "calls": 176860,
+      "self": 0.078125,
+      "cumulative": 0.078125
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 774,
+      "name": "uuid4",
+      "calls": 3120,
+      "self": 0.0625,
+      "cumulative": 0.09375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 168,
+      "name": "_validate_scalars",
+      "calls": 10584,
+      "self": 0.0625,
+      "cumulative": 0.109375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 107,
+      "name": "AgentClock.now",
+      "calls": 6240,
+      "self": 0.0625,
+      "cumulative": 0.09375
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "LocalPainState.__init__",
+      "calls": 3120,
+      "self": 0.046875,
+      "cumulative": 0.9531250000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 224,
+      "name": "_validate",
+      "calls": 8430,
+      "self": 0.046875,
+      "cumulative": 0.09375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 424,
+      "name": "AudioPainDetector._check_limits",
+      "calls": 3220,
+      "self": 0.046875,
+      "cumulative": 0.109375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 105,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 30805,
+      "self": 0.046875,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reduce' of 'numpy.ufunc' objects>",
+      "calls": 3621,
+      "self": 0.046875,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.hash>",
+      "calls": 87825,
+      "self": 0.046875,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 780,
+      "name": "EnumType.__iter__.<locals>.<genexpr>",
+      "calls": 44394,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 66,
+      "name": "_wrapreduction",
+      "calls": 3200,
+      "self": 0.03125,
+      "cumulative": 0.0625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 130,
+      "name": "AudioPainDetector._now",
+      "calls": 6240,
+      "self": 0.03125,
+      "cumulative": 0.171875
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 267,
+      "name": "UUID._from_int",
+      "calls": 3120,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 403,
+      "name": "AudioPainDetector._drain",
+      "calls": 100,
+      "self": 0.03125,
+      "cumulative": 2.984375
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 3011,
+      "name": "max",
+      "calls": 3120,
+      "self": 0.03125,
+      "cumulative": 0.09375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 273,
+      "name": "AudioPainDetector._union.<locals>.<lambda>",
+      "calls": 63697,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 110,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 30757,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 213,
+      "name": "_span_key",
+      "calls": 86992,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 97,
+      "name": "AudioEvidenceSpan.__post_init__",
+      "calls": 7930,
+      "self": 0.03125,
+      "cumulative": 0.109375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 266,
+      "name": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 68814,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 382,
+      "name": "AudioPainDetector._snapshot.<locals>.<genexpr>",
+      "calls": 19162,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'get' of 'dict' objects>",
+      "calls": 53288,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'setdefault' of 'dict' objects>",
+      "calls": 87623,
+      "self": 0.03125,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sum>",
+      "calls": 12780,
+      "self": 0.03125,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 138,
+      "name": "AudioPainDetector._registration_preflight",
+      "calls": 100,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 291,
+      "name": "UUID.__eq__",
+      "calls": 6439,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 228,
+      "name": "AudioPainDetector._spans",
+      "calls": 3120,
+      "self": 0.015625,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 357,
+      "name": "AudioPainDetector._due",
+      "calls": 6840,
+      "self": 0.015625,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "MechanismContribution.__init__",
+      "calls": 4244,
+      "self": 0.015625,
+      "cumulative": 0.125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 446,
+      "name": "AudioPainDetector._trim",
+      "calls": 100,
+      "self": 0.015625,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 58,
+      "name": "_raw_fft",
+      "calls": 374,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 155,
+      "name": "_unit",
+      "calls": 13604,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 221,
+      "name": "_integer",
+      "calls": 16260,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 131,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 21840,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 84,
+      "name": "AgentClock.timeline_id",
+      "calls": 6240,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 133,
+      "name": "_validate_state.<locals>.<genexpr>.<genexpr>",
+      "calls": 19162,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 231,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 15860,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 110,
+      "name": "AudioPainDetector.clock",
+      "calls": 12480,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 133,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 6240,
+      "self": 0.015625,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 101,
+      "name": "AgentClock._current",
+      "calls": 6240,
+      "self": 0.015625,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 150,
+      "name": "_time",
+      "calls": 20968,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 53,
+      "name": "_Output.append.<locals>.<genexpr>",
+      "calls": 21840,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 438,
+      "name": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 22540,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 163,
+      "name": "_tuple",
+      "calls": 13704,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 398,
+      "name": "AudioPainDetector._snapshot.<locals>.<genexpr>",
+      "calls": 30757,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 31,
+      "name": "AudioEvaluationContext.__post_init__",
+      "calls": 3120,
+      "self": 0.015625,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 39,
+      "name": "MechanismContribution.__post_init__",
+      "calls": 4244,
+      "self": 0.015625,
+      "cumulative": 0.109375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 53,
+      "name": "LocalPainState.__post_init__",
+      "calls": 3120,
+      "self": 0.015625,
+      "cumulative": 0.9062500000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heappush>",
+      "calls": 2594,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.fsum>",
+      "calls": 3120,
+      "self": 0.015625,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__exit__' of '_thread.lock' objects>",
+      "calls": 18720,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'add' of 'set' objects>",
+      "calls": 15790,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'update' of 'set' objects>",
+      "calls": 1000,
+      "self": 0.015625,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sorted>",
+      "calls": 38368,
+      "self": 0.015625,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 776,
+      "name": "EnumType.__iter__",
+      "calls": 6342,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 566,
+      "name": "AudioPainDetector.process",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 3.0625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 249,
+      "name": "AudioPainDetector._index_source",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1445,
+      "name": "fields",
+      "calls": 800,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1468,
+      "name": "is_dataclass",
+      "calls": 300,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 216,
+      "name": "AudioPainDetector._bind",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 319,
+      "name": "UUID.__hash__",
+      "calls": 1255,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1460,
+      "name": "fields.<locals>.<genexpr>",
+      "calls": 4800,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 52,
+      "name": "_Output.append",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.046875
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+      "line": 4,
+      "name": "spectrum",
+      "calls": 374,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 1538,
+      "name": "interp",
+      "calls": 80,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "__create_fn__.<locals>.__init__",
+      "calls": 1,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 340,
+      "name": "_immutable",
+      "calls": 1800,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<string>",
+      "line": 13,
+      "name": "AudioRegistration.__eq__",
+      "calls": 397,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+      "line": 15,
+      "name": "concentration",
+      "calls": 47,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 515,
+      "name": "AudioPainDetector._ingest_slice",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 3.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 172,
+      "name": "AudioPainDetector._preflight",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 679,
+      "name": "flatnonzero",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1879,
+      "name": "ravel",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 115,
+      "name": "empty_like",
+      "calls": 374,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 710,
+      "name": "result_type",
+      "calls": 748,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 748,
+      "name": "dot",
+      "calls": 3494,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 48,
+      "name": "_wrapfunc",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2304,
+      "name": "sum",
+      "calls": 80,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1993,
+      "name": "nonzero",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 675,
+      "name": "_flatnonzero_dispatcher",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1875,
+      "name": "_ravel_dispatcher",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1989,
+      "name": "_nonzero_dispatcher",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2299,
+      "name": "_sum_dispatcher",
+      "calls": 80,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 3006,
+      "name": "_max_dispatcher",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_methods.py",
+      "line": 47,
+      "name": "_sum",
+      "calls": 421,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py",
+      "line": 270,
+      "name": "iscomplexobj",
+      "calls": 80,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 257,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 1000,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 84,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 8951,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 23,
+      "name": "PowerResponse.__call__",
+      "calls": 9737,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 1534,
+      "name": "_interp_dispatcher",
+      "calls": 80,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 88,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 7827,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 227,
+      "name": "_validate_coverage.<locals>.<genexpr>",
+      "calls": 16274,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 346,
+      "name": "_immutable.<locals>.<genexpr>",
+      "calls": 400,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 262,
+      "name": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 10234,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 443,
+      "name": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 6440,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 94,
+      "name": "AgentClock._read_source",
+      "calls": 6240,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "AudioEvaluationContext.__init__",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.03125
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\sources.py",
+      "line": 15,
+      "name": "_nonnegative_integer",
+      "calls": 6240,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\sources.py",
+      "line": 30,
+      "name": "ManualTimeSource.now_ns",
+      "calls": 6240,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py",
+      "line": 171,
+      "name": "_is_type_dispatcher",
+      "calls": 80,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 132,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 19162,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 268,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 600,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 348,
+      "name": "_immutable.<locals>.<genexpr>",
+      "calls": 1800,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 46,
+      "name": "AudioRegistration.__post_init__",
+      "calls": 200,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 58,
+      "name": "InterleavedAudio.__post_init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 74,
+      "name": "AudioPayload.__post_init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 87,
+      "name": "SensoryChunk.__post_init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 102,
+      "name": "AudioPainDetector.sensor_id",
+      "calls": 3220,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 106,
+      "name": "AudioPainDetector.detector_id",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 114,
+      "name": "AudioPainDetector.state",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 235,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 15860,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 126,
+      "name": "AudioPainDetector._active",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "AudioEvidenceSpan.__init__",
+      "calls": 7930,
+      "self": 0.0,
+      "cumulative": 0.109375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 195,
+      "name": "AudioPainDetector._preflight.<locals>.<genexpr>",
+      "calls": 198,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 289,
+      "name": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 8867,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 168,
+      "name": "AudioPainDetector._resource",
+      "calls": 24041,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 57,
+      "name": "_ClockView.timeline_id",
+      "calls": 6240,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 431,
+      "name": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 6440,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 46,
+      "name": "_Output.__init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 292,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 200,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 431,
+      "name": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 22540,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 460,
+      "name": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 462,
+      "name": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 200,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 464,
+      "name": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 2370,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 540,
+      "name": "AudioPainDetector._ingest_slice.<locals>.<genexpr>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 116,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 21840,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 146,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 3220,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 182,
+      "name": "_validate_scalars.<locals>.<genexpr>",
+      "calls": 12480,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "AudioPainStateBatch.__init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 459,
+      "name": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 1055,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 525,
+      "name": "AudioPainDetector._ingest_slice.<locals>.<lambda>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 61,
+      "name": "_ClockView.now",
+      "calls": 6240,
+      "self": 0.0,
+      "cumulative": 0.09375
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 118,
+      "name": "AudioPainDetector.profile",
+      "calls": 3721,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 122,
+      "name": "AudioPainDetector.limits",
+      "calls": 9861,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 74,
+      "name": "AudioPainStateBatch.__post_init__",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 116,
+      "name": "_fft_dispatcher",
+      "calls": 374,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 324,
+      "name": "rfft",
+      "calls": 374,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_helper.py",
+      "line": 180,
+      "name": "rfftfreq",
+      "calls": 374,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'nonzero' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'ravel' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reshape' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sum' of 'numpy.ndarray' objects>",
+      "calls": 421,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'tolist' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asanyarray>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.arange>",
+      "calls": 748,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.frombuffer>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy._core._multiarray_umath.interp>",
+      "calls": 80,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.lib.array_utils.normalize_axis_index>",
+      "calls": 374,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method __new__ of type object at 0x00007FFEE9486D90>",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _bisect.bisect_right>",
+      "calls": 3220,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heappop>",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heapify>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.exp>",
+      "calls": 250,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.expm1>",
+      "calls": 3370,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.isclose>",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.isfinite>",
+      "calls": 14321,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log1p>",
+      "calls": 16042,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log10>",
+      "calls": 5198,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.prod>",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.015625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.urandom>",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__enter__' of '_thread.lock' objects>",
+      "calls": 18720,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'items' of 'dict' objects>",
+      "calls": 3500,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'values' of 'dict' objects>",
+      "calls": 16785,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'extend' of 'list' objects>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sort' of 'list' objects>",
+      "calls": 8137,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'bit_length' of 'int' objects>",
+      "calls": 13454,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method from_bytes>",
+      "calls": 3120,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'encode' of 'str' objects>",
+      "calls": 1000,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.getattr>",
+      "calls": 6500,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.hasattr>",
+      "calls": 800,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.isinstance>",
+      "calls": 9093,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.issubclass>",
+      "calls": 80,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.min>",
+      "calls": 5529,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.next>",
+      "calls": 5117,
+      "self": 0.0,
+      "cumulative": 0.0
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "calls": 100,
+      "self": 0.0,
+      "cumulative": 0.0
+    }
+  ],
+  "edges": [
+    {
+      "caller": "AssessmentStatus.__hash__",
+      "callee": "<built-in method builtins.hash>",
+      "calls": 86570,
+      "cumulative": 0.046875
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "AudioPainDetector._active",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "AudioPainDetector._preflight",
+      "calls": 100,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "<built-in method builtins.len>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "<built-in method builtins.min>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "<built-in method builtins.max>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "AudioPainDetector.limits",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "UUID.__hash__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "_Output.__init__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "AudioRegistration.__eq__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "AudioPainDetector._bind",
+      "calls": 1,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "AudioPainDetector._ingest_slice",
+      "calls": 100,
+      "cumulative": 3.015625
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "<built-in method numpy.frombuffer>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "<method 'reshape' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector.process",
+      "callee": "AudioPainStateBatch.__init__",
+      "calls": 100,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._index_source",
+      "callee": "UUID.__eq__",
+      "calls": 99,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._index_source",
+      "callee": "<method 'append' of 'list' objects>",
+      "calls": 200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_wrapreduction",
+      "callee": "<method 'items' of 'dict' objects>",
+      "calls": 3200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_wrapreduction",
+      "callee": "<method 'reduce' of 'numpy.ufunc' objects>",
+      "calls": 3200,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "<built-in method builtins.len>",
+      "calls": 600,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "AudioRegistration.__post_init__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "AudioPainDetector.profile",
+      "calls": 500,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "<built-in method builtins.min>",
+      "calls": 400,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "<built-in method builtins.max>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "AudioPainDetector.limits",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "AudioPainDetector._resource",
+      "calls": 700,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "<method 'bit_length' of 'int' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._registration_preflight",
+      "callee": "<method 'encode' of 'str' objects>",
+      "calls": 500,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "fields",
+      "callee": "<built-in method builtins.getattr>",
+      "calls": 800,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "fields",
+      "callee": "<method 'values' of 'dict' objects>",
+      "calls": 800,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "fields",
+      "callee": "fields.<locals>.<genexpr>",
+      "calls": 4800,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "is_dataclass",
+      "callee": "<built-in method builtins.hasattr>",
+      "calls": 300,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "is_dataclass",
+      "callee": "<built-in method builtins.isinstance>",
+      "calls": 300,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "UUID.__eq__",
+      "callee": "<built-in method builtins.isinstance>",
+      "calls": 6439,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<built-in method builtins.len>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<built-in method builtins.min>",
+      "calls": 47,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<built-in method builtins.max>",
+      "calls": 13188,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "AssessmentStatus.__hash__",
+      "calls": 12480,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "MechanismContribution.__init__",
+      "calls": 3120,
+      "cumulative": 0.125
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "AudioPainDetector._due",
+      "calls": 3120,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<built-in method numpy.asarray>",
+      "calls": 3200,
+      "cumulative": 0.078125
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "dot",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<built-in method math.log10>",
+      "calls": 5198,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "_max_dispatcher",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "max",
+      "calls": 3120,
+      "cumulative": 0.09375
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "AudioPainDetector._spans",
+      "calls": 3120,
+      "cumulative": 0.046875
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "PowerResponse.__call__",
+      "calls": 9737,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<built-in method math.isfinite>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "AudioPainDetector._now",
+      "calls": 3120,
+      "cumulative": 0.046875
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "AudioPainDetector._snapshot",
+      "calls": 3120,
+      "cumulative": 2.03125
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<built-in method math.expm1>",
+      "calls": 250,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "AudioPainDetector._union",
+      "calls": 1997,
+      "cumulative": 0.09375
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<built-in method math.exp>",
+      "calls": 250,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "spectrum",
+      "calls": 374,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "<method 'sum' of 'numpy.ndarray' objects>",
+      "calls": 374,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "_interp_dispatcher",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "interp",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "sum",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "_sum_dispatcher",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._evaluate",
+      "callee": "concentration",
+      "calls": 47,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._spans",
+      "callee": "<built-in method builtins.len>",
+      "calls": 4608,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._spans",
+      "callee": "<built-in method builtins.min>",
+      "calls": 4608,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._spans",
+      "callee": "<built-in method builtins.max>",
+      "calls": 4608,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._spans",
+      "callee": "<method 'append' of 'list' objects>",
+      "calls": 4608,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._spans",
+      "callee": "<built-in method _bisect.bisect_right>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._spans",
+      "callee": "AudioEvidenceSpan.__init__",
+      "calls": 4608,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "<built-in method builtins.len>",
+      "calls": 1,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "AudioPainDetector.profile",
+      "calls": 1,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "AudioPainDetector.limits",
+      "calls": 1,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "AudioPainDetector._resource",
+      "calls": 1,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "<method 'add' of 'set' objects>",
+      "calls": 1,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "EnumType.__iter__",
+      "calls": 2,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "EnumType.__iter__.<locals>.<genexpr>",
+      "calls": 14,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "AssessmentStatus.__hash__",
+      "calls": 12,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "__create_fn__.<locals>.__init__",
+      "calls": 1,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._bind",
+      "callee": "MechanismContribution.__init__",
+      "calls": 6,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "LocalPainState.__init__",
+      "callee": "LocalPainState.__post_init__",
+      "calls": 3120,
+      "cumulative": 0.9062500000000001
+    },
+    {
+      "caller": "AudioPainDetector._now",
+      "callee": "UUID.__eq__",
+      "calls": 6240,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._now",
+      "callee": "AudioPainDetector.limits",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._now",
+      "callee": "AudioPainDetector._resource",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._now",
+      "callee": "<method 'bit_length' of 'int' objects>",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._now",
+      "callee": "AudioPainDetector.clock",
+      "calls": 12480,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._now",
+      "callee": "_ClockView.now",
+      "calls": 6240,
+      "cumulative": 0.09375
+    },
+    {
+      "caller": "AudioPainDetector._now",
+      "callee": "_ClockView.timeline_id",
+      "calls": 6240,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "<built-in method builtins.len>",
+      "calls": 46176,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "<built-in method builtins.max>",
+      "calls": 33718,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "<built-in method builtins.sorted>",
+      "calls": 35048,
+      "cumulative": 0.046875
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "<method 'append' of 'list' objects>",
+      "calls": 93676,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "AudioEvidenceSpan.__init__",
+      "calls": 3322,
+      "cumulative": 0.078125
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "<built-in method builtins.next>",
+      "calls": 5117,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 5117,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 68814,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "<method 'setdefault' of 'dict' objects>",
+      "calls": 63697,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._union",
+      "callee": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 8867,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate",
+      "callee": "fields",
+      "calls": 500,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate",
+      "callee": "<built-in method builtins.getattr>",
+      "calls": 2500,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate",
+      "callee": "<built-in method builtins.hasattr>",
+      "calls": 500,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate",
+      "callee": "_immutable",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate",
+      "callee": "_integer",
+      "calls": 16260,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate",
+      "callee": "<built-in method builtins.len>",
+      "calls": 16860,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate",
+      "callee": "_validate.<locals>.<genexpr>",
+      "calls": 200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate",
+      "callee": "_validate.<locals>.<genexpr>",
+      "calls": 1000,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate",
+      "callee": "_validate.<locals>.<genexpr>",
+      "calls": 600,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate",
+      "callee": "_validate.<locals>.<genexpr>",
+      "calls": 15860,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate",
+      "callee": "_validate.<locals>.<genexpr>",
+      "calls": 15860,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "UUID.__hash__",
+      "callee": "<built-in method builtins.hash>",
+      "calls": 1255,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "UUID._from_int",
+      "callee": "<built-in method __new__ of type object at 0x00007FFEE9486D90>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "uuid4",
+      "callee": "<built-in method nt.urandom>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "uuid4",
+      "callee": "<built-in method from_bytes>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "uuid4",
+      "callee": "UUID._from_int",
+      "calls": 3120,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "_Output.append",
+      "callee": "<built-in method builtins.len>",
+      "calls": 12480,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_Output.append",
+      "callee": "<built-in method builtins.max>",
+      "calls": 3120,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_Output.append",
+      "callee": "<method 'append' of 'list' objects>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_Output.append",
+      "callee": "<built-in method builtins.sum>",
+      "calls": 3120,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "spectrum",
+      "callee": "<built-in method builtins.len>",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "spectrum",
+      "callee": "<built-in method builtins.min>",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "spectrum",
+      "callee": "<method 'bit_length' of 'int' objects>",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "spectrum",
+      "callee": "dot",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "spectrum",
+      "callee": "<built-in method numpy.arange>",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "spectrum",
+      "callee": "_fft_dispatcher",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "spectrum",
+      "callee": "rfft",
+      "calls": 374,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "spectrum",
+      "callee": "rfftfreq",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._due",
+      "callee": "<built-in method builtins.max>",
+      "calls": 6840,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._due",
+      "callee": "AssessmentStatus.__hash__",
+      "calls": 6840,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._due",
+      "callee": "<method 'get' of 'dict' objects>",
+      "calls": 6840,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "interp",
+      "callee": "<built-in method numpy.asarray>",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "interp",
+      "callee": "_is_type_dispatcher",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "interp",
+      "callee": "iscomplexobj",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "interp",
+      "callee": "<built-in method numpy._core._multiarray_umath.interp>",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "MechanismContribution.__init__",
+      "callee": "MechanismContribution.__post_init__",
+      "calls": 4244,
+      "cumulative": 0.109375
+    },
+    {
+      "caller": "_immutable",
+      "callee": "fields",
+      "calls": 300,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_immutable",
+      "callee": "<built-in method builtins.isinstance>",
+      "calls": 1800,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_immutable",
+      "callee": "is_dataclass",
+      "calls": 300,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_immutable",
+      "callee": "_immutable.<locals>.<genexpr>",
+      "calls": 1800,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_immutable",
+      "callee": "_immutable.<locals>.<genexpr>",
+      "calls": 400,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "<built-in method builtins.len>",
+      "calls": 31200,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "<built-in method builtins.max>",
+      "calls": 3120,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "EnumType.__iter__",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "EnumType.__iter__.<locals>.<genexpr>",
+      "calls": 21840,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "AssessmentStatus.__hash__",
+      "calls": 37440,
+      "cumulative": 0.078125
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_scalars",
+      "calls": 10584,
+      "cumulative": 0.109375
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 8951,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "<method 'append' of 'list' objects>",
+      "calls": 15789,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 7827,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_span_key",
+      "calls": 86992,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 30805,
+      "cumulative": 0.046875
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 30757,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 21840,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 21840,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 19162,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "<built-in method math.isclose>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_coverage",
+      "calls": 3005,
+      "cumulative": 0.15625
+    },
+    {
+      "caller": "_validate_state",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 3220,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "<built-in method builtins.max>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "EnumType.__iter__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "EnumType.__iter__.<locals>.<genexpr>",
+      "calls": 700,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "AssessmentStatus.__hash__",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "<method 'append' of 'list' objects>",
+      "calls": 526,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "<method 'items' of 'dict' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "<built-in method _heapq.heapify>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "<built-in method _heapq.heappop>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "AudioPainDetector._due",
+      "calls": 3720,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "<method 'get' of 'dict' objects>",
+      "calls": 3720,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "AudioPainDetector._evaluate",
+      "calls": 3120,
+      "cumulative": 2.765625
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "_Output.append",
+      "calls": 3120,
+      "cumulative": 0.046875
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "AudioPainDetector._check_limits",
+      "calls": 3120,
+      "cumulative": 0.109375
+    },
+    {
+      "caller": "AudioPainDetector._drain",
+      "callee": "<built-in method _heapq.heappush>",
+      "calls": 2594,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate_coverage",
+      "callee": "<method 'values' of 'dict' objects>",
+      "calls": 3005,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_coverage",
+      "callee": "<built-in method builtins.max>",
+      "calls": 15789,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_coverage",
+      "callee": "<method 'add' of 'set' objects>",
+      "calls": 15789,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate_coverage",
+      "callee": "<method 'append' of 'list' objects>",
+      "calls": 8137,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_coverage",
+      "callee": "<method 'get' of 'dict' objects>",
+      "calls": 42728,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "_validate_coverage",
+      "callee": "<method 'setdefault' of 'dict' objects>",
+      "calls": 23926,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate_coverage",
+      "callee": "_validate_coverage.<locals>.<genexpr>",
+      "calls": 16274,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_coverage",
+      "callee": "<method 'sort' of 'list' objects>",
+      "calls": 8137,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._trim",
+      "callee": "<method 'values' of 'dict' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._trim",
+      "callee": "<built-in method builtins.max>",
+      "calls": 200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._trim",
+      "callee": "AudioPainDetector.limits",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._trim",
+      "callee": "UUID.__hash__",
+      "calls": 955,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._trim",
+      "callee": "<method 'update' of 'set' objects>",
+      "calls": 900,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._trim",
+      "callee": "<method 'items' of 'dict' objects>",
+      "calls": 200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._trim",
+      "callee": "<built-in method _bisect.bisect_right>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_raw_fft",
+      "callee": "result_type",
+      "calls": 748,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_raw_fft",
+      "callee": "<built-in method numpy.lib.array_utils.normalize_axis_index>",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_raw_fft",
+      "callee": "empty_like",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._check_limits",
+      "callee": "<method 'values' of 'dict' objects>",
+      "calls": 12880,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._check_limits",
+      "callee": "<built-in method builtins.len>",
+      "calls": 22540,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._check_limits",
+      "callee": "<built-in method builtins.max>",
+      "calls": 3220,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._check_limits",
+      "callee": "AudioPainDetector.limits",
+      "calls": 3220,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._check_limits",
+      "callee": "AudioPainDetector._resource",
+      "calls": 16100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._check_limits",
+      "callee": "<method 'bit_length' of 'int' objects>",
+      "calls": 6440,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._check_limits",
+      "callee": "<built-in method builtins.sum>",
+      "calls": 9660,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "concentration",
+      "callee": "<method 'sum' of 'numpy.ndarray' objects>",
+      "calls": 47,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "AudioPainDetector.sensor_id",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "AudioPainDetector.profile",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "<built-in method builtins.max>",
+      "calls": 6240,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "EnumType.__iter__",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "EnumType.__iter__.<locals>.<genexpr>",
+      "calls": 21840,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "AssessmentStatus.__hash__",
+      "calls": 19838,
+      "cumulative": 0.0625
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "MechanismContribution.__init__",
+      "calls": 1118,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "<built-in method builtins.sorted>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "<method 'append' of 'list' objects>",
+      "calls": 50804,
+      "cumulative": 0.046875
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "AudioPainDetector._now",
+      "calls": 3120,
+      "cumulative": 0.125
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "<built-in method math.fsum>",
+      "calls": 3120,
+      "cumulative": 0.046875
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "<built-in method math.expm1>",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "AudioPainDetector._union",
+      "calls": 3120,
+      "cumulative": 0.46875000000000006
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "uuid4",
+      "calls": 3120,
+      "cumulative": 0.09375
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "AudioPainDetector.detector_id",
+      "calls": 3120,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "AudioEvaluationContext.__init__",
+      "calls": 3120,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "AudioPainDetector._snapshot.<locals>.<genexpr>",
+      "calls": 30757,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._snapshot",
+      "callee": "LocalPainState.__init__",
+      "calls": 3120,
+      "cumulative": 0.9531250000000001
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "AudioPainDetector.profile",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "UUID.__hash__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "<built-in method builtins.sorted>",
+      "calls": 200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "_flatnonzero_dispatcher",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "flatnonzero",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "<method 'update' of 'set' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "<method 'tolist' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "<method 'extend' of 'list' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "AudioPainDetector._index_source",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "AudioPainDetector._drain",
+      "calls": 100,
+      "cumulative": 2.984375
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "AudioPainDetector._check_limits",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._ingest_slice",
+      "callee": "AudioPainDetector._trim",
+      "calls": 100,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "_validate_scalars",
+      "callee": "_unit",
+      "calls": 13604,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate_scalars",
+      "callee": "_time",
+      "calls": 20968,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate_scalars",
+      "callee": "_tuple",
+      "calls": 13704,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_validate_scalars",
+      "callee": "_validate_scalars.<locals>.<genexpr>",
+      "calls": 12480,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "SensoryChunk.__post_init__",
+      "calls": 100,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "AudioPayload.__post_init__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "<built-in method builtins.len>",
+      "calls": 600,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "AudioRegistration.__post_init__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "InterleavedAudio.__post_init__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "AudioPainDetector.sensor_id",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "UUID.__eq__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "AudioPainDetector._registration_preflight",
+      "calls": 100,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "AudioPainDetector.limits",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "AudioPainDetector._resource",
+      "calls": 1000,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "<method 'bit_length' of 'int' objects>",
+      "calls": 300,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "<method 'encode' of 'str' objects>",
+      "calls": 500,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "UUID.__hash__",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "AudioRegistration.__eq__",
+      "calls": 297,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._preflight",
+      "callee": "AudioPainDetector._preflight.<locals>.<genexpr>",
+      "calls": 198,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "flatnonzero",
+      "callee": "_ravel_dispatcher",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "flatnonzero",
+      "callee": "ravel",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "flatnonzero",
+      "callee": "_nonzero_dispatcher",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "flatnonzero",
+      "callee": "nonzero",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "ravel",
+      "callee": "<built-in method builtins.isinstance>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "ravel",
+      "callee": "<built-in method numpy.asanyarray>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "ravel",
+      "callee": "<method 'ravel' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "max",
+      "callee": "_wrapreduction",
+      "calls": 3120,
+      "cumulative": 0.0625
+    },
+    {
+      "caller": "_wrapfunc",
+      "callee": "<built-in method builtins.getattr>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_wrapfunc",
+      "callee": "<method 'nonzero' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "sum",
+      "callee": "<built-in method builtins.isinstance>",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "sum",
+      "callee": "_wrapreduction",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "nonzero",
+      "callee": "_wrapfunc",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_sum",
+      "callee": "<method 'reduce' of 'numpy.ufunc' objects>",
+      "calls": 421,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "iscomplexobj",
+      "callee": "<built-in method builtins.issubclass>",
+      "calls": 80,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate.<locals>.<genexpr>",
+      "callee": "<built-in method builtins.getattr>",
+      "calls": 1600,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_unit",
+      "callee": "<built-in method math.isfinite>",
+      "calls": 11201,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_immutable.<locals>.<genexpr>",
+      "callee": "_immutable",
+      "calls": 200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "callee": "<built-in method builtins.len>",
+      "calls": 6440,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AgentClock._read_source",
+      "callee": "ManualTimeSource.now_ns",
+      "calls": 6240,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AgentClock._read_source",
+      "callee": "_nonnegative_integer",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioEvaluationContext.__init__",
+      "callee": "AudioEvaluationContext.__post_init__",
+      "calls": 3120,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AgentClock.timeline_id",
+      "callee": "<method '__enter__' of '_thread.lock' objects>",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AgentClock.timeline_id",
+      "callee": "<method '__exit__' of '_thread.lock' objects>",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "ManualTimeSource.now_ns",
+      "callee": "<method '__enter__' of '_thread.lock' objects>",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "ManualTimeSource.now_ns",
+      "callee": "<method '__exit__' of '_thread.lock' objects>",
+      "calls": 6240,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_immutable.<locals>.<genexpr>",
+      "callee": "<built-in method builtins.getattr>",
+      "calls": 1500,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_immutable.<locals>.<genexpr>",
+      "callee": "_immutable",
+      "calls": 1500,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioRegistration.__post_init__",
+      "callee": "_validate",
+      "calls": 200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "InterleavedAudio.__post_init__",
+      "callee": "_validate",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPayload.__post_init__",
+      "callee": "_validate",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "SensoryChunk.__post_init__",
+      "callee": "_validate",
+      "calls": 100,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioEvidenceSpan.__post_init__",
+      "callee": "_validate",
+      "calls": 7930,
+      "cumulative": 0.078125
+    },
+    {
+      "caller": "AudioPainDetector._active",
+      "callee": "AudioPainDetector.state",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_validate_state.<locals>.<genexpr>",
+      "callee": "<built-in method math.prod>",
+      "calls": 3120,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioEvidenceSpan.__init__",
+      "callee": "AudioEvidenceSpan.__post_init__",
+      "calls": 7930,
+      "cumulative": 0.109375
+    },
+    {
+      "caller": "AgentClock._current",
+      "callee": "AgentClock._read_source",
+      "calls": 6240,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "_ClockView.timeline_id",
+      "callee": "AgentClock.timeline_id",
+      "calls": 6240,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "callee": "<built-in method builtins.len>",
+      "calls": 6440,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_Output.append.<locals>.<genexpr>",
+      "callee": "<built-in method builtins.len>",
+      "calls": 18720,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "callee": "<built-in method builtins.len>",
+      "calls": 19320,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainStateBatch.__init__",
+      "callee": "AudioPainStateBatch.__post_init__",
+      "calls": 100,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "AgentClock.now",
+      "callee": "<method '__enter__' of '_thread.lock' objects>",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AgentClock.now",
+      "callee": "AgentClock._current",
+      "calls": 6240,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "AgentClock.now",
+      "callee": "<method '__exit__' of '_thread.lock' objects>",
+      "calls": 6240,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "AudioPainDetector._snapshot.<locals>.<genexpr>",
+      "callee": "<built-in method math.log1p>",
+      "calls": 16042,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "_ClockView.now",
+      "callee": "AgentClock.now",
+      "calls": 6240,
+      "cumulative": 0.09375
+    },
+    {
+      "caller": "AudioEvaluationContext.__post_init__",
+      "callee": "_validate_state",
+      "calls": 3120,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "MechanismContribution.__post_init__",
+      "callee": "_validate_state",
+      "calls": 4244,
+      "cumulative": 0.09375
+    },
+    {
+      "caller": "LocalPainState.__post_init__",
+      "callee": "_validate_state",
+      "calls": 3120,
+      "cumulative": 0.890625
+    },
+    {
+      "caller": "AudioPainStateBatch.__post_init__",
+      "callee": "_validate_state",
+      "calls": 100,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "rfft",
+      "callee": "<built-in method numpy.asarray>",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "rfft",
+      "callee": "_raw_fft",
+      "calls": 374,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "rfftfreq",
+      "callee": "<built-in method builtins.isinstance>",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "rfftfreq",
+      "callee": "<built-in method numpy.arange>",
+      "calls": 374,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<method 'sum' of 'numpy.ndarray' objects>",
+      "callee": "_sum",
+      "calls": 421,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "<built-in method math.fsum>",
+      "callee": "AudioPainDetector._snapshot.<locals>.<genexpr>",
+      "calls": 19162,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "<built-in method math.prod>",
+      "callee": "_validate_state.<locals>.<genexpr>.<genexpr>",
+      "calls": 19162,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "<method 'get' of 'dict' objects>",
+      "callee": "AssessmentStatus.__hash__",
+      "calls": 6840,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<method 'update' of 'set' objects>",
+      "callee": "AudioPainDetector._ingest_slice.<locals>.<genexpr>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<method 'update' of 'set' objects>",
+      "callee": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 1055,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<method 'update' of 'set' objects>",
+      "callee": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<method 'update' of 'set' objects>",
+      "callee": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 200,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<method 'update' of 'set' objects>",
+      "callee": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 2370,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<built-in method builtins.max>",
+      "callee": "_validate_state.<locals>.<genexpr>",
+      "calls": 6240,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "<built-in method builtins.max>",
+      "callee": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 22540,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "<built-in method builtins.next>",
+      "callee": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 5117,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<built-in method builtins.sorted>",
+      "callee": "AudioPainDetector._ingest_slice.<locals>.<lambda>",
+      "calls": 100,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<built-in method builtins.sorted>",
+      "callee": "AudioPainDetector._union.<locals>.<lambda>",
+      "calls": 63697,
+      "cumulative": 0.03125
+    },
+    {
+      "caller": "<built-in method builtins.sum>",
+      "callee": "_Output.append.<locals>.<genexpr>",
+      "calls": 21840,
+      "cumulative": 0.015625
+    },
+    {
+      "caller": "<built-in method builtins.sum>",
+      "callee": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 6440,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<built-in method builtins.sum>",
+      "callee": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 22540,
+      "cumulative": 0.0
+    },
+    {
+      "caller": "<built-in method builtins.sum>",
+      "callee": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 6440,
+      "cumulative": 0.0
+    }
+  ]
+}

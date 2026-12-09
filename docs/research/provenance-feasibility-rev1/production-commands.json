@@ -1,0 +1,501 @@
+[
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "regression",
+      "production",
+      "production-regression"
+    ],
+    "returncode": 0,
+    "wall": 30.384215099998983
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "independent",
+      "production",
+      "production-independent"
+    ],
+    "returncode": 0,
+    "wall": 10.290539300000091
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "equivalence",
+      "production",
+      "production-equivalence"
+    ],
+    "returncode": 1,
+    "wall": 1.3866333000005397
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "equivalence",
+      "production",
+      "production-equivalence"
+    ],
+    "returncode": 0,
+    "wall": 11.649747499999648
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "regression",
+      "a",
+      "a-regression"
+    ],
+    "returncode": 0,
+    "wall": 27.826392200000555
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "independent",
+      "a",
+      "a-independent"
+    ],
+    "returncode": 0,
+    "wall": 5.845382500003325
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "equivalence",
+      "a",
+      "a-equivalence"
+    ],
+    "returncode": 0,
+    "wall": 3.508761400000367
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-1ch-fresh-0",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 3.2898562000009406
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "a",
+      "a-1ch-fresh-0",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 2.2871669000014663
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-4ch-fresh-0",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 9.226615499999753
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "a",
+      "a-4ch-fresh-0",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 8.057215199998609
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-2ch-fresh-0",
+      "2"
+    ],
+    "returncode": 0,
+    "wall": 8.984903900000063
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "fragmented",
+      "production",
+      "production-fragmented-0"
+    ],
+    "returncode": 0,
+    "wall": 4.035435099998722
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "fragmented",
+      "a",
+      "a-fragmented-0"
+    ],
+    "returncode": 0,
+    "wall": 4.360014700003376
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "a",
+      "a-1ch-fresh-1",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 2.9554542000005313
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-1ch-fresh-1",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 7.738924599998427
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "a",
+      "a-4ch-fresh-1",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 9.298402799999167
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-4ch-fresh-1",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 9.701478599999973
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-2ch-fresh-1",
+      "2"
+    ],
+    "returncode": 0,
+    "wall": 6.817651599998499
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "fragmented",
+      "a",
+      "a-fragmented-1"
+    ],
+    "returncode": 0,
+    "wall": 3.22568190000311
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "fragmented",
+      "production",
+      "production-fragmented-1"
+    ],
+    "returncode": 0,
+    "wall": 3.038734099998692
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-1ch-fresh-2",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 2.260622699999658
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "a",
+      "a-1ch-fresh-2",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 2.1334169000001566
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-4ch-fresh-2",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 6.471861699999863
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "a",
+      "a-4ch-fresh-2",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 5.965455099998508
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-2ch-fresh-2",
+      "2"
+    ],
+    "returncode": 0,
+    "wall": 3.857224100000167
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "fragmented",
+      "production",
+      "production-fragmented-2"
+    ],
+    "returncode": 0,
+    "wall": 2.967848899999808
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "fragmented",
+      "a",
+      "a-fragmented-2"
+    ],
+    "returncode": 0,
+    "wall": 2.6751019999974233
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-1ch-cold",
+      "1",
+      "cold"
+    ],
+    "returncode": 0,
+    "wall": 2.380356599998777
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-1ch-long-lived",
+      "1",
+      "long-lived"
+    ],
+    "returncode": 0,
+    "wall": 7.435459099997388
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-1ch-gc-off",
+      "1",
+      "gc-off"
+    ],
+    "returncode": 0,
+    "wall": 5.250775299999077
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "profile",
+      "production",
+      "production-1ch-profile",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 11.77520220000224
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "allocation",
+      "production",
+      "production-1ch-allocation",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 5.684894299996813
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-4ch-cold",
+      "4",
+      "cold"
+    ],
+    "returncode": 0,
+    "wall": 8.512797200000932
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-4ch-long-lived",
+      "4",
+      "long-lived"
+    ],
+    "returncode": 0,
+    "wall": 19.340634799998952
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "bench",
+      "production",
+      "production-4ch-gc-off",
+      "4",
+      "gc-off"
+    ],
+    "returncode": 0,
+    "wall": 19.51051639999787
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "profile",
+      "production",
+      "production-4ch-profile",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 17.985653899999306
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "allocation",
+      "production",
+      "production-4ch-allocation",
+      "4"
+    ],
+    "returncode": 0,
+    "wall": 22.03170870000031
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "delivery",
+      "production",
+      "production-delivery"
+    ],
+    "returncode": 0,
+    "wall": 1.8637448999979824
+  }
+]

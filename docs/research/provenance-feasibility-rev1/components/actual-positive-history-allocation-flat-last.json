@@ -1,0 +1,26 @@
+{
+  "representation": "flat",
+  "case": "actual-positive-history",
+  "logical_updates": 155,
+  "setup_wall": 1.889999839477241e-05,
+  "setup_cpu": 0.0,
+  "update_wall": 0.033847200000309385,
+  "update_cpu": 0.03125,
+  "update_latency_us": {
+    "p50": 103.5,
+    "p95": 895.6599999999985,
+    "p99": 2271.688000000018,
+    "max": 3714.1
+  },
+  "retention": "last",
+  "traced_current_peak": [
+    1076221,
+    1163095
+  ],
+  "graph": {
+    "unique_tree_nodes": 0,
+    "unique_collection_versions": 0,
+    "unique_leaf_tuples": 7,
+    "referenced_unique_span_objects": 327
+  }
+}

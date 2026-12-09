@@ -1,0 +1,167 @@
+{
+  "rows": [
+    {
+      "operation": "chunk_projection",
+      "repeat": 0,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.08255690000078175,
+      "cpu": 0.03125
+    },
+    {
+      "operation": "chunk_projection",
+      "repeat": 1,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.14601200000106473,
+      "cpu": 0.03125
+    },
+    {
+      "operation": "chunk_projection",
+      "repeat": 2,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.09686869999859482,
+      "cpu": 0.0
+    },
+    {
+      "operation": "duplicate_keys",
+      "repeat": 0,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.04761800000051153,
+      "cpu": 0.046875
+    },
+    {
+      "operation": "duplicate_keys",
+      "repeat": 1,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.05266710000068997,
+      "cpu": 0.0625
+    },
+    {
+      "operation": "duplicate_keys",
+      "repeat": 2,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.054731800002628006,
+      "cpu": 0.03125
+    },
+    {
+      "operation": "roster_only",
+      "repeat": 0,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.002802499999233987,
+      "cpu": 0.015625
+    },
+    {
+      "operation": "roster_only",
+      "repeat": 1,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.0028281000013521407,
+      "cpu": 0.0
+    },
+    {
+      "operation": "roster_only",
+      "repeat": 2,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.003956199998356169,
+      "cpu": 0.0
+    },
+    {
+      "operation": "flat_tuple_copy_only",
+      "repeat": 0,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.0008597999985795468,
+      "cpu": 0.0
+    },
+    {
+      "operation": "flat_tuple_copy_only",
+      "repeat": 1,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.0008496000009472482,
+      "cpu": 0.0
+    },
+    {
+      "operation": "flat_tuple_copy_only",
+      "repeat": 2,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.0009695000007923227,
+      "cpu": 0.0
+    },
+    {
+      "operation": "fully_validated_state",
+      "repeat": 0,
+      "calls": 100,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.03446540000004461,
+      "cpu": 0.015625
+    },
+    {
+      "operation": "fully_validated_state",
+      "repeat": 1,
+      "calls": 100,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.027345999998942716,
+      "cpu": 0.03125
+    },
+    {
+      "operation": "fully_validated_state",
+      "repeat": 2,
+      "calls": 100,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.022552899998117937,
+      "cpu": 0.015625
+    },
+    {
+      "operation": "fully_validated_leaf",
+      "repeat": 0,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.003376200002094265,
+      "cpu": 0.0
+    },
+    {
+      "operation": "fully_validated_leaf",
+      "repeat": 1,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.003403999999136431,
+      "cpu": 0.0
+    },
+    {
+      "operation": "fully_validated_leaf",
+      "repeat": 2,
+      "calls": 1000,
+      "spans": 305,
+      "mechanisms": 6,
+      "wall": 0.0022050000006856862,
+      "cpu": 0.0
+    }
+  ],
+  "interpretation": "isolated source-derived operations; overlap the full constructor and must not be added as disjoint whole-detector costs"
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "repository": "FAR.contracts",
+    "wheel_returncode": 2
+  },
+  {
+    "repository": "FAR.local-affect-detector",
+    "wheel_returncode": 2
+  }
+]

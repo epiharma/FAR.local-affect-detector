@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "channels": 1,
+      "max_integer_bits": 128,
+      "coordinate_bits": 0,
+      "registration_unicode_utf8_bytes": 192,
+      "logical_bytes": 725660,
+      "measured_shallow_reachable_bytes": 23762,
+      "logical_exceeds_measured": true,
+      "outputs": 23
+    },
+    {
+      "channels": 4,
+      "max_integer_bits": 128,
+      "coordinate_bits": 0,
+      "registration_unicode_utf8_bytes": 192,
+      "logical_bytes": 881444,
+      "measured_shallow_reachable_bytes": 90170,
+      "logical_exceeds_measured": true,
+      "outputs": 92
+    },
+    {
+      "channels": 1,
+      "max_integer_bits": 128,
+      "coordinate_bits": 121,
+      "registration_unicode_utf8_bytes": 192,
+      "logical_bytes": 725660,
+      "measured_shallow_reachable_bytes": 23962,
+      "logical_exceeds_measured": true,
+      "outputs": 23
+    },
+    {
+      "channels": 4,
+      "max_integer_bits": 2048,
+      "coordinate_bits": 1025,
+      "registration_unicode_utf8_bytes": 192,
+      "logical_bytes": 943908,
+      "measured_shallow_reachable_bytes": 93982,
+      "logical_exceeds_measured": true,
+      "outputs": 92
+    }
+  ],
+  "scope": "Reachable current lanes/contributions/registration/frontier/Clock scalar and returned batch including UUID integer values, once per identity. Excludes externally owned Clock/configuration/PCM, runtime type internals and transient native scratch. Not universal allocator/RSS proof."
+}

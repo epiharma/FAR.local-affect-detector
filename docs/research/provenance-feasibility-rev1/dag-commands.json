@@ -1,0 +1,248 @@
+[
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-1ch-10ms"
+    ],
+    "returncode": 0,
+    "wall": 2.972223099997791
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-2ch-10ms"
+    ],
+    "returncode": 0,
+    "wall": 7.132105299999239
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-4ch-10ms"
+    ],
+    "returncode": 0,
+    "wall": 25.34903320000012
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-4ch-10ms",
+      "allocation",
+      "flat",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 2.363761999997223
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-4ch-10ms",
+      "allocation",
+      "flat",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 2.5067684999994526
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-4ch-10ms",
+      "allocation",
+      "dag",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 2.1073197000005166
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-4ch-10ms",
+      "allocation",
+      "dag",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 2.2921229999992647
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-one-frame"
+    ],
+    "returncode": 0,
+    "wall": 92.76949819999936
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-one-frame",
+      "allocation",
+      "flat",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 2.5670745999996143
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-one-frame",
+      "allocation",
+      "flat",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 2.5515183999996225
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-one-frame",
+      "allocation",
+      "dag",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 1.8981397000025027
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-one-frame",
+      "allocation",
+      "dag",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 1.7940938000028837
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-history"
+    ],
+    "returncode": 0,
+    "wall": 11.302558399998816
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-history",
+      "allocation",
+      "flat",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 1.8252097000004142
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-history",
+      "allocation",
+      "flat",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 1.8398903999986942
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-history",
+      "allocation",
+      "dag",
+      "last"
+    ],
+    "returncode": 0,
+    "wall": 1.4351894999999786
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-history",
+      "allocation",
+      "dag",
+      "all"
+    ],
+    "returncode": 0,
+    "wall": 1.471486400001595
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-silence-one-frame"
+    ],
+    "returncode": 0,
+    "wall": 54.46354240000073
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-lagged"
+    ],
+    "returncode": 0,
+    "wall": 6.331101100000524
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-reset-epoch"
+    ],
+    "returncode": 0,
+    "wall": 2.862549699999363
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\dag_worker.py",
+      "dag-irregular"
+    ],
+    "returncode": 0,
+    "wall": 3.513639599997987
+  }
+]

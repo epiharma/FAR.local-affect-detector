@@ -1,0 +1,28 @@
+{
+  "representation": "flat",
+  "case": "actual-one-frame",
+  "logical_updates": 82,
+  "setup_wall": 2.7800000680144876e-05,
+  "setup_cpu": 0.0,
+  "update_wall": 0.0599843999989389,
+  "update_cpu": 0.0625,
+  "update_latency_us": {
+    "p50": 444.7,
+    "p95": 2135.285,
+    "p99": 3401.266999999996,
+    "max": 4688.6
+  },
+  "retention": "all",
+  "allocation_scope": "active-producer-and-published-graphs",
+  "traced_current_peak": [
+    1815457,
+    1877067
+  ],
+  "graph": {
+    "unique_tree_nodes": 0,
+    "unique_layer_nodes": 0,
+    "unique_collection_versions": 0,
+    "unique_leaf_tuples": 151,
+    "referenced_unique_span_objects": 7920
+  }
+}

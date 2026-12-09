@@ -1,0 +1,38 @@
+[
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "regression",
+      "production",
+      "production-regression"
+    ],
+    "returncode": 0,
+    "wall": 30.384215099998983
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "independent",
+      "production",
+      "production-independent"
+    ],
+    "returncode": 0,
+    "wall": 10.290539300000091
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\research\\provenance-feasibility-rev1\\production_worker.py",
+      "equivalence",
+      "production",
+      "production-equivalence"
+    ],
+    "returncode": 1,
+    "wall": 1.3866333000005397
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\tests\\run_tests.py"
+    ],
+    "returncode": 0,
+    "wall": 1.3372649000011734,
+    "log": "current-regressions.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "1",
+      "bench-baseline-1-0.json"
+    ],
+    "returncode": 0,
+    "wall": 2.7210776000029,
+    "log": "bench-baseline-1-0.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "1",
+      "bench-current-1-0.json"
+    ],
+    "returncode": 0,
+    "wall": 1.8167251999984728,
+    "log": "bench-current-1-0.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "2",
+      "bench-baseline-2-0.json"
+    ],
+    "returncode": 0,
+    "wall": 4.855534599999373,
+    "log": "bench-baseline-2-0.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "2",
+      "bench-current-2-0.json"
+    ],
+    "returncode": 0,
+    "wall": 2.589578999999503,
+    "log": "bench-current-2-0.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "4",
+      "bench-baseline-4-0.json"
+    ],
+    "returncode": 0,
+    "wall": 10.36271399999896,
+    "log": "bench-baseline-4-0.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "4",
+      "bench-current-4-0.json"
+    ],
+    "returncode": 0,
+    "wall": 3.7598336999981257,
+    "log": "bench-current-4-0.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "1",
+      "bench-current-1-1.json"
+    ],
+    "returncode": 0,
+    "wall": 1.945536600000196,
+    "log": "bench-current-1-1.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "1",
+      "bench-baseline-1-1.json"
+    ],
+    "returncode": 0,
+    "wall": 2.6332703000007314,
+    "log": "bench-baseline-1-1.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "2",
+      "bench-current-2-1.json"
+    ],
+    "returncode": 0,
+    "wall": 2.3758666000030644,
+    "log": "bench-current-2-1.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "2",
+      "bench-baseline-2-1.json"
+    ],
+    "returncode": 0,
+    "wall": 4.490838200003054,
+    "log": "bench-baseline-2-1.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "4",
+      "bench-current-4-1.json"
+    ],
+    "returncode": 0,
+    "wall": 3.764823099998466,
+    "log": "bench-current-4-1.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "4",
+      "bench-baseline-4-1.json"
+    ],
+    "returncode": 0,
+    "wall": 10.311669099999563,
+    "log": "bench-baseline-4-1.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "1",
+      "bench-baseline-1-2.json"
+    ],
+    "returncode": 0,
+    "wall": 2.8799604999985604,
+    "log": "bench-baseline-1-2.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "1",
+      "bench-current-1-2.json"
+    ],
+    "returncode": 0,
+    "wall": 1.8939934000009089,
+    "log": "bench-current-1-2.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "2",
+      "bench-baseline-2-2.json"
+    ],
+    "returncode": 0,
+    "wall": 4.509781400000065,
+    "log": "bench-baseline-2-2.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "2",
+      "bench-current-2-2.json"
+    ],
+    "returncode": 0,
+    "wall": 2.44437040000048,
+    "log": "bench-current-2-2.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "baseline",
+      "4",
+      "bench-baseline-4-2.json"
+    ],
+    "returncode": 0,
+    "wall": 10.469164999998611,
+    "log": "bench-baseline-4-2.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "bench-agent",
+      "current",
+      "4",
+      "bench-current-4-2.json"
+    ],
+    "returncode": 0,
+    "wall": 3.7555174000008265,
+    "log": "bench-current-4-2.json.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "sustained"
+    ],
+    "returncode": 0,
+    "wall": 46.101336299998366,
+    "log": "sustained.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+      "profile"
+    ],
+    "returncode": 0,
+    "wall": 6.696920700000192,
+    "log": "profile.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "-m",
+      "pip",
+      "wheel",
+      "--no-build-isolation",
+      "--no-deps",
+      "--no-index",
+      "--wheel-dir",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\wheels",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\packaging\\FAR.contracts"
+    ],
+    "returncode": 2,
+    "wall": 3.8953779000003124,
+    "log": "FAR.contracts-wheel.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "-m",
+      "pip",
+      "wheel",
+      "--no-build-isolation",
+      "--no-deps",
+      "--no-index",
+      "--wheel-dir",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\wheels",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\packaging\\FAR.local-affect-detector"
+    ],
+    "returncode": 2,
+    "wall": 3.929498599998624,
+    "log": "FAR.local-affect-detector-wheel.log"
+  }
+]

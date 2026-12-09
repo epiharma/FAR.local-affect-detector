@@ -1,0 +1,2334 @@
+{
+  "candidate": "production",
+  "channels": 1,
+  "result": {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 56.21544999848993,
+      "p95": 233.08860999804892,
+      "p99": 462.18005200200497
+    },
+    "wall_seconds": 9.35114739999699,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45785088,
+      "peak_working_set_bytes": 45785088
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0
+  },
+  "total_self": 9.352683500000001,
+  "entries": [
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 78,
+      "name": "_validate_state",
+      "calls": 10586,
+      "self": 1.2768343,
+      "cumulative": 2.5223947
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 258,
+      "name": "AudioPainDetector._union",
+      "calls": 5117,
+      "self": 0.8435622,
+      "cumulative": 1.5860493
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 363,
+      "name": "AudioPainDetector._snapshot",
+      "calls": 3120,
+      "self": 0.5884857,
+      "cumulative": 5.087209700000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 302,
+      "name": "AudioPainDetector._evaluate",
+      "calls": 3120,
+      "self": 0.5700254,
+      "cumulative": 7.942044200000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\sources.py",
+      "line": 15,
+      "name": "_nonnegative_integer",
+      "calls": 6243,
+      "self": 0.28081100000000003,
+      "cumulative": 0.28081100000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 218,
+      "name": "_validate_coverage",
+      "calls": 3005,
+      "self": 0.27676890000000004,
+      "cumulative": 0.4137449
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 1298,
+      "name": "AssessmentStatus.__hash__",
+      "calls": 86576,
+      "self": 0.2338358,
+      "cumulative": 0.2775754
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+      "line": 4,
+      "name": "spectrum",
+      "calls": 374,
+      "self": 0.23081990000000002,
+      "cumulative": 0.41296580000000005
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 224,
+      "name": "_validate",
+      "calls": 8831,
+      "self": 0.22957650000000002,
+      "cumulative": 0.47430190000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sorted>",
+      "calls": 38369,
+      "self": 0.20375870000000001,
+      "cumulative": 0.30376400000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 58,
+      "name": "_raw_fft",
+      "calls": 374,
+      "self": 0.16583340000000002,
+      "cumulative": 0.1665704
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sum>",
+      "calls": 16100,
+      "self": 0.15325660000000002,
+      "cumulative": 0.32220000000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asarray>",
+      "calls": 3654,
+      "self": 0.15304700000000002,
+      "cumulative": 0.15304700000000002
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "AudioEvidenceSpan.__init__",
+      "calls": 7930,
+      "self": 0.1271361,
+      "cumulative": 0.40344650000000004
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 424,
+      "name": "AudioPainDetector._check_limits",
+      "calls": 3220,
+      "self": 0.1264912,
+      "cumulative": 0.4126787
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 774,
+      "name": "uuid4",
+      "calls": 3223,
+      "self": 0.1229139,
+      "cumulative": 0.15139570000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.len>",
+      "calls": 212361,
+      "self": 0.1210857,
+      "cumulative": 0.1210857
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 228,
+      "name": "AudioPainDetector._spans",
+      "calls": 3120,
+      "self": 0.1202184,
+      "cumulative": 0.3971079
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reduce' of 'numpy.ufunc' objects>",
+      "calls": 3625,
+      "self": 0.11993190000000001,
+      "cumulative": 0.11993190000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 130,
+      "name": "AudioPainDetector._now",
+      "calls": 6241,
+      "self": 0.1128456,
+      "cumulative": 0.6592573
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "MechanismContribution.__init__",
+      "calls": 4244,
+      "self": 0.1074437,
+      "cumulative": 0.3884303
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 273,
+      "name": "AudioPainDetector._union.<locals>.<lambda>",
+      "calls": 63697,
+      "self": 0.0999623,
+      "cumulative": 0.0999623
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.max>",
+      "calls": 93573,
+      "self": 0.098694,
+      "cumulative": 0.20999430000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 403,
+      "name": "AudioPainDetector._drain",
+      "calls": 100,
+      "self": 0.0986308,
+      "cumulative": 8.7122133
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'setdefault' of 'dict' objects>",
+      "calls": 87623,
+      "self": 0.0835974,
+      "cumulative": 0.0835974
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 168,
+      "name": "_validate_scalars",
+      "calls": 10586,
+      "self": 0.0818928,
+      "cumulative": 0.25543370000000004
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 357,
+      "name": "AudioPainDetector._due",
+      "calls": 6840,
+      "self": 0.0805358,
+      "cumulative": 0.1552137
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'append' of 'list' objects>",
+      "calls": 176992,
+      "self": 0.07655920000000001,
+      "cumulative": 0.07655920000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'get' of 'dict' objects>",
+      "calls": 53290,
+      "self": 0.0717144,
+      "cumulative": 0.0864447
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "LocalPainState.__init__",
+      "calls": 3120,
+      "self": 0.0714896,
+      "cumulative": 2.2961822
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 150,
+      "name": "_time",
+      "calls": 20968,
+      "self": 0.06781430000000001,
+      "cumulative": 0.06781430000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 155,
+      "name": "_unit",
+      "calls": 13604,
+      "self": 0.0635962,
+      "cumulative": 0.0670642
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 105,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 30805,
+      "self": 0.06327,
+      "cumulative": 0.06327
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 266,
+      "name": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 68814,
+      "self": 0.0598286,
+      "cumulative": 0.0598286
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 53,
+      "name": "LocalPainState.__post_init__",
+      "calls": 3120,
+      "self": 0.058392900000000005,
+      "cumulative": 2.2246926
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 780,
+      "name": "EnumType.__iter__.<locals>.<genexpr>",
+      "calls": 44401,
+      "self": 0.0571648,
+      "cumulative": 0.0571648
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'values' of 'dict' objects>",
+      "calls": 17603,
+      "self": 0.057153300000000004,
+      "cumulative": 0.057153300000000004
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 515,
+      "name": "AudioPainDetector._ingest_slice",
+      "calls": 100,
+      "self": 0.0571081,
+      "cumulative": 8.8536499
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1460,
+      "name": "fields.<locals>.<genexpr>",
+      "calls": 8811,
+      "self": 0.055961800000000006,
+      "cumulative": 0.055961800000000006
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'repeat' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self": 0.054692700000000004,
+      "cumulative": 0.054692700000000004
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 132,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 19162,
+      "self": 0.0541502,
+      "cumulative": 0.0541502
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 213,
+      "name": "_span_key",
+      "calls": 86992,
+      "self": 0.052265700000000005,
+      "cumulative": 0.052265700000000005
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 227,
+      "name": "_validate_coverage.<locals>.<genexpr>",
+      "calls": 16274,
+      "self": 0.051894,
+      "cumulative": 0.051894
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 382,
+      "name": "AudioPainDetector._snapshot.<locals>.<genexpr>",
+      "calls": 19162,
+      "self": 0.050386400000000005,
+      "cumulative": 0.058701300000000005
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 53,
+      "name": "_Output.append.<locals>.<genexpr>",
+      "calls": 21840,
+      "self": 0.050341300000000005,
+      "cumulative": 0.056574400000000004
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 52,
+      "name": "_Output.append",
+      "calls": 3120,
+      "self": 0.0501749,
+      "cumulative": 0.1644806
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 340,
+      "name": "_immutable",
+      "calls": 3600,
+      "self": 0.047572100000000006,
+      "cumulative": 0.0639609
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.hash>",
+      "calls": 87831,
+      "self": 0.0441266,
+      "cumulative": 0.0441266
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 776,
+      "name": "EnumType.__iter__",
+      "calls": 6343,
+      "self": 0.041773500000000005,
+      "cumulative": 0.041773500000000005
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 431,
+      "name": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 6440,
+      "self": 0.0414988,
+      "cumulative": 0.0426093
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 289,
+      "name": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 8794,
+      "self": 0.0414449,
+      "cumulative": 0.0414449
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 446,
+      "name": "AudioPainDetector._trim",
+      "calls": 100,
+      "self": 0.037970300000000005,
+      "cumulative": 0.0593083
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 133,
+      "name": "_validate_state.<locals>.<genexpr>.<genexpr>",
+      "calls": 19162,
+      "self": 0.0376053,
+      "cumulative": 0.0376053
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 3011,
+      "name": "max",
+      "calls": 3120,
+      "self": 0.0374468,
+      "cumulative": 0.1772532
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 107,
+      "name": "AgentClock.now",
+      "calls": 6241,
+      "self": 0.035661200000000004,
+      "cumulative": 0.4129337
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 133,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 6240,
+      "self": 0.035615600000000004,
+      "cumulative": 0.0874864
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 221,
+      "name": "_integer",
+      "calls": 16461,
+      "self": 0.034415100000000004,
+      "cumulative": 0.034415100000000004
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 398,
+      "name": "AudioPainDetector._snapshot.<locals>.<genexpr>",
+      "calls": 30757,
+      "self": 0.034285500000000003,
+      "cumulative": 0.034285500000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.next>",
+      "calls": 5117,
+      "self": 0.0342179,
+      "cumulative": 0.0360996
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 291,
+      "name": "UUID.__eq__",
+      "calls": 6440,
+      "self": 0.0337533,
+      "cumulative": 0.035908
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'bit_length' of 'int' objects>",
+      "calls": 13455,
+      "self": 0.032772,
+      "cumulative": 0.032772
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 231,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 15860,
+      "self": 0.0327309,
+      "cumulative": 0.0327309
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\benchmarks\\synthetic.py",
+      "line": 37,
+      "name": "run",
+      "calls": 1,
+      "self": 0.0307516,
+      "cumulative": 9.352648700000001
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "AudioPayload.__init__",
+      "calls": 100,
+      "self": 0.0306066,
+      "cumulative": 0.09763820000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 182,
+      "name": "_validate_scalars.<locals>.<genexpr>",
+      "calls": 12480,
+      "self": 0.0304547,
+      "cumulative": 0.0304547
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1445,
+      "name": "fields",
+      "calls": 1517,
+      "self": 0.0284053,
+      "cumulative": 0.0859342
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 94,
+      "name": "AgentClock._read_source",
+      "calls": 6242,
+      "self": 0.025352100000000002,
+      "cumulative": 0.3256023
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 101,
+      "name": "AgentClock._current",
+      "calls": 6241,
+      "self": 0.024346000000000003,
+      "cumulative": 0.34994220000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__exit__' of '_thread.lock' objects>",
+      "calls": 18727,
+      "self": 0.024342700000000002,
+      "cumulative": 0.024342700000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 57,
+      "name": "_ClockView.timeline_id",
+      "calls": 6243,
+      "self": 0.024125300000000002,
+      "cumulative": 0.0415898
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 438,
+      "name": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 22540,
+      "self": 0.023813900000000002,
+      "cumulative": 0.023813900000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log10>",
+      "calls": 5198,
+      "self": 0.023687100000000003,
+      "cumulative": 0.023687100000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 116,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 21840,
+      "self": 0.0219126,
+      "cumulative": 0.0219126
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 66,
+      "name": "_wrapreduction",
+      "calls": 3200,
+      "self": 0.021861600000000002,
+      "cumulative": 0.14079650000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 97,
+      "name": "AudioEvidenceSpan.__post_init__",
+      "calls": 7930,
+      "self": 0.021724300000000002,
+      "cumulative": 0.2763104
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.fsum>",
+      "calls": 3120,
+      "self": 0.0212706,
+      "cumulative": 0.0799719
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 172,
+      "name": "AudioPainDetector._preflight",
+      "calls": 100,
+      "self": 0.0211286,
+      "cumulative": 0.08825190000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heappush>",
+      "calls": 2594,
+      "self": 0.0207577,
+      "cumulative": 0.0207577
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 131,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 21840,
+      "self": 0.020203600000000002,
+      "cumulative": 0.020203600000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 61,
+      "name": "_ClockView.now",
+      "calls": 6241,
+      "self": 0.0194735,
+      "cumulative": 0.43240720000000005
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 431,
+      "name": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 22540,
+      "self": 0.0191048,
+      "cumulative": 0.029849200000000003
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "AudioEvaluationContext.__init__",
+      "calls": 3120,
+      "self": 0.0186557,
+      "cumulative": 0.0960917
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'items' of 'dict' objects>",
+      "calls": 3502,
+      "self": 0.017558300000000002,
+      "cumulative": 0.017558300000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.isfinite>",
+      "calls": 14371,
+      "self": 0.0173899,
+      "cumulative": 0.0173899
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 262,
+      "name": "AudioPainDetector._union.<locals>.<genexpr>",
+      "calls": 10234,
+      "self": 0.0173441,
+      "cumulative": 0.0173441
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\benchmarks\\synthetic.py",
+      "line": 54,
+      "name": "run.<locals>.<genexpr>.<genexpr>",
+      "calls": 21840,
+      "self": 0.0167729,
+      "cumulative": 0.019693500000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__enter__' of '_thread.lock' objects>",
+      "calls": 18727,
+      "self": 0.0166677,
+      "cumulative": 0.0166677
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'add' of 'set' objects>",
+      "calls": 15790,
+      "self": 0.014960600000000001,
+      "cumulative": 0.014960600000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\sources.py",
+      "line": 30,
+      "name": "ManualTimeSource.now_ns",
+      "calls": 6242,
+      "self": 0.0144297,
+      "cumulative": 0.0194396
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.prod>",
+      "calls": 3120,
+      "self": 0.0142655,
+      "cumulative": 0.0518708
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 566,
+      "name": "AudioPainDetector.process",
+      "calls": 100,
+      "self": 0.0139521,
+      "cumulative": 8.9796498
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 1538,
+      "name": "interp",
+      "calls": 80,
+      "self": 0.0136603,
+      "cumulative": 0.015532100000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 146,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 3222,
+      "self": 0.013473500000000001,
+      "cumulative": 0.013473500000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 748,
+      "name": "dot",
+      "calls": 3494,
+      "self": 0.0127626,
+      "cumulative": 0.0127626
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.arange>",
+      "calls": 848,
+      "self": 0.0124819,
+      "cumulative": 0.0124819
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 267,
+      "name": "UUID._from_int",
+      "calls": 3223,
+      "self": 0.012308300000000001,
+      "cumulative": 0.0152802
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.getattr>",
+      "calls": 10671,
+      "self": 0.0116918,
+      "cumulative": 0.011695700000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.urandom>",
+      "calls": 3223,
+      "self": 0.0109846,
+      "cumulative": 0.0109846
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 31,
+      "name": "AudioEvaluationContext.__post_init__",
+      "calls": 3120,
+      "self": 0.010323500000000001,
+      "cumulative": 0.077436
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 257,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 1005,
+      "self": 0.009805300000000001,
+      "cumulative": 0.010103800000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 110,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 30757,
+      "self": 0.0094564,
+      "cumulative": 0.0094564
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 443,
+      "name": "AudioPainDetector._check_limits.<locals>.<genexpr>",
+      "calls": 6440,
+      "self": 0.0088471,
+      "cumulative": 0.015128
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 84,
+      "name": "AgentClock.timeline_id",
+      "calls": 6243,
+      "self": 0.008795800000000001,
+      "cumulative": 0.0174645
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log1p>",
+      "calls": 16042,
+      "self": 0.0083149,
+      "cumulative": 0.0083149
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heappop>",
+      "calls": 3120,
+      "self": 0.0082304,
+      "cumulative": 0.0082304
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 163,
+      "name": "_tuple",
+      "calls": 13706,
+      "self": 0.0082077,
+      "cumulative": 0.0082077
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 23,
+      "name": "PowerResponse.__call__",
+      "calls": 9737,
+      "self": 0.0078166,
+      "cumulative": 0.0078166
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 39,
+      "name": "MechanismContribution.__post_init__",
+      "calls": 4244,
+      "self": 0.0072243,
+      "cumulative": 0.28098660000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 348,
+      "name": "_immutable.<locals>.<genexpr>",
+      "calls": 3600,
+      "self": 0.0061132,
+      "cumulative": 0.0377359
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 88,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 7827,
+      "self": 0.0060743,
+      "cumulative": 0.0060743
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 126,
+      "name": "AudioPainDetector._active",
+      "calls": 100,
+      "self": 0.006015400000000001,
+      "cumulative": 0.0060613
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'encode' of 'str' objects>",
+      "calls": 1001,
+      "self": 0.005665600000000001,
+      "cumulative": 0.005665600000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'update' of 'set' objects>",
+      "calls": 1000,
+      "self": 0.0049503,
+      "cumulative": 0.006775000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 235,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 15860,
+      "self": 0.0048646,
+      "cumulative": 0.0048646
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'tolist' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self": 0.0048189,
+      "cumulative": 0.0048189
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 84,
+      "name": "_validate_state.<locals>.<genexpr>",
+      "calls": 8951,
+      "self": 0.0048054000000000005,
+      "cumulative": 0.0048054000000000005
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 168,
+      "name": "AudioPainDetector._resource",
+      "calls": 24042,
+      "self": 0.0047502,
+      "cumulative": 0.0047502
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\benchmarks\\synthetic.py",
+      "line": 54,
+      "name": "run.<locals>.<genexpr>",
+      "calls": 3220,
+      "self": 0.0045116,
+      "cumulative": 0.07138230000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 110,
+      "name": "AudioPainDetector.clock",
+      "calls": 12482,
+      "self": 0.004242500000000001,
+      "cumulative": 0.004242500000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.isinstance>",
+      "calls": 11208,
+      "self": 0.004242500000000001,
+      "cumulative": 0.004242500000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_helper.py",
+      "line": 180,
+      "name": "rfftfreq",
+      "calls": 374,
+      "self": 0.0037785,
+      "cumulative": 0.007540700000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 138,
+      "name": "AudioPainDetector._registration_preflight",
+      "calls": 100,
+      "self": 0.0035071000000000004,
+      "cumulative": 0.0333503
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _bisect.bisect_right>",
+      "calls": 3220,
+      "self": 0.0032246,
+      "cumulative": 0.0032246
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.isclose>",
+      "calls": 3120,
+      "self": 0.0031277,
+      "cumulative": 0.0031277
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method __new__ of type object at 0x00007FFEE1506D90>",
+      "calls": 3223,
+      "self": 0.0029719,
+      "cumulative": 0.0029719
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.expm1>",
+      "calls": 3370,
+      "self": 0.0028094,
+      "cumulative": 0.0028094
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sort' of 'list' objects>",
+      "calls": 8137,
+      "self": 0.002729,
+      "cumulative": 0.002729
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'astype' of 'numpy.ndarray' objects>",
+      "calls": 102,
+      "self": 0.0026039,
+      "cumulative": 0.0026039
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1468,
+      "name": "is_dataclass",
+      "calls": 600,
+      "self": 0.0024286,
+      "cumulative": 0.0028218
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 46,
+      "name": "AudioRegistration.__post_init__",
+      "calls": 201,
+      "self": 0.0023109000000000003,
+      "cumulative": 0.0321526
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.min>",
+      "calls": 5629,
+      "self": 0.0022686,
+      "cumulative": 0.0022686
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method from_bytes>",
+      "calls": 3223,
+      "self": 0.0022170000000000002,
+      "cumulative": 0.0022170000000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 122,
+      "name": "AudioPainDetector.limits",
+      "calls": 9873,
+      "self": 0.0021651,
+      "cumulative": 0.0021651
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.zeros>",
+      "calls": 100,
+      "self": 0.0017106,
+      "cumulative": 0.0017106
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 116,
+      "name": "_fft_dispatcher",
+      "calls": 374,
+      "self": 0.0015077,
+      "cumulative": 0.0015077
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 324,
+      "name": "rfft",
+      "calls": 374,
+      "self": 0.0014730000000000001,
+      "cumulative": 0.16823790000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy._core._multiarray_umath.interp>",
+      "calls": 80,
+      "self": 0.0014715000000000002,
+      "cumulative": 0.0014715000000000002
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "InterleavedAudio.__init__",
+      "calls": 100,
+      "self": 0.0014527000000000001,
+      "cumulative": 0.0114686
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 679,
+      "name": "flatnonzero",
+      "calls": 100,
+      "self": 0.0014415,
+      "cumulative": 0.0030507000000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sum' of 'numpy.ndarray' objects>",
+      "calls": 421,
+      "self": 0.001221,
+      "cumulative": 0.005666
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 3006,
+      "name": "_max_dispatcher",
+      "calls": 3120,
+      "self": 0.001051,
+      "cumulative": 0.001051
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 118,
+      "name": "AudioPainDetector.profile",
+      "calls": 3732,
+      "self": 0.000974,
+      "cumulative": 0.000974
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 540,
+      "name": "AudioPainDetector._ingest_slice.<locals>.<genexpr>",
+      "calls": 100,
+      "self": 0.0008918000000000001,
+      "cumulative": 0.0008918000000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.frombuffer>",
+      "calls": 100,
+      "self": 0.0007977,
+      "cumulative": 0.0007977
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.hasattr>",
+      "calls": 1503,
+      "self": 0.0007541000000000001,
+      "cumulative": 0.0007541000000000001
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 319,
+      "name": "UUID.__hash__",
+      "calls": 1255,
+      "self": 0.0007491,
+      "cumulative": 0.0011361000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 87,
+      "name": "SensoryChunk.__post_init__",
+      "calls": 200,
+      "self": 0.000709,
+      "cumulative": 0.0813199
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "EvidenceInterval.__init__",
+      "calls": 100,
+      "self": 0.000709,
+      "cumulative": 0.029593900000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 102,
+      "name": "AudioPainDetector.sensor_id",
+      "calls": 3220,
+      "self": 0.0007067,
+      "cumulative": 0.0007067
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_methods.py",
+      "line": 47,
+      "name": "_sum",
+      "calls": 421,
+      "self": 0.0006215000000000001,
+      "cumulative": 0.004445
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 106,
+      "name": "AudioPainDetector.detector_id",
+      "calls": 3120,
+      "self": 0.0006111000000000001,
+      "cumulative": 0.0006111000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 19,
+      "name": "EvidenceInterval.__post_init__",
+      "calls": 100,
+      "self": 0.0005682,
+      "cumulative": 0.0288849
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 46,
+      "name": "_Output.__init__",
+      "calls": 101,
+      "self": 0.0004947,
+      "cumulative": 0.0004947
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 48,
+      "name": "_wrapfunc",
+      "calls": 200,
+      "self": 0.00048080000000000003,
+      "cumulative": 0.055766600000000006
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 464,
+      "name": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 2370,
+      "self": 0.00046530000000000003,
+      "cumulative": 0.00046530000000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.lib.array_utils.normalize_axis_index>",
+      "calls": 374,
+      "self": 0.0004485,
+      "cumulative": 0.0004485
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "SensoryChunk.__init__",
+      "calls": 100,
+      "self": 0.0004463,
+      "cumulative": 0.0622228
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 346,
+      "name": "_immutable.<locals>.<genexpr>",
+      "calls": 800,
+      "self": 0.0004157,
+      "cumulative": 0.012164000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 459,
+      "name": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 1055,
+      "self": 0.0003836,
+      "cumulative": 0.0003836
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.exp>",
+      "calls": 250,
+      "self": 0.00038070000000000004,
+      "cumulative": 0.00038070000000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reshape' of 'numpy.ndarray' objects>",
+      "calls": 101,
+      "self": 0.00037360000000000003,
+      "cumulative": 0.00037360000000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 433,
+      "name": "_repeat_dispatcher",
+      "calls": 100,
+      "self": 0.00036,
+      "cumulative": 0.00036
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'nonzero' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self": 0.0003596,
+      "cumulative": 0.0003596
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 249,
+      "name": "AudioPainDetector._index_source",
+      "calls": 100,
+      "self": 0.00035880000000000005,
+      "cumulative": 0.0005507
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 74,
+      "name": "AudioPayload.__post_init__",
+      "calls": 200,
+      "self": 0.0003512,
+      "cumulative": 0.0702533
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1879,
+      "name": "ravel",
+      "calls": 100,
+      "self": 0.00034750000000000004,
+      "cumulative": 0.0007615
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 437,
+      "name": "repeat",
+      "calls": 100,
+      "self": 0.0003415,
+      "cumulative": 0.055479600000000004
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2304,
+      "name": "sum",
+      "calls": 80,
+      "self": 0.0003325,
+      "cumulative": 0.0014019000000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 268,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 802,
+      "self": 0.00031820000000000004,
+      "cumulative": 0.00031820000000000004
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 58,
+      "name": "InterleavedAudio.__post_init__",
+      "calls": 200,
+      "self": 0.0003101,
+      "cumulative": 0.0113545
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py",
+      "line": 270,
+      "name": "iscomplexobj",
+      "calls": 80,
+      "self": 0.0002858,
+      "cumulative": 0.0003329
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "AudioPainStateBatch.__init__",
+      "calls": 102,
+      "self": 0.00028220000000000003,
+      "cumulative": 0.01576
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 74,
+      "name": "AudioPainStateBatch.__post_init__",
+      "calls": 102,
+      "self": 0.00025760000000000003,
+      "cumulative": 0.015477800000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'ravel' of 'numpy.ndarray' objects>",
+      "calls": 102,
+      "self": 0.0002522,
+      "cumulative": 0.0002522
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'tobytes' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self": 0.0002066,
+      "cumulative": 0.0002066
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 292,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 400,
+      "self": 0.00020250000000000002,
+      "cumulative": 0.00020250000000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'extend' of 'list' objects>",
+      "calls": 100,
+      "self": 0.0001863,
+      "cumulative": 0.0001863
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 710,
+      "name": "result_type",
+      "calls": 748,
+      "self": 0.0001733,
+      "cumulative": 0.0001733
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1993,
+      "name": "nonzero",
+      "calls": 100,
+      "self": 0.0001678,
+      "cumulative": 0.0007963
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _heapq.heapify>",
+      "calls": 100,
+      "self": 0.0001674,
+      "cumulative": 0.0001674
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 195,
+      "name": "AudioPainDetector._preflight.<locals>.<genexpr>",
+      "calls": 198,
+      "self": 0.0001516,
+      "cumulative": 0.0001516
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method time.perf_counter>",
+      "calls": 202,
+      "self": 0.00014790000000000002,
+      "cumulative": 0.00014790000000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 104,
+      "name": "StreamingAudioPainProfile.__post_init__",
+      "calls": 2,
+      "self": 0.0001354,
+      "cumulative": 0.0003148
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 251,
+      "name": "_validate.<locals>.<genexpr>",
+      "calls": 400,
+      "self": 0.0001284,
+      "cumulative": 0.0001284
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asanyarray>",
+      "calls": 108,
+      "self": 0.00011960000000000001,
+      "cumulative": 0.00011960000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 115,
+      "name": "empty_like",
+      "calls": 374,
+      "self": 0.00011520000000000001,
+      "cumulative": 0.00011520000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\benchmarks\\synthetic.py",
+      "line": 55,
+      "name": "run.<locals>.<genexpr>",
+      "calls": 200,
+      "self": 9.82e-05,
+      "cumulative": 0.00011460000000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.__build_class__>",
+      "calls": 3,
+      "self": 9.48e-05,
+      "cumulative": 0.0001853
+    },
+    {
+      "file": "<string>",
+      "line": 13,
+      "name": "AudioRegistration.__eq__",
+      "calls": 397,
+      "self": 9.26e-05,
+      "cumulative": 9.26e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+      "line": 15,
+      "name": "concentration",
+      "calls": 47,
+      "self": 9.230000000000001e-05,
+      "cumulative": 0.0003969
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\_layout.py",
+      "line": 42,
+      "name": "get_layout",
+      "calls": 1,
+      "self": 5.8700000000000004e-05,
+      "cumulative": 8.22e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 462,
+      "name": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 200,
+      "self": 5.55e-05,
+      "cumulative": 5.55e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 66,
+      "name": "AudioPainDetector.__init__",
+      "calls": 1,
+      "self": 5.27e-05,
+      "cumulative": 0.0002613
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.issubclass>",
+      "calls": 89,
+      "self": 5.1000000000000006e-05,
+      "cumulative": 5.1000000000000006e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4714,
+      "name": "_quantile",
+      "calls": 1,
+      "self": 4.94e-05,
+      "cumulative": 0.000192
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\benchmarks\\synthetic.py",
+      "line": 22,
+      "name": "process_memory",
+      "calls": 1,
+      "self": 4.8700000000000005e-05,
+      "cumulative": 0.0003232
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 114,
+      "name": "AudioPainDetector.state",
+      "calls": 104,
+      "self": 4.66e-05,
+      "cumulative": 4.66e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 525,
+      "name": "AudioPainDetector._ingest_slice.<locals>.<lambda>",
+      "calls": 100,
+      "self": 4.22e-05,
+      "cumulative": 4.22e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 675,
+      "name": "_flatnonzero_dispatcher",
+      "calls": 100,
+      "self": 3.8900000000000004e-05,
+      "cumulative": 3.8900000000000004e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 216,
+      "name": "AudioPainDetector._bind",
+      "calls": 1,
+      "self": 3.6400000000000004e-05,
+      "cumulative": 0.00011750000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2299,
+      "name": "_sum_dispatcher",
+      "calls": 80,
+      "self": 3.61e-05,
+      "cumulative": 3.61e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "calls": 1,
+      "self": 3.48e-05,
+      "cumulative": 3.48e-05
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "__create_fn__.<locals>.__init__",
+      "calls": 1,
+      "self": 3.12e-05,
+      "cumulative": 0.00022860000000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 460,
+      "name": "AudioPainDetector._trim.<locals>.<genexpr>",
+      "calls": 100,
+      "self": 2.85e-05,
+      "cumulative": 2.85e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 1534,
+      "name": "_interp_dispatcher",
+      "calls": 80,
+      "self": 2.8100000000000002e-05,
+      "cumulative": 2.8100000000000002e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1875,
+      "name": "_ravel_dispatcher",
+      "calls": 100,
+      "self": 2.79e-05,
+      "cumulative": 2.79e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.LoadLibrary>",
+      "calls": 2,
+      "self": 2.68e-05,
+      "cumulative": 2.68e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 7,
+      "name": "_finite",
+      "calls": 48,
+      "self": 2.4800000000000003e-05,
+      "cumulative": 3.33e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 128,
+      "name": "StreamingAudioPainProfile.__post_init__.<locals>.<genexpr>",
+      "calls": 14,
+      "self": 2.44e-05,
+      "cumulative": 5.2300000000000004e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1989,
+      "name": "_nonzero_dispatcher",
+      "calls": 100,
+      "self": 2.3500000000000002e-05,
+      "cumulative": 2.3500000000000002e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py",
+      "line": 171,
+      "name": "_is_type_dispatcher",
+      "calls": 80,
+      "self": 2.2400000000000002e-05,
+      "cumulative": 2.2400000000000002e-05
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 271,
+      "name": "POINTER",
+      "calls": 1,
+      "self": 2.1700000000000002e-05,
+      "cumulative": 2.2000000000000003e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4679,
+      "name": "_get_indexes",
+      "calls": 1,
+      "self": 1.83e-05,
+      "cumulative": 3.7300000000000005e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4639,
+      "name": "_quantile_ureduce_func",
+      "calls": 1,
+      "self": 1.72e-05,
+      "cumulative": 0.0002121
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 167,
+      "name": "AudioPainResourceLimits.__post_init__.<locals>.<genexpr>",
+      "calls": 26,
+      "self": 1.55e-05,
+      "cumulative": 2.2000000000000003e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 670,
+      "name": "AudioPainDetector.close",
+      "calls": 1,
+      "self": 1.54e-05,
+      "cumulative": 4.33e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py",
+      "line": 350,
+      "name": "_unique1d",
+      "calls": 1,
+      "self": 1.4900000000000001e-05,
+      "cumulative": 3.21e-05
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 488,
+      "name": "CDLL.__getitem__",
+      "calls": 2,
+      "self": 1.48e-05,
+      "cumulative": 1.52e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4052,
+      "name": "percentile",
+      "calls": 1,
+      "self": 1.3700000000000001e-05,
+      "cumulative": 0.000266
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4582,
+      "name": "_lerp",
+      "calls": 1,
+      "self": 1.3500000000000001e-05,
+      "cumulative": 1.3500000000000001e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 128,
+      "name": "StreamingAudioPainProfile.__post_init__.<locals>.<genexpr>.<genexpr>",
+      "calls": 36,
+      "self": 1.2100000000000001e-05,
+      "cumulative": 2.6200000000000003e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py",
+      "line": 145,
+      "name": "unique",
+      "calls": 1,
+      "self": 1.2e-05,
+      "cumulative": 4.52e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 662,
+      "name": "AudioPainDetector._cleanup",
+      "calls": 1,
+      "self": 1.0700000000000001e-05,
+      "cumulative": 1.56e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 68,
+      "name": "AgentClock.__init__",
+      "calls": 1,
+      "self": 1.0700000000000001e-05,
+      "cumulative": 3.2800000000000004e-05
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "__create_fn__.<locals>.__init__",
+      "calls": 1,
+      "self": 1.01e-05,
+      "cumulative": 3.4500000000000005e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4500,
+      "name": "_quantile_unchecked",
+      "calls": 1,
+      "self": 9.7e-06,
+      "cumulative": 0.00022860000000000003
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 417,
+      "name": "CDLL.__init__",
+      "calls": 2,
+      "self": 9.4e-06,
+      "cumulative": 7.37e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 166,
+      "name": "AudioPainResourceLimits.__post_init__",
+      "calls": 2,
+      "self": 9.2e-06,
+      "cumulative": 4.5900000000000004e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 156,
+      "name": "AudioPainDetector.start",
+      "calls": 1,
+      "self": 8.7e-06,
+      "cumulative": 8.98e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numerictypes.py",
+      "line": 475,
+      "name": "issubdtype",
+      "calls": 3,
+      "self": 7.4e-06,
+      "cumulative": 1.6000000000000003e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 111,
+      "name": "AgentClock.start",
+      "calls": 1,
+      "self": 6.200000000000001e-06,
+      "cumulative": 1.3800000000000002e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sort' of 'numpy.ndarray' objects>",
+      "calls": 1,
+      "self": 6.200000000000001e-06,
+      "cumulative": 6.200000000000001e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 3815,
+      "name": "_ureduce",
+      "calls": 1,
+      "self": 6.1e-06,
+      "cumulative": 0.0002189
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 481,
+      "name": "CDLL.__getattr__",
+      "calls": 2,
+      "self": 5.8e-06,
+      "cumulative": 2.2100000000000002e-05
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "AudioRegistration.__init__",
+      "calls": 1,
+      "self": 5.4e-06,
+      "cumulative": 0.00010120000000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'partition' of 'numpy.ndarray' objects>",
+      "calls": 1,
+      "self": 5.4e-06,
+      "cumulative": 5.4e-06
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "__create_fn__.<locals>.__init__",
+      "calls": 1,
+      "self": 5.3e-06,
+      "cumulative": 5.3e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\benchmarks\\synthetic.py",
+      "line": 27,
+      "name": "process_memory.<locals>.Counters",
+      "calls": 1,
+      "self": 5.1e-06,
+      "cumulative": 5.1e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy._core._multiarray_umath._unique_hash>",
+      "calls": 1,
+      "self": 5.1e-06,
+      "cumulative": 5.1e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 86,
+      "name": "_wrapreduction_any_all",
+      "calls": 1,
+      "self": 5e-06,
+      "cumulative": 1.18e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4522,
+      "name": "_quantile_is_valid",
+      "calls": 1,
+      "self": 4.800000000000001e-06,
+      "cumulative": 4.800000000000001e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numerictypes.py",
+      "line": 293,
+      "name": "issubclass_",
+      "calls": 6,
+      "self": 4.7e-06,
+      "cumulative": 8.1e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4558,
+      "name": "_get_gamma",
+      "calls": 1,
+      "self": 4.6e-06,
+      "cumulative": 5.4e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2436,
+      "name": "any",
+      "calls": 1,
+      "self": 4.5e-06,
+      "cumulative": 1.63e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 143,
+      "name": "StreamingAudioPainProfile.__post_init__.<locals>.<genexpr>",
+      "calls": 14,
+      "self": 4.4e-06,
+      "cumulative": 4.4e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 436,
+      "name": "CDLL._load_library",
+      "calls": 2,
+      "self": 4.1000000000000006e-06,
+      "cumulative": 3.09e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 82,
+      "name": "AudioPainDetector.__init__.<locals>.<genexpr>",
+      "calls": 7,
+      "self": 4.1000000000000006e-06,
+      "cumulative": 4.800000000000001e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\sources.py",
+      "line": 26,
+      "name": "ManualTimeSource.__init__",
+      "calls": 1,
+      "self": 4.1000000000000006e-06,
+      "cumulative": 4.5e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'any' of 'numpy.ndarray' objects>",
+      "calls": 3,
+      "self": 4.1000000000000006e-06,
+      "cumulative": 1.32e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\benchmarks\\synthetic.py",
+      "line": 38,
+      "name": "run.<locals>.<genexpr>",
+      "calls": 2,
+      "self": 4.000000000000001e-06,
+      "cumulative": 4.000000000000001e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 186,
+      "name": "property.__get__",
+      "calls": 6,
+      "self": 3.8e-06,
+      "cumulative": 5.500000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'clear' of 'dict' objects>",
+      "calls": 5,
+      "self": 3.8e-06,
+      "cumulative": 3.8e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 128,
+      "name": "StreamingAudioPainProfile.__post_init__.<locals>.<genexpr>",
+      "calls": 12,
+      "self": 3.7e-06,
+      "cumulative": 3.7e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'flatten' of 'numpy.ndarray' objects>",
+      "calls": 2,
+      "self": 3.6000000000000003e-06,
+      "cumulative": 3.6000000000000003e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 84,
+      "name": "AudioPainDetector.__init__.<locals>.<genexpr>",
+      "calls": 2,
+      "self": 3.4e-06,
+      "cumulative": 4.5e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 421,
+      "name": "CDLL.__init__.<locals>._FuncPtr",
+      "calls": 2,
+      "self": 3.2000000000000003e-06,
+      "cumulative": 3.2000000000000003e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'any' of 'numpy.generic' objects>",
+      "calls": 1,
+      "self": 3e-06,
+      "cumulative": 5.500000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.sizeof>",
+      "calls": 11,
+      "self": 2.8000000000000003e-06,
+      "cumulative": 2.8000000000000003e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\_layout.py",
+      "line": 18,
+      "name": "round_up",
+      "calls": 11,
+      "self": 2.5e-06,
+      "cumulative": 2.5e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.buffer_info>",
+      "calls": 10,
+      "self": 2.5e-06,
+      "cumulative": 2.5e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_methods.py",
+      "line": 55,
+      "name": "_any",
+      "calls": 4,
+      "self": 2.3e-06,
+      "cumulative": 1.16e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 132,
+      "name": "<lambda>",
+      "calls": 1,
+      "self": 2.3e-06,
+      "cumulative": 2.3e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ma\\core.py",
+      "line": 6862,
+      "name": "is_masked",
+      "calls": 1,
+      "self": 2.1000000000000002e-06,
+      "cumulative": 4.4e-06
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1401,
+      "name": "_handle_fromlist",
+      "calls": 1,
+      "self": 1.9e-06,
+      "cumulative": 2.8000000000000003e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 507,
+      "name": "AudioPainDetector._fragment",
+      "calls": 1,
+      "self": 1.8000000000000001e-06,
+      "cumulative": 1.8000000000000001e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 1323,
+      "name": "Enum.value",
+      "calls": 6,
+      "self": 1.7e-06,
+      "cumulative": 1.7e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.alignment>",
+      "calls": 10,
+      "self": 1.7e-06,
+      "cumulative": 1.7e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 107,
+      "name": "StreamingAudioPainProfile.__post_init__.<locals>.<genexpr>",
+      "calls": 4,
+      "self": 1.4000000000000001e-06,
+      "cumulative": 1.4000000000000001e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\_layout.py",
+      "line": 325,
+      "name": "padding_spec",
+      "calls": 11,
+      "self": 1.4000000000000001e-06,
+      "cumulative": 1.4000000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'clear' of 'set' objects>",
+      "calls": 1,
+      "self": 1.1e-06,
+      "cumulative": 1.1e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ma\\core.py",
+      "line": 1400,
+      "name": "getmask",
+      "calls": 1,
+      "self": 1.0000000000000002e-06,
+      "cumulative": 2.3e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py",
+      "line": 131,
+      "name": "_unpack_tuple",
+      "calls": 1,
+      "self": 8.000000000000001e-07,
+      "cumulative": 9.000000000000001e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 676,
+      "name": "AudioPainDetector.close.<locals>.<lambda>",
+      "calls": 1,
+      "self": 8.000000000000001e-07,
+      "cumulative": 8.000000000000001e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 54,
+      "name": "_ClockView.__init__",
+      "calls": 1,
+      "self": 8.000000000000001e-07,
+      "cumulative": 8.000000000000001e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'join' of 'str' objects>",
+      "calls": 1,
+      "self": 8.000000000000001e-07,
+      "cumulative": 8.000000000000001e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.fspath>",
+      "calls": 2,
+      "self": 6.000000000000001e-07,
+      "cumulative": 6.000000000000001e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'startswith' of 'str' objects>",
+      "calls": 2,
+      "self": 6.000000000000001e-07,
+      "cumulative": 6.000000000000001e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'wrap' of 'numpy._core._multiarray_umath._array_converter' objects>",
+      "calls": 1,
+      "self": 6.000000000000001e-07,
+      "cumulative": 6.000000000000001e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.setattr>",
+      "calls": 2,
+      "self": 5.000000000000001e-07,
+      "cumulative": 5.000000000000001e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.byref>",
+      "calls": 1,
+      "self": 5.000000000000001e-07,
+      "cumulative": 5.000000000000001e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2431,
+      "name": "_any_dispatcher",
+      "calls": 1,
+      "self": 4.0000000000000003e-07,
+      "cumulative": 4.0000000000000003e-07
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\_layout.py",
+      "line": 27,
+      "name": "StructUnionLayout.__init__",
+      "calls": 1,
+      "self": 4.0000000000000003e-07,
+      "cumulative": 4.0000000000000003e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.callable>",
+      "calls": 2,
+      "self": 4.0000000000000003e-07,
+      "cumulative": 4.0000000000000003e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 197,
+      "name": "concatenate",
+      "calls": 1,
+      "self": 3.0000000000000004e-07,
+      "cumulative": 3.0000000000000004e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 80,
+      "name": "AgentClock.view",
+      "calls": 1,
+      "self": 3.0000000000000004e-07,
+      "cumulative": 3.0000000000000004e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4047,
+      "name": "_percentile_dispatcher",
+      "calls": 1,
+      "self": 2.0000000000000002e-07,
+      "cumulative": 2.0000000000000002e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py",
+      "line": 139,
+      "name": "_unique_dispatcher",
+      "calls": 1,
+      "self": 2.0000000000000002e-07,
+      "cumulative": 2.0000000000000002e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 133,
+      "name": "<lambda>",
+      "calls": 1,
+      "self": 1.0000000000000001e-07,
+      "cumulative": 1.0000000000000001e-07
+    }
+  ]
+}

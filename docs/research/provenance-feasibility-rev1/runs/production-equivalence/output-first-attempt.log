@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\xarma\Projects\FAR\FAR.local-affect-detector\docs\research\provenance-feasibility-rev1\production_worker.py", line 29, in <module>
+    ns=dict(globals(),HERE=out,save=lambda name,data:save(Path('runs')/tag/name,data));exec(compile(ast.Module(body=nodes,type_ignores=[]),'unchanged-equivalence-fixtures','exec'),ns);ns['equivalence']()
+                                                                                       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "unchanged-equivalence-fixtures", line 35, in <module>
+    if condition=='gc-off':gc.disable()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    r.update(candidate=candidate,condition=condition,repeat=repeat,cpu_seconds=cpu,rtf=1/r['wall_seconds'],gc_before=gc_before,gc_after=gc.get_stats(),telemetry_before=before,telemetry_after=after)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "unchanged-equivalence-fixtures", line 36, in CounterClock
+    else:gc.enable()
+            ^^^^
+NameError: name 'UUID' is not defined

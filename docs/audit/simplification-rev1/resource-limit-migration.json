@@ -1,0 +1,50 @@
+[
+  {
+    "field": "max_channels",
+    "classification": "Still required"
+  },
+  {
+    "field": "max_input_duration_ns",
+    "classification": "Still required"
+  },
+  {
+    "field": "max_raw_lookback_duration_ns",
+    "classification": "Still required"
+  },
+  {
+    "field": "max_retained_chunk_records",
+    "classification": "Obsolete due to D01\u201314"
+  },
+  {
+    "field": "max_retained_source_spans",
+    "classification": "Obsolete due to D01\u201314"
+  },
+  {
+    "field": "max_discontinuity_ids",
+    "classification": "Obsolete due to D01\u201314"
+  },
+  {
+    "field": "max_states_per_operation",
+    "classification": "Still required"
+  },
+  {
+    "field": "max_batch_span_references",
+    "classification": "Obsolete due to D01\u201314"
+  },
+  {
+    "field": "max_logical_state_bytes",
+    "classification": "Implementation-specific charging adjustment"
+  },
+  {
+    "field": "max_identity_utf8_bytes",
+    "classification": "Still required"
+  },
+  {
+    "field": "max_integer_bits",
+    "classification": "Still required"
+  },
+  {
+    "field": "max_frequency_knots",
+    "classification": "Still required"
+  }
+]

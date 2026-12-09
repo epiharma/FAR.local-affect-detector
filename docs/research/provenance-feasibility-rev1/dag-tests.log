@@ -1,0 +1,8 @@
+test_coverage_union_hole_foreign_duplicate_and_large (__main__.DagTests.test_coverage_union_hole_foreign_duplicate_and_large) ... ok
+test_exact_contributor_order_and_canonical_aggregate (__main__.DagTests.test_exact_contributor_order_and_canonical_aggregate) ... ok
+test_lifetime_expiration_reset_cache_loss_and_corruption (__main__.DagTests.test_lifetime_expiration_reset_cache_loss_and_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.021s
+
+OK

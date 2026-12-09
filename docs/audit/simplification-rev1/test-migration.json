@@ -1,0 +1,1960 @@
+[
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f01_exact_future_notification_is_atomic_then_valid_input_resumes",
+    "line": 68,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].cursor, 480)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f01_exact_future_notification_is_atomic_then_valid_input_resumes",
+    "line": 69,
+    "old_assertion": "self.assertTrue(self.process(480).states)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f01_exact_future_notification_is_atomic_then_valid_input_resumes",
+    "line": 70,
+    "old_assertion": "self.assertEqual(repr(prior), frozen)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f01_exact_future_notification_is_atomic_then_valid_input_resumes",
+    "line": 74,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].exposure, 0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_frontier_gaps_short_threshold_long_and_adjacent_coverage",
+    "line": 86,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].exposure, exposure)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_frontier_gaps_short_threshold_long_and_adjacent_coverage",
+    "line": 88,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].exposure, 0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_frontier_gaps_short_threshold_long_and_adjacent_coverage",
+    "line": 90,
+    "old_assertion": "self.assertLess(self.d._frontier,self.d._lanes['ch0'].cursor)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_frontier_gaps_short_threshold_long_and_adjacent_coverage",
+    "line": 92,
+    "old_assertion": "self.assertTrue(self.d.notify_discontinuity(self.gap(100,148)).states)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_frontier_gaps_short_threshold_long_and_adjacent_coverage",
+    "line": 82,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].exposure, exposure if duration<=7200 else 0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_future_unknown_anchor_and_multichannel_frontiers",
+    "line": 100,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch1'].cursor, 384)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_future_unknown_anchor_and_multichannel_frontiers",
+    "line": 102,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch1'].cursor, 528)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f02_contradiction_independent_of_availability_and_trim",
+    "line": 137,
+    "old_assertion": "self.assertEqual(self.d.notify_discontinuity(original).states, ())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f02_contradiction_independent_of_availability_and_trim",
+    "line": 138,
+    "old_assertion": "self.assertEqual(self.d.notify_discontinuity(replace(original,id=uuid4())).states, ())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f02_contradiction_independent_of_availability_and_trim",
+    "line": 134,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].exposure,0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f02_contradiction_independent_of_availability_and_trim",
+    "line": 135,
+    "old_assertion": "self.assertEqual(self.d.notify_discontinuity(self.gap(480)).states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_safe_refinement_unknown_upgrade_and_identity_conflicts",
+    "line": 145,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].cursor, 480)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_safe_refinement_unknown_upgrade_and_identity_conflicts",
+    "line": 147,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].exposure, 0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_safe_refinement_unknown_upgrade_and_identity_conflicts",
+    "line": 150,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch0'].exposure, exposure)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_retired_epochs_and_channel_independence",
+    "line": 159,
+    "old_assertion": "self.assertEqual(self.d._lanes['ch1'].cursor,1008)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_retired_epochs_and_channel_independence",
+    "line": 161,
+    "old_assertion": "self.assertEqual(self.d.notify_discontinuity(replace(old,id=uuid4())).states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_failure_after_mutation_and_cleanup_still_fail_stop",
+    "line": 168,
+    "old_assertion": "self.assertIs(self.d.state,DetectorState.FAILED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_failure_after_mutation_and_cleanup_still_fail_stop",
+    "line": 169,
+    "old_assertion": "self.assertEqual(repr(prior),text)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_failure_after_mutation_and_cleanup_still_fail_stop",
+    "line": 169,
+    "old_assertion": "self.assertEqual(self.d.close().states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_failure_after_mutation_and_cleanup_still_fail_stop",
+    "line": 170,
+    "old_assertion": "self.assertEqual(self.d.close().states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_failure_after_mutation_and_cleanup_still_fail_stop",
+    "line": 167,
+    "old_assertion": "self.assertRaises(DetectorProcessingError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_ledger_cap_preserves_lifetime_aliases",
+    "line": 175,
+    "old_assertion": "self.assertEqual(self.d.notify_discontinuity(original).states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_ledger_cap_preserves_lifetime_aliases",
+    "line": 178,
+    "old_assertion": "self.assertEqual(pickle.dumps(self.d.__dict__,protocol=5),before)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_ledger_cap_preserves_lifetime_aliases",
+    "line": 177,
+    "old_assertion": "self.assertRaises(DetectorResourceError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f03_foreign_epoch_source_and_registration",
+    "line": 198,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_missing_dependency_wrong_chunk_projection_and_partial_coverage",
+    "line": 206,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_invalid_channel_attribution_and_channel_coverage",
+    "line": 213,
+    "old_assertion": "self.assertEqual(replace(state,source_evidence=(span,)).source_evidence,(span,))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_invalid_channel_attribution_and_channel_coverage",
+    "line": 210,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_invalid_channel_attribution_and_channel_coverage",
+    "line": 211,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_valid_merged_adjacent_and_overlapping_coverage",
+    "line": 221,
+    "old_assertion": "self.assertEqual(replace(state,mechanisms=records).source_evidence,(span,))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_valid_merged_adjacent_and_overlapping_coverage",
+    "line": 219,
+    "old_assertion": "self.assertEqual(replace(state,source_evidence=evidence).intensity,.25)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_merged_coverage_cannot_hide_a_hole",
+    "line": 225,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_complete_partial_zero_positive_and_historical_immutability",
+    "line": 233,
+    "old_assertion": "self.assertIsNone(partial.intensity)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_complete_partial_zero_positive_and_historical_immutability",
+    "line": 233,
+    "old_assertion": "self.assertEqual(partial.known_intensity_lower_bound,value)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_complete_partial_zero_positive_and_historical_immutability",
+    "line": 234,
+    "old_assertion": "self.assertEqual(repr(state),text)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f04_duplicate_state_and_contributor_spans_rejected",
+    "line": 238,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_f04_duplicate_state_and_contributor_spans_rejected",
+    "line": 239,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_duplicate_pain_and_bliss_rejected_distinct_same_chunk_accepted",
+    "line": 247,
+    "old_assertion": "self.assertEqual(cls(*args,evidence,.25).source_evidence,evidence)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_duplicate_pain_and_bliss_rejected_distinct_same_chunk_accepted",
+    "line": 249,
+    "old_assertion": "self.assertEqual(cls(*args,overlap,.25).source_evidence,overlap)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_duplicate_pain_and_bliss_rejected_distinct_same_chunk_accepted",
+    "line": 245,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_generic_immutable_unhashable_evidence",
+    "line": 259,
+    "old_assertion": "self.assertEqual(cls(*args,distinct,.5).source_evidence,distinct)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_correctness_remediation.py",
+    "test": "test_generic_immutable_unhashable_evidence",
+    "line": 260,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_zero_and_repeated_states",
+    "line": 22,
+    "old_assertion": "self.assertGreater(len(v),200)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_zero_and_repeated_states",
+    "line": 22,
+    "old_assertion": "self.assertGreater(len(zeros),10)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_zero_and_repeated_states",
+    "line": 23,
+    "old_assertion": "self.assertTrue(all(s.intensity==0 and s.detected_at is None for s in zeros))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_zero_and_repeated_states",
+    "line": 23,
+    "old_assertion": "self.assertTrue(all(s.intensity is None for s in v if s.assessment is AssessmentStatus.PARTIAL))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_zero_and_repeated_states",
+    "line": 24,
+    "old_assertion": "self.assertEqual([s.sequence for s in v],list(range(1,len(v)+1)))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_progressive_and_positive_timestamps",
+    "line": 27,
+    "old_assertion": "self.assertTrue(any(s.known_intensity_lower_bound>0 for s in v))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_progressive_and_positive_timestamps",
+    "line": 27,
+    "old_assertion": "self.assertTrue(all(s.assessment is AssessmentStatus.PARTIAL for s in v))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_progressive_and_positive_timestamps",
+    "line": 27,
+    "old_assertion": "self.assertTrue(all(s.detected_at==55 for s in v if s.known_intensity_lower_bound>0))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_partition_and_layout",
+    "line": 34,
+    "old_assertion": "self.assertEqual(run(4800,False),run(480,True))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_partition_and_layout",
+    "line": 34,
+    "old_assertion": "self.assertEqual(run(37,False),run(4800,True))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_input_rejection_atomicity",
+    "line": 38,
+    "old_assertion": "self.assertEqual(d._sequence,seq)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_input_rejection_atomicity",
+    "line": 38,
+    "old_assertion": "self.assertIs(d.state,DetectorState.ACTIVE)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_input_rejection_atomicity",
+    "line": 42,
+    "old_assertion": "self.assertIs(d.state,DetectorState.ACTIVE)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_input_rejection_atomicity",
+    "line": 37,
+    "old_assertion": "self.assertRaises(DetectorInputError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_input_rejection_atomicity",
+    "line": 40,
+    "old_assertion": "self.assertRaises(DetectorInputError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_input_rejection_atomicity",
+    "line": 41,
+    "old_assertion": "self.assertRaises(DetectorResourceError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_gap_alias_and_unknown_anchor",
+    "line": 45,
+    "old_assertion": "self.assertEqual(before,d._sequence)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_gap_alias_and_unknown_anchor",
+    "line": 46,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_fail_stop_and_cleanup",
+    "line": 51,
+    "old_assertion": "self.assertIs(d.state,DetectorState.FAILED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_fail_stop_and_cleanup",
+    "line": 53,
+    "old_assertion": "self.assertEqual(d.close().states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_fail_stop_and_cleanup",
+    "line": 53,
+    "old_assertion": "self.assertEqual(d.close().states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_fail_stop_and_cleanup",
+    "line": 52,
+    "old_assertion": "self.assertRaises(DetectorLifecycleError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_fail_stop_and_cleanup",
+    "line": 50,
+    "old_assertion": "self.assertRaises(DetectorProcessingError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_cleanup_retry_no_final_replay",
+    "line": 58,
+    "old_assertion": "self.assertEqual(d._sequence,seq)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_cleanup_retry_no_final_replay",
+    "line": 58,
+    "old_assertion": "self.assertIs(d.state,DetectorState.CLOSED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_cleanup_retry_no_final_replay",
+    "line": 57,
+    "old_assertion": "self.assertRaises(DetectorProcessingError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_batch_cap_failure",
+    "line": 62,
+    "old_assertion": "self.assertIs(d.state,DetectorState.FAILED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_batch_cap_failure",
+    "line": 61,
+    "old_assertion": "self.assertRaises(DetectorResourceError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_response_and_exposure_equation",
+    "line": 64,
+    "old_assertion": "self.assertEqual([r(x) for x in (0,1,2,3,4)],[0,0,.25,1,1])",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_response_and_exposure_equation",
+    "line": 67,
+    "old_assertion": "self.assertAlmostEqual(e,.1*35*S*(-math.expm1(-30/35)),places=11)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_instances_and_multichannel",
+    "line": 71,
+    "old_assertion": "self.assertTrue(any(s.known_intensity_lower_bound==1 for s in out))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_instances_and_multichannel",
+    "line": 71,
+    "old_assertion": "self.assertEqual(other._sequence,0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_frozen_bytes_and_time",
+    "line": 73,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_frozen_bytes_and_time",
+    "line": 74,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_frozen_bytes_and_time",
+    "line": 75,
+    "old_assertion": "self.assertRaises(DetectorConfigurationError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_final_partial_exposure_and_idempotence",
+    "line": 77,
+    "old_assertion": "self.assertTrue(v)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_final_partial_exposure_and_idempotence",
+    "line": 77,
+    "old_assertion": "self.assertEqual(d.close().states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_deep_immutable_envelope",
+    "line": 81,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_exposure_pipeline_and_exact_lineage",
+    "line": 87,
+    "old_assertion": "self.assertTrue(positive)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_exposure_pipeline_and_exact_lineage",
+    "line": 87,
+    "old_assertion": "self.assertEqual(positive[0].context.frontier_frame,1152)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_exposure_pipeline_and_exact_lineage",
+    "line": 88,
+    "old_assertion": "self.assertGreater(len(positive[-1].chunk_ids),1)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_exposure_pipeline_and_exact_lineage",
+    "line": 91,
+    "old_assertion": "self.assertTrue(a<=span.start_frame<span.stop_frame<=b)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_gap_freeze_reset_and_invalid_runs",
+    "line": 96,
+    "old_assertion": "self.assertGreater(e_after_fragment,e)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_gap_freeze_reset_and_invalid_runs",
+    "line": 98,
+    "old_assertion": "self.assertAlmostEqual(e_after_fragment,.1*35*((20*math.log10(.2)+45)/35)**1.1*(-math.expm1(-.01/35)),places=10)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_gap_freeze_reset_and_invalid_runs",
+    "line": 99,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].exposure,0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_gap_freeze_reset_and_invalid_runs",
+    "line": 100,
+    "old_assertion": "self.assertIs(d.state,DetectorState.ACTIVE)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_gap_freeze_reset_and_invalid_runs",
+    "line": 100,
+    "old_assertion": "self.assertLess(len(d._gaps),5)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_silence_state_bound",
+    "line": 104,
+    "old_assertion": "self.assertLessEqual(len(d._chunks),12)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_silence_state_bound",
+    "line": 104,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].lineage,())",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_detector.py",
+    "test": "test_instant_impulse_without_spectral_wait",
+    "line": 107,
+    "old_assertion": "self.assertTrue(any(s.known_intensity_lower_bound>0 and s.context.frontier_frame<960 for s in v))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_schedule_features_and_aggregate",
+    "line": 70,
+    "old_assertion": "self.assertEqual(len(states),len(work))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_schedule_features_and_aggregate",
+    "line": 81,
+    "old_assertion": "self.assertEqual(state.context.frontier_frame,end)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_schedule_features_and_aggregate",
+    "line": 83,
+    "old_assertion": "self.assertAlmostEqual(record.value,value,delta=1e-9)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_schedule_features_and_aggregate",
+    "line": 85,
+    "old_assertion": "self.assertAlmostEqual(state.known_intensity_lower_bound,lower,delta=1e-9)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_schedule_features_and_aggregate",
+    "line": 86,
+    "old_assertion": "self.assertEqual(state.assessment is AssessmentStatus.COMPLETE,len(known)==6)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_schedule_features_and_aggregate",
+    "line": 87,
+    "old_assertion": "self.assertEqual({s.chunk_id for s in state.source_evidence},set(state.chunk_ids))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_fractional_rate_exposure_has_no_holes_or_overlap",
+    "line": 98,
+    "old_assertion": "self.assertEqual(len(exposure_records),25)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_fractional_rate_exposure_has_no_holes_or_overlap",
+    "line": 99,
+    "old_assertion": "self.assertEqual(exposure_records[-1].source_evidence[0].start_frame,0)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_fractional_rate_exposure_has_no_holes_or_overlap",
+    "line": 100,
+    "old_assertion": "self.assertEqual(exposure_records[-1].source_evidence[-1].stop_frame,4409)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_fractional_rate_exposure_has_no_holes_or_overlap",
+    "line": 103,
+    "old_assertion": "self.assertAlmostEqual(actual,.1*35*load*(-math.expm1(-(4409/44100)/35)),delta=1e-12)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_cadence_changes_are_independent",
+    "line": 118,
+    "old_assertion": "self.assertNotEqual(a[MechanismId.CONCENTRATION],b[MechanismId.CONCENTRATION])",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_cadence_changes_are_independent",
+    "line": 120,
+    "old_assertion": "self.assertEqual(a[m],b[m])",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_timestamps_are_captured_before_snapshot_allocation",
+    "line": 130,
+    "old_assertion": "self.assertEqual(states[0].evaluated_at,0)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_timestamps_are_captured_before_snapshot_allocation",
+    "line": 131,
+    "old_assertion": "self.assertEqual(states[-1].evaluated_at,10*(len(states)-1))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_timestamps_are_captured_before_snapshot_allocation",
+    "line": 132,
+    "old_assertion": "self.assertTrue(all(s.detected_at==s.evaluated_at for s in states if s.known_intensity_lower_bound>0))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_expired_lagged_channel_is_not_made_current",
+    "line": 142,
+    "old_assertion": "self.assertTrue(out)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_expired_lagged_channel_is_not_made_current",
+    "line": 142,
+    "old_assertion": "self.assertTrue(all(s.context.frontier_frame==4800 for s in out))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_expired_lagged_channel_is_not_made_current",
+    "line": 143,
+    "old_assertion": "self.assertTrue(all(s.known_intensity_lower_bound==0 for s in out))",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_expired_lagged_channel_is_not_made_current",
+    "line": 144,
+    "old_assertion": "self.assertTrue(all(s.intensity is None for s in out))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_expired_lagged_channel_is_not_made_current",
+    "line": 147,
+    "old_assertion": "self.assertEqual(endpoints,[481,4801])",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_common_band_across_supported_rates",
+    "line": 160,
+    "old_assertion": "self.assertAlmostEqual(values[m],results[-1][m],delta=.04)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_spectral_fixture_relationships",
+    "line": 172,
+    "old_assertion": "self.assertGreater(high[MechanismId.FREQUENCY],low[MechanismId.FREQUENCY]+.1)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_spectral_fixture_relationships",
+    "line": 174,
+    "old_assertion": "self.assertGreater(sharp[MechanismId.SHARPNESS],narrow[MechanismId.SHARPNESS]+.1)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_spectral_fixture_relationships",
+    "line": 176,
+    "old_assertion": "self.assertLessEqual(max(abs(broad)),1)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_spectral_fixture_relationships",
+    "line": 177,
+    "old_assertion": "self.assertGreater(narrow[MechanismId.CONCENTRATION],spread[MechanismId.CONCENTRATION]+.1)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_independent_spectral_fixture_relationships",
+    "line": 178,
+    "old_assertion": "self.assertTrue(all(v==0 for v in features(tone(6000,-70)).values()))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_parseval_normalization_with_fft_extension",
+    "line": 185,
+    "old_assertion": "self.assertAlmostEqual(float(sum(q)),float(sum((w*x)**2)/sum(w*w)),delta=1e-12)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_one_frame_and_seeded_irregular_partition",
+    "line": 197,
+    "old_assertion": "self.assertEqual(run([1]*4800),expected)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_one_frame_and_seeded_irregular_partition",
+    "line": 198,
+    "old_assertion": "self.assertEqual(run(rng.integers(1,1001,100)),expected)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_numerics.py",
+    "test": "test_one_frame_and_seeded_irregular_partition",
+    "line": 195,
+    "old_assertion": "self.assertEqual(start,len(x))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_one_frame_intersections",
+    "line": 17,
+    "old_assertion": "self.assertEqual([(v.chunk_id,v.start_frame,v.stop_frame) for v in out],[(c.id,2**80+i,2**80+i+1) for i,c in enumerate(chunks) if 13<=i<89])",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_exact_intersections_and_trim",
+    "line": 24,
+    "old_assertion": "self.assertEqual([(v.chunk_id,v.start_frame,v.stop_frame) for v in d._spans('ch0',a,b)],expected)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_exact_intersections_and_trim",
+    "line": 25,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].origin,2400)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_exact_intersections_and_trim",
+    "line": 26,
+    "old_assertion": "self.assertEqual(len(d._lanes['ch0'].provenance),3)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_index_reset_after_invalid_data_and_epoch",
+    "line": 31,
+    "old_assertion": "self.assertEqual(lane.provenance,[(330,830,c.id)])",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_index_reset_after_invalid_data_and_epoch",
+    "line": 32,
+    "old_assertion": "self.assertEqual([(v.start_frame,v.stop_frame) for v in d._spans('ch0',400,800)],[(400,800)])",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_index_reset_after_invalid_data_and_epoch",
+    "line": 34,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].provenance,[(10000,10500,other.id)])",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_damaged_index_cannot_fabricate_coverage",
+    "line": 40,
+    "old_assertion": "self.assertIs(d.state,DetectorState.FAILED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_damaged_index_cannot_fabricate_coverage",
+    "line": 39,
+    "old_assertion": "self.assertRaises(DetectorProcessingError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_union_matches_independent_grouped_interval_oracle",
+    "line": 60,
+    "old_assertion": "self.assertEqual([(v.chunk_id.int,v.start_frame,v.stop_frame) for v in out],expected)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_union_containment_reuse_and_foreign_epoch_separation",
+    "line": 66,
+    "old_assertion": "self.assertIs(out[0],span)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_union_containment_reuse_and_foreign_epoch_separation",
+    "line": 69,
+    "old_assertion": "self.assertEqual({v.registration.epoch_id for v in out},{'epoch','other'})",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_public_scalar_guards_remain_active",
+    "line": 80,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_public_scalar_guards_remain_active",
+    "line": 83,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_public_scalar_guards_remain_active",
+    "line": 77,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_equal_registration_instances_and_cross_channel_coverage",
+    "line": 89,
+    "old_assertion": "self.assertEqual(replace(state,source_evidence=spans),state)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_equal_registration_instances_and_cross_channel_coverage",
+    "line": 90,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_exact_owned_dependencies_and_equal_uuid_values",
+    "line": 111,
+    "old_assertion": "self.assertFalse(d._chunks)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_optimization.py",
+    "test": "test_exact_owned_dependencies_and_equal_uuid_values",
+    "line": 104,
+    "old_assertion": "self.assertEqual(set(d._chunks),expected)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_refinements_and_conflicts_are_atomic",
+    "line": 20,
+    "old_assertion": "self.assertEqual(d.notify_discontinuity(replace(g,id=uuid4())).states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_refinements_and_conflicts_are_atomic",
+    "line": 21,
+    "old_assertion": "self.assertEqual(d.notify_discontinuity(self.gap(500,520)).states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_refinements_and_conflicts_are_atomic",
+    "line": 24,
+    "old_assertion": "self.assertEqual(d._sequence,seq)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_refinements_and_conflicts_are_atomic",
+    "line": 24,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].exposure,e)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_refinements_and_conflicts_are_atomic",
+    "line": 24,
+    "old_assertion": "self.assertIs(d.state,DetectorState.ACTIVE)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_refinements_and_conflicts_are_atomic",
+    "line": 23,
+    "old_assertion": "self.assertRaises(DetectorInputError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_known_gap_equality_freezes_unknown_resets_once",
+    "line": 32,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].exposure,0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_known_gap_equality_freezes_unknown_resets_once",
+    "line": 34,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].exposure,e)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_known_gap_equality_freezes_unknown_resets_once",
+    "line": 30,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].exposure,0 if reset else e)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_finite_lineage_limit_does_not_forget_old_load",
+    "line": 40,
+    "old_assertion": "self.assertIs(d.state,DetectorState.FAILED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_finite_lineage_limit_does_not_forget_old_load",
+    "line": 38,
+    "old_assertion": "self.assertRaises(DetectorResourceError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_numerical_underflow_does_not_forget_decay_evidence",
+    "line": 47,
+    "old_assertion": "self.assertEqual(d._lanes['ch0'].exposure,0)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_numerical_underflow_does_not_forget_decay_evidence",
+    "line": 49,
+    "old_assertion": "self.assertEqual({s.chunk_id for s in record.source_evidence},ids)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_logical_bytes_and_notification_caps",
+    "line": 54,
+    "old_assertion": "self.assertIs(d.state,DetectorState.FAILED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_logical_bytes_and_notification_caps",
+    "line": 56,
+    "old_assertion": "self.assertEqual(d.notify_discontinuity(g).states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_logical_bytes_and_notification_caps",
+    "line": 58,
+    "old_assertion": "self.assertIs(d.state,DetectorState.ACTIVE)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_logical_bytes_and_notification_caps",
+    "line": 53,
+    "old_assertion": "self.assertRaises(DetectorResourceError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_logical_bytes_and_notification_caps",
+    "line": 57,
+    "old_assertion": "self.assertRaises(DetectorResourceError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_logical_bytes_and_notification_caps",
+    "line": 62,
+    "old_assertion": "self.assertIs(d.state,DetectorState.FAILED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_logical_bytes_and_notification_caps",
+    "line": 61,
+    "old_assertion": "self.assertRaises(DetectorResourceError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_clock_fault_and_all_lifecycle_entries",
+    "line": 67,
+    "old_assertion": "self.assertEqual(d.close().states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_clock_fault_and_all_lifecycle_entries",
+    "line": 67,
+    "old_assertion": "self.assertIs(d.state,DetectorState.CLOSED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_clock_fault_and_all_lifecycle_entries",
+    "line": 73,
+    "old_assertion": "self.assertIs(d.state,DetectorState.FAILED)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_clock_fault_and_all_lifecycle_entries",
+    "line": 66,
+    "old_assertion": "self.assertRaises(DetectorLifecycleError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_clock_fault_and_all_lifecycle_entries",
+    "line": 68,
+    "old_assertion": "self.assertRaises(DetectorLifecycleError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_clock_fault_and_all_lifecycle_entries",
+    "line": 70,
+    "old_assertion": "self.assertRaises(DetectorLifecycleError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_clock_fault_and_all_lifecycle_entries",
+    "line": 72,
+    "old_assertion": "self.assertRaises(DetectorProcessingError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_epoch_reuse_and_read_only_identity",
+    "line": 76,
+    "old_assertion": "self.assertEqual(len(d._gaps),0)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_epoch_reuse_and_read_only_identity",
+    "line": 79,
+    "old_assertion": "self.assertEqual(d.notify_discontinuity(g).states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_epoch_reuse_and_read_only_identity",
+    "line": 80,
+    "old_assertion": "self.assertEqual(d.notify_discontinuity(replace(g,id=uuid4())).states,())",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_epoch_reuse_and_read_only_identity",
+    "line": 86,
+    "old_assertion": "self.assertTrue(out)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_epoch_reuse_and_read_only_identity",
+    "line": 86,
+    "old_assertion": "self.assertEqual(out[-1].context.frontier_frame,2**80+480)",
+    "status": "SUPERSEDED",
+    "authority": "D01\u201314",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Public computational provenance, old completeness, implicit epochs and historical ledgers retired; current tests use scalar/active state."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_epoch_reuse_and_read_only_identity",
+    "line": 81,
+    "old_assertion": "self.assertRaises(DetectorInputError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_epoch_reuse_and_read_only_identity",
+    "line": 82,
+    "old_assertion": "self.assertRaises(DetectorInputError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_epoch_reuse_and_read_only_identity",
+    "line": 84,
+    "old_assertion": "self.assertRaises(AttributeError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_state_and_profile_validation",
+    "line": 90,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_state_and_profile_validation",
+    "line": 91,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_state_and_profile_validation",
+    "line": 92,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_state_and_profile_validation",
+    "line": 93,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_state_and_profile_validation",
+    "line": 94,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_state_and_profile_validation",
+    "line": 95,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_state_and_profile_validation",
+    "line": 98,
+    "old_assertion": "self.assertRaises(DetectorConfigurationError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_state_and_profile_validation",
+    "line": 97,
+    "old_assertion": "self.assertRaises(DetectorConfigurationError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_full_admission_and_channel_order",
+    "line": 105,
+    "old_assertion": "self.assertIsNone(d._registration)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_full_admission_and_channel_order",
+    "line": 112,
+    "old_assertion": "self.assertEqual(result(r.channel_ids),result(tuple(reversed(r.channel_ids))))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_full_admission_and_channel_order",
+    "line": 101,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_full_admission_and_channel_order",
+    "line": 102,
+    "old_assertion": "self.assertRaises(ValueError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_full_admission_and_channel_order",
+    "line": 104,
+    "old_assertion": "self.assertRaises(DetectorInputError)",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "test_safety.py",
+    "test": "test_invalid_multichannel_layout_and_partition_equivalence",
+    "line": 124,
+    "old_assertion": "self.assertEqual(run(reg.channel_ids,4800),run(tuple(reversed(reg.channel_ids)),37))",
+    "status": "PRESERVED INTENT / REPLACED ASSERTION",
+    "authority": "D15 preserves DSP/lifecycle/ordering",
+    "new_assertion": "test_simplified.py + independent/audit.py + verify.py equivalence/long/stress",
+    "reason": "Original computational/safety behavior checked against frozen baseline or independent oracle under new public shape."
+  },
+  {
+    "file": "FAR.contracts/tests/test_sensory.py",
+    "test": "test_occurrences_remain_strictly_positive",
+    "old_assertion": "for value in (0,-1,True,math.nan,math.inf): with self.assertRaises(ValueError): replace(p,intensity=value)",
+    "status": "PARTIALLY SUPERSEDED",
+    "authority": "D03/D04/D07",
+    "new_assertion": "test_scalar_affect_states_allow_zero_and_none: zero/None accepted; -1/bool/NaN/infinity still rejected",
+    "reason": "Zero is now a valid scalar state, not an invalid positive occurrence; unrelated invalid-value guards preserved."
+  },
+  {
+    "file": "FAR.contracts/tests/test_sensory.py",
+    "test": "test_occurrences_remain_strictly_positive",
+    "old_assertion": "with self.assertRaises(ValueError): replace(p,chunk_ids=(uuid4(),))",
+    "status": "SUPERSEDED",
+    "authority": "D01/D03/D07",
+    "new_assertion": "test_exact_shared_shapes + retired exports absence + shared scalar batch validation",
+    "reason": "chunk_ids and occurrence provenance are removed; the state has exactly the five approved fields."
+  }
+]
