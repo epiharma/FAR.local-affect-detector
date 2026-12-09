@@ -1,0 +1,69 @@
+[
+  {
+    "mode": "correctness",
+    "status": "COMPLETED",
+    "started_perf": 17417.196357,
+    "returncode": 0,
+    "wall_seconds": 6.3610340999985056,
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+      "correctness"
+    ]
+  },
+  {
+    "mode": "matrix",
+    "status": "COMPLETED",
+    "started_perf": 17423.558952,
+    "returncode": 0,
+    "wall_seconds": 23.469401800000924,
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+      "matrix"
+    ]
+  },
+  {
+    "mode": "latency",
+    "status": "COMPLETED",
+    "started_perf": 17447.0295376,
+    "returncode": 0,
+    "wall_seconds": 0.9771026999987953,
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+      "latency"
+    ]
+  },
+  {
+    "mode": "profiles",
+    "status": "COMPLETED",
+    "started_perf": 17448.0089528,
+    "returncode": 0,
+    "wall_seconds": 30.203474100002495,
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+      "profiles"
+    ]
+  },
+  {
+    "mode": "stress",
+    "status": "COMPLETED",
+    "started_perf": 17478.2133886,
+    "returncode": 0,
+    "wall_seconds": 120.91346969999722,
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+      "stress",
+      "--budget",
+      "120"
+    ]
+  }
+]

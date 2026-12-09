@@ -1,0 +1,4162 @@
+{
+  "phases": {
+    "baseline": {
+      "1": {
+        "repeats": 3,
+        "wall_min": 2.3600538999999117,
+        "wall_median": 2.414334200002486,
+        "wall_max": 2.6139929999990272,
+        "cpu_median": 1.640625,
+        "rtf": 0.41419286526238597,
+        "latency_medians": {
+          "p50": 17.028650001520873,
+          "p95": 69.39333499849454,
+          "p99": 98.59401699846816
+        },
+        "states": 3120,
+        "references": 82285,
+        "incremental_speedup": 1.0,
+        "cumulative_speedup": 1.0
+      },
+      "4": {
+        "repeats": 3,
+        "wall_min": 15.544940700001462,
+        "wall_median": 15.888222800000221,
+        "wall_max": 17.023140900000726,
+        "cpu_median": 14.125,
+        "rtf": 0.06293970147498096,
+        "latency_medians": {
+          "p50": 159.89339999759977,
+          "p95": 244.52866499923388,
+          "p99": 377.2350690007446
+        },
+        "states": 12480,
+        "references": 1283746,
+        "incremental_speedup": 1.0,
+        "cumulative_speedup": 1.0
+      }
+    },
+    "opt01": {
+      "1": {
+        "repeats": 3,
+        "wall_min": 1.4793028000021877,
+        "wall_median": 1.8083387000006041,
+        "wall_max": 2.2327488000009907,
+        "cpu_median": 1.375,
+        "rtf": 0.5529937505621407,
+        "latency_medians": {
+          "p50": 15.448800000740448,
+          "p95": 41.94277000060538,
+          "p99": 56.29825099975282
+        },
+        "states": 3120,
+        "references": 82285,
+        "incremental_speedup": 1.3351117243698203,
+        "cumulative_speedup": 1.3351117243698203
+      },
+      "4": {
+        "repeats": 3,
+        "wall_min": 15.478369899999961,
+        "wall_median": 15.70367079999778,
+        "wall_max": 18.35014990000127,
+        "cpu_median": 12.734375,
+        "rtf": 0.06367937870934873,
+        "latency_medians": {
+          "p50": 150.35450000141282,
+          "p95": 307.8672150011698,
+          "p99": 396.34010599955275
+        },
+        "states": 12480,
+        "references": 1283746,
+        "incremental_speedup": 1.0117521566997232,
+        "cumulative_speedup": 1.0117521566997232
+      }
+    },
+    "opt02": {
+      "1": {
+        "repeats": 3,
+        "wall_min": 1.7955157999967923,
+        "wall_median": 2.421074800000497,
+        "wall_max": 2.441061699999409,
+        "cpu_median": 1.25,
+        "rtf": 0.4130396962538269,
+        "latency_medians": {
+          "p50": 16.32860000063374,
+          "p95": 59.14076000044586,
+          "p99": 69.70310800101288
+        },
+        "states": 3120,
+        "references": 82285,
+        "incremental_speedup": 0.7469156673722898,
+        "cumulative_speedup": 0.9972158646242529
+      },
+      "4": {
+        "repeats": 3,
+        "wall_min": 12.345764899997448,
+        "wall_median": 12.633886099996744,
+        "wall_max": 12.870878200003062,
+        "cpu_median": 10.71875,
+        "rtf": 0.0791522095485931,
+        "latency_medians": {
+          "p50": 123.29669999962789,
+          "p95": 207.15139500171063,
+          "p99": 357.8516719979969
+        },
+        "states": 12480,
+        "references": 1283746,
+        "incremental_speedup": 1.2429802418435472,
+        "cumulative_speedup": 1.2575879404203523
+      }
+    },
+    "opt04": {
+      "1": {
+        "repeats": 3,
+        "wall_min": 0.7922096000002057,
+        "wall_median": 1.2016471999995701,
+        "wall_max": 3.2288159000017913,
+        "cpu_median": 0.640625,
+        "rtf": 0.8321910124705135,
+        "latency_medians": {
+          "p50": 7.715199999438482,
+          "p95": 37.182459998984974,
+          "p99": 62.40963999956877
+        },
+        "states": 3120,
+        "references": 82285,
+        "incremental_speedup": 2.0147966890792595,
+        "cumulative_speedup": 2.009187222342256
+      },
+      "4": {
+        "repeats": 3,
+        "wall_min": 6.711849899998924,
+        "wall_median": 8.231989700001577,
+        "wall_max": 8.485192000000097,
+        "cpu_median": 6.234375,
+        "rtf": 0.12147731428767561,
+        "latency_medians": {
+          "p50": 73.24530000005325,
+          "p95": 142.77870000132674,
+          "p99": 260.8740239984765
+        },
+        "states": 12480,
+        "references": 1283746,
+        "incremental_speedup": 1.5347305524440007,
+        "cumulative_speedup": 1.9300586345482402
+      }
+    },
+    "opt05": {
+      "1": {
+        "repeats": 3,
+        "wall_min": 0.6457966000016313,
+        "wall_median": 1.260036100000434,
+        "wall_max": 1.6804979999978968,
+        "cpu_median": 0.84375,
+        "rtf": 0.7936280555768644,
+        "latency_medians": {
+          "p50": 10.376899999755551,
+          "p95": 31.0003050000887,
+          "p99": 46.75164900090756
+        },
+        "states": 3120,
+        "references": 82285,
+        "incremental_speedup": 0.9536609308250423,
+        "cumulative_speedup": 1.9160833566606974
+      },
+      "4": {
+        "repeats": 3,
+        "wall_min": 7.529455700001563,
+        "wall_median": 7.731208400000469,
+        "wall_max": 12.749949400000332,
+        "cpu_median": 6.21875,
+        "rtf": 0.12934588595489668,
+        "latency_medians": {
+          "p50": 68.31535000128497,
+          "p95": 156.7524899997806,
+          "p99": 202.32755199886026
+        },
+        "states": 12480,
+        "references": 1283746,
+        "incremental_speedup": 1.0647740009182882,
+        "cumulative_speedup": 2.055076254314818
+      }
+    }
+  },
+  "primary": {
+    "1": {
+      "repeats": 3,
+      "wall_min": 1.2509167999996862,
+      "wall_median": 1.576042000000598,
+      "wall_max": 1.7966949000001478,
+      "cpu_median": 0.875,
+      "rtf": 0.6345008572104174,
+      "latency_medians": {
+        "p50": 11.956099999224534,
+        "p95": 31.311335000282263,
+        "p99": 45.08997199827725
+      },
+      "states": 3120,
+      "references": 82285
+    },
+    "2": {
+      "repeats": 3,
+      "wall_min": 3.0935980000031122,
+      "wall_median": 3.7225041999990935,
+      "wall_max": 4.3489808000013,
+      "cpu_median": 2.203125,
+      "rtf": 0.2686363658099415,
+      "latency_medians": {
+        "p50": 28.19149999959336,
+        "p95": 89.47867999831942,
+        "p99": 117.8055870019307
+      },
+      "states": 6240,
+      "references": 323671
+    },
+    "4": {
+      "repeats": 3,
+      "wall_min": 7.563149699999485,
+      "wall_median": 8.219105399999535,
+      "wall_max": 9.899935000001278,
+      "cpu_median": 5.765625,
+      "rtf": 0.12166774257452113,
+      "latency_medians": {
+        "p50": 72.8167500019481,
+        "p95": 158.64471500099168,
+        "p99": 229.82290199837746
+      },
+      "states": 12480,
+      "references": 1283746
+    }
+  },
+  "paired": {
+    "baseline": {
+      "1": {
+        "repeats": 3,
+        "wall_min": 2.8201999999982945,
+        "wall_median": 3.152195099999517,
+        "wall_max": 3.209149199999956,
+        "cpu_median": 1.90625,
+        "rtf": 0.31723924702508205,
+        "latency_medians": {
+          "p50": 21.693650000088383,
+          "p95": 84.08808000021963,
+          "p99": 94.95069800155761,
+          "max": 100.63720000107423
+        },
+        "states": 3120,
+        "references": 82285
+      },
+      "4": {
+        "repeats": 3,
+        "wall_min": 17.043380299997807,
+        "wall_median": 17.90247879999879,
+        "wall_max": 20.616572599999927,
+        "cpu_median": 15.265625,
+        "rtf": 0.05585818652107928,
+        "latency_medians": {
+          "p50": 170.20290000073146,
+          "p95": 247.47512500125592,
+          "p99": 438.0970090001574,
+          "max": 511.0588999996253
+        },
+        "states": 12480,
+        "references": 1283746
+      }
+    },
+    "final": {
+      "1": {
+        "repeats": 3,
+        "wall_min": 1.6783407000002626,
+        "wall_median": 1.8701277000000118,
+        "wall_max": 1.9198021000011067,
+        "cpu_median": 0.890625,
+        "rtf": 0.5347228427235176,
+        "latency_medians": {
+          "p50": 11.195350001798943,
+          "p95": 53.383454998765956,
+          "p99": 63.57233900063881,
+          "max": 75.50570000239532
+        },
+        "states": 3120,
+        "references": 82285
+      },
+      "4": {
+        "repeats": 3,
+        "wall_min": 6.041040100000828,
+        "wall_median": 6.155678200000693,
+        "wall_max": 7.386890500001755,
+        "cpu_median": 5.578125,
+        "rtf": 0.16245163692928058,
+        "latency_medians": {
+          "p50": 60.72995000067749,
+          "p95": 117.9540450009881,
+          "p99": 183.31569900015933,
+          "max": 254.8389000003226
+        },
+        "states": 12480,
+        "references": 1283746
+      }
+    },
+    "speedup": {
+      "1": 1.6855507246908845,
+      "4": 2.9082869861515457
+    }
+  },
+  "profiles": [
+    {
+      "phase": "baseline",
+      "channels": 1,
+      "total_self": 6.792171299999997,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 221,
+          "name": "_spans",
+          "calls": 3120,
+          "self": 0.6172070000000001,
+          "cumulative": 1.4209651,
+          "percent": 9.087035246004476
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.5967554,
+          "cumulative": 1.7312182,
+          "percent": 8.785929765935089
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 1096455,
+          "self": 0.5842621,
+          "cumulative": 0.8193602000000001,
+          "percent": 8.60199300332723
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.hash>",
+          "calls": 1171533,
+          "self": 0.5203595000000001,
+          "cumulative": 0.7103587,
+          "percent": 7.661165730611068
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 224,
+          "name": "_validate",
+          "calls": 25779,
+          "self": 0.3573217,
+          "cumulative": 0.7119291000000001,
+          "percent": 5.260787518712907
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 723903,
+          "self": 0.34742460000000003,
+          "cumulative": 0.5209886,
+          "percent": 5.1150741737034835
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.isinstance>",
+          "calls": 1102231,
+          "self": 0.23724650000000003,
+          "cumulative": 0.23724650000000003,
+          "percent": 3.4929404680944978
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 235,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.225607,
+          "cumulative": 1.1821518,
+          "percent": 3.3215740598297354
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 247,
+          "name": "_evaluate",
+          "calls": 3120,
+          "self": 0.22153340000000002,
+          "cumulative": 5.6945578,
+          "percent": 3.2615991295743694
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<method 'update' of 'set' objects>",
+          "calls": 1000,
+          "self": 0.21998640000000003,
+          "cumulative": 0.5318855,
+          "percent": 3.2388229077791384
+        },
+        {
+          "file": "C:\\Python314\\Lib\\dataclasses.py",
+          "line": 1445,
+          "name": "fields",
+          "calls": 36981,
+          "self": 0.183142,
+          "cumulative": 0.3047285,
+          "percent": 2.696368979975521
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 308,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.16592330000000002,
+          "cumulative": 3.1554624000000002,
+          "percent": 2.442860944923461
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 158,
+          "name": "<genexpr>",
+          "calls": 31578,
+          "self": 0.1103413,
+          "cumulative": 0.2447496,
+          "percent": 1.6245364718643074
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 347,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.10683110000000001,
+          "cumulative": 6.267316800000001,
+          "percent": 1.5728563854094795
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 24227,
+          "self": 0.1066628,
+          "cumulative": 0.479331,
+          "percent": 1.5703785327086797
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 221,
+          "name": "_spans",
+          "calls": 3120,
+          "self": 0.6172070000000001,
+          "cumulative": 1.4209651
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.5967554,
+          "cumulative": 1.7312182
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 1096455,
+          "self": 0.5842621,
+          "cumulative": 0.8193602000000001
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 723903,
+          "self": 0.34742460000000003,
+          "cumulative": 0.5209886
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 235,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.225607,
+          "cumulative": 1.1821518
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 308,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.16592330000000002,
+          "cumulative": 3.1554624000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 347,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.10683110000000001,
+          "cumulative": 6.267316800000001
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 150689,
+          "self": 0.10629670000000001,
+          "cumulative": 0.6200452000000001
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 150689,
+          "self": 0.1030094,
+          "cumulative": 0.1492694
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 302,
+          "name": "_due",
+          "calls": 36678,
+          "self": 0.1001588,
+          "cumulative": 0.21752110000000002
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 146252,
+          "self": 0.06930170000000001,
+          "cumulative": 0.13262590000000002
+        },
+        {
+          "file": "<string>",
+          "line": 12,
+          "name": "__eq__",
+          "calls": 34244,
+          "self": 0.0597567,
+          "cumulative": 0.1006892
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 116926,
+          "self": 0.0259267,
+          "cumulative": 0.0259267
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 18638,
+          "self": 0.025350300000000003,
+          "cumulative": 0.5567526
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 6340,
+          "self": 0.010349200000000001,
+          "cumulative": 0.1469481
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.0072275,
+          "cumulative": 1.4618558000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 379,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.0066224000000000005,
+          "cumulative": 0.5387970000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 4244,
+          "self": 0.0055205,
+          "cumulative": 0.2280879
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.0036311000000000004,
+          "cumulative": 0.0426078
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0008872000000000001,
+          "cumulative": 0.0047302
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002606,
+          "cumulative": 0.0064739
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.00025570000000000004,
+          "cumulative": 0.006358900000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.0002528,
+          "cumulative": 0.0152986
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002366,
+          "cumulative": 0.028005000000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 0.00022480000000000002,
+          "cumulative": 0.0005096
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 1.6100000000000002e-05,
+          "cumulative": 7.500000000000001e-05
+        }
+      ]
+    },
+    {
+      "phase": "baseline",
+      "channels": 4,
+      "total_self": 54.083900600000014,
+      "top_self": [
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 12563545,
+          "self": 5.6809433,
+          "cumulative": 7.884350800000001,
+          "percent": 10.503945235044675
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.hash>",
+          "calls": 11543790,
+          "self": 4.8107613,
+          "cumulative": 7.033046100000001,
+          "percent": 8.894996933708585
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 158,
+          "name": "<genexpr>",
+          "calls": 442524,
+          "self": 4.777642200000001,
+          "cumulative": 10.5018224,
+          "percent": 8.83376041113425
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 4.2864494,
+          "cumulative": 23.686502200000003,
+          "percent": 7.925555206718946
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 224,
+          "name": "_validate",
+          "calls": 226293,
+          "self": 2.7250512000000002,
+          "cumulative": 5.220433600000001,
+          "percent": 5.038562621720371
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.isinstance>",
+          "calls": 12571175,
+          "self": 2.2063218,
+          "cumulative": 2.2063218,
+          "percent": 4.079442820364919
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 221,
+          "name": "_spans",
+          "calls": 12480,
+          "self": 2.1788169,
+          "cumulative": 4.9699105,
+          "percent": 4.028586836061154
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 5125572,
+          "self": 2.1478444000000003,
+          "cumulative": 3.3973233,
+          "percent": 3.971319331949219
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 235,
+          "name": "_union",
+          "calls": 20468,
+          "self": 1.9914362,
+          "cumulative": 12.507842,
+          "percent": 3.6821238444477125
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 308,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.4869625000000002,
+          "cumulative": 39.3325693,
+          "percent": 2.74936253395895
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 2184320,
+          "self": 1.3100517,
+          "cumulative": 7.207169700000001,
+          "percent": 2.422258168265326
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 2184320,
+          "self": 1.2418353,
+          "cumulative": 1.8394778,
+          "percent": 2.296127472728917
+        },
+        {
+          "file": "C:\\Python314\\Lib\\dataclasses.py",
+          "line": 1445,
+          "name": "fields",
+          "calls": 274935,
+          "self": 1.2252574,
+          "cumulative": 1.9680002,
+          "percent": 2.265475282675894
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 302,
+          "name": "_due",
+          "calls": 539052,
+          "self": 1.0791421,
+          "cumulative": 2.4231568,
+          "percent": 1.9953111517995799
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 254411,
+          "self": 1.0732341,
+          "cumulative": 12.729141,
+          "percent": 1.9843873834795116
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 12563545,
+          "self": 5.6809433,
+          "cumulative": 7.884350800000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 4.2864494,
+          "cumulative": 23.686502200000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 221,
+          "name": "_spans",
+          "calls": 12480,
+          "self": 2.1788169,
+          "cumulative": 4.9699105
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 5125572,
+          "self": 2.1478444000000003,
+          "cumulative": 3.3973233
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 235,
+          "name": "_union",
+          "calls": 20468,
+          "self": 1.9914362,
+          "cumulative": 12.507842
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 308,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.4869625000000002,
+          "cumulative": 39.3325693
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 2184320,
+          "self": 1.3100517,
+          "cumulative": 7.207169700000001
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 2184320,
+          "self": 1.2418353,
+          "cumulative": 1.8394778
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 302,
+          "name": "_due",
+          "calls": 539052,
+          "self": 1.0791421,
+          "cumulative": 2.4231568
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 347,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.931277,
+          "cumulative": 53.1030037
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 2049578,
+          "self": 0.8879695000000001,
+          "cumulative": 1.3582451
+        },
+        {
+          "file": "<string>",
+          "line": 12,
+          "name": "__eq__",
+          "calls": 542456,
+          "self": 0.7167992000000001,
+          "cumulative": 1.2183293000000002
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 1826599,
+          "self": 0.3819194,
+          "cumulative": 0.3819194
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 200432,
+          "self": 0.22538970000000003,
+          "cumulative": 4.8811538
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.0583339,
+          "cumulative": 22.7280653
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 25060,
+          "self": 0.0375631,
+          "cumulative": 0.554062
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 22964,
+          "self": 0.036200300000000005,
+          "cumulative": 0.8895558
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\detector.py",
+          "line": 379,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.016272500000000002,
+          "cumulative": 1.6426883
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.0158585,
+          "cumulative": 0.1705883
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0028009000000000003,
+          "cumulative": 0.0072234000000000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002525,
+          "cumulative": 0.0136147
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.0002243,
+          "cumulative": 0.0089098
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.00021590000000000002,
+          "cumulative": 0.006790600000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002119,
+          "cumulative": 0.024023100000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 7.48e-05,
+          "cumulative": 0.0001807
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 5e-06,
+          "cumulative": 2.6900000000000003e-05
+        }
+      ]
+    },
+    {
+      "phase": "opt01",
+      "channels": 1,
+      "total_self": 5.155759300000007,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.5939840000000001,
+          "cumulative": 1.7536688,
+          "percent": 11.520786084796459
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.hash>",
+          "calls": 714088,
+          "self": 0.40673760000000003,
+          "cumulative": 0.6177937,
+          "percent": 7.888995128224847
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 224,
+          "name": "_validate",
+          "calls": 25779,
+          "self": 0.3537632,
+          "cumulative": 0.713172,
+          "percent": 6.861515043962575
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 265,
+          "name": "_evaluate",
+          "calls": 3120,
+          "self": 0.2562298,
+          "cumulative": 4.4990734,
+          "percent": 4.969778166331381
+        },
+        {
+          "file": "C:\\Python314\\Lib\\dataclasses.py",
+          "line": 1445,
+          "name": "fields",
+          "calls": 36981,
+          "self": 0.1808461,
+          "cumulative": 0.3069886,
+          "percent": 3.5076521124638185
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 253,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.17518920000000002,
+          "cumulative": 1.155324,
+          "percent": 3.397932095084419
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 320,
+          "name": "_due",
+          "calls": 36678,
+          "self": 0.160368,
+          "cumulative": 0.28164120000000004,
+          "percent": 3.1104632832645964
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 326,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.1573157,
+          "cumulative": 3.1303939,
+          "percent": 3.0512615280546513
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 266458,
+          "self": 0.1551258,
+          "cumulative": 0.25464190000000003,
+          "percent": 3.0087866980136138
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 209898,
+          "self": 0.1326175,
+          "cumulative": 0.1913686,
+          "percent": 2.5722205456720957
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 150689,
+          "self": 0.12424070000000001,
+          "cumulative": 0.6385841,
+          "percent": 2.4097459320880215
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 158,
+          "name": "<genexpr>",
+          "calls": 31578,
+          "self": 0.1194236,
+          "cumulative": 0.2483409,
+          "percent": 2.3163144951316843
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 150689,
+          "self": 0.1182039,
+          "cumulative": 0.18255300000000002,
+          "percent": 2.292657455905667
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 365,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.10846430000000001,
+          "cumulative": 5.1254944,
+          "percent": 2.1037502662313945
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 24227,
+          "self": 0.0948214,
+          "cumulative": 0.4896031,
+          "percent": 1.8391355081297118
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.5939840000000001,
+          "cumulative": 1.7536688
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 253,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.17518920000000002,
+          "cumulative": 1.155324
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 320,
+          "name": "_due",
+          "calls": 36678,
+          "self": 0.160368,
+          "cumulative": 0.28164120000000004
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 326,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.1573157,
+          "cumulative": 3.1303939
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 266458,
+          "self": 0.1551258,
+          "cumulative": 0.25464190000000003
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 209898,
+          "self": 0.1326175,
+          "cumulative": 0.1913686
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 150689,
+          "self": 0.12424070000000001,
+          "cumulative": 0.6385841
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 150689,
+          "self": 0.1182039,
+          "cumulative": 0.18255300000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 365,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.10846430000000001,
+          "cumulative": 5.1254944
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 146252,
+          "self": 0.078167,
+          "cumulative": 0.1241918
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 223,
+          "name": "_spans",
+          "calls": 3120,
+          "self": 0.058094400000000004,
+          "cumulative": 0.24419760000000001
+        },
+        {
+          "file": "<string>",
+          "line": 12,
+          "name": "__eq__",
+          "calls": 34244,
+          "self": 0.0563238,
+          "cumulative": 0.0967895
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 18638,
+          "self": 0.037022900000000004,
+          "cumulative": 0.5705509000000001
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 116926,
+          "self": 0.0265092,
+          "cumulative": 0.0265092
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.014354100000000002,
+          "cumulative": 1.5266791000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 6340,
+          "self": 0.007449900000000001,
+          "cumulative": 0.1366299
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 4244,
+          "self": 0.0049508,
+          "cumulative": 0.1956358
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 397,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.004717600000000001,
+          "cumulative": 0.016082000000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.0036787,
+          "cumulative": 0.048658200000000006
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 0.0012628000000000001,
+          "cumulative": 0.0015536
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002699,
+          "cumulative": 0.006943400000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002695,
+          "cumulative": 0.004937400000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.0002608,
+          "cumulative": 0.010110300000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002289,
+          "cumulative": 0.029502
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.00021290000000000002,
+          "cumulative": 0.0058922
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 1.6000000000000003e-05,
+          "cumulative": 7.630000000000001e-05
+        }
+      ]
+    },
+    {
+      "phase": "opt01",
+      "channels": 4,
+      "total_self": 42.00794550000003,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 158,
+          "name": "<genexpr>",
+          "calls": 442524,
+          "self": 4.2752599,
+          "cumulative": 9.379517100000001,
+          "percent": 10.177264917657059
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.hash>",
+          "calls": 9714010,
+          "self": 3.8257236000000003,
+          "cumulative": 5.796167400000001,
+          "percent": 9.107142838013818
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 9017317,
+          "self": 3.7393918000000004,
+          "cumulative": 5.216917400000001,
+          "percent": 8.901629811912601
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 3.6525796,
+          "cumulative": 20.754154,
+          "percent": 8.694973192630899
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 224,
+          "name": "_validate",
+          "calls": 226293,
+          "self": 2.4544382000000002,
+          "cumulative": 4.5971956,
+          "percent": 5.842795144551877
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 253,
+          "name": "_union",
+          "calls": 20468,
+          "self": 1.7402834,
+          "cumulative": 10.852760700000001,
+          "percent": 4.142748185578366
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.isinstance>",
+          "calls": 9024947,
+          "self": 1.4805546,
+          "cumulative": 1.4805546,
+          "percent": 3.5244632470778634
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 326,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.3012286000000002,
+          "cumulative": 34.175607500000005,
+          "percent": 3.0975773380776253
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 3295792,
+          "self": 1.2744208000000001,
+          "cumulative": 2.0095628000000003,
+          "percent": 3.033761315463522
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 2184320,
+          "self": 1.1003061,
+          "cumulative": 1.6331918,
+          "percent": 2.6192809167494264
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 2184320,
+          "self": 1.0908784,
+          "cumulative": 6.2324697,
+          "percent": 2.5968382576577076
+        },
+        {
+          "file": "C:\\Python314\\Lib\\dataclasses.py",
+          "line": 1445,
+          "name": "fields",
+          "calls": 274935,
+          "self": 1.0633484,
+          "cumulative": 1.7004988,
+          "percent": 2.531303036469611
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 320,
+          "name": "_due",
+          "calls": 539052,
+          "self": 0.9804765000000001,
+          "cumulative": 2.1174427000000002,
+          "percent": 2.3340263093799707
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 254411,
+          "self": 0.9175943000000001,
+          "cumulative": 11.2800317,
+          "percent": 2.1843351039388477
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 2049578,
+          "self": 0.7905244,
+          "cumulative": 1.2185031000000002,
+          "percent": 1.8818449476421062
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 9017317,
+          "self": 3.7393918000000004,
+          "cumulative": 5.216917400000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 3.6525796,
+          "cumulative": 20.754154
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 253,
+          "name": "_union",
+          "calls": 20468,
+          "self": 1.7402834,
+          "cumulative": 10.852760700000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 326,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.3012286000000002,
+          "cumulative": 34.175607500000005
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 3295792,
+          "self": 1.2744208000000001,
+          "cumulative": 2.0095628000000003
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 2184320,
+          "self": 1.1003061,
+          "cumulative": 1.6331918
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 2184320,
+          "self": 1.0908784,
+          "cumulative": 6.2324697
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 320,
+          "name": "_due",
+          "calls": 539052,
+          "self": 0.9804765000000001,
+          "cumulative": 2.1174427000000002
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 2049578,
+          "self": 0.7905244,
+          "cumulative": 1.2185031000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 365,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.7585947000000001,
+          "cumulative": 42.474459
+        },
+        {
+          "file": "<string>",
+          "line": 12,
+          "name": "__eq__",
+          "calls": 542456,
+          "self": 0.6577817,
+          "cumulative": 1.1248325000000001
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 1826599,
+          "self": 0.3398167,
+          "cumulative": 0.3398167
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 200432,
+          "self": 0.2082785,
+          "cumulative": 4.3107465000000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 223,
+          "name": "_spans",
+          "calls": 12480,
+          "self": 0.10568010000000001,
+          "cumulative": 0.7292236000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.0480399,
+          "cumulative": 19.8721292
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 25060,
+          "self": 0.0282196,
+          "cumulative": 0.4804183
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 22964,
+          "self": 0.025525600000000002,
+          "cumulative": 0.8060172000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.0158376,
+          "cumulative": 0.1578189
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 397,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.014229200000000001,
+          "cumulative": 0.0346817
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.00025800000000000004,
+          "cumulative": 0.00411
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.00024920000000000004,
+          "cumulative": 0.0058092000000000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.00024190000000000003,
+          "cumulative": 0.027811000000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.0002032,
+          "cumulative": 0.005751
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 0.0001766,
+          "cumulative": 0.0004222
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.00014910000000000002,
+          "cumulative": 0.0077409
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 1.2e-05,
+          "cumulative": 6.49e-05
+        }
+      ]
+    },
+    {
+      "phase": "opt02",
+      "channels": 1,
+      "total_self": 4.765464099999996,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.6478717,
+          "cumulative": 1.8769587,
+          "percent": 13.59514386017514
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.hash>",
+          "calls": 495312,
+          "self": 0.3083322,
+          "cumulative": 0.44355950000000005,
+          "percent": 6.470140022668521
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 255,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.284364,
+          "cumulative": 0.6531288000000001,
+          "percent": 5.967183762857435
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 299,
+          "name": "_evaluate",
+          "calls": 3120,
+          "self": 0.2379014,
+          "cumulative": 4.0648583,
+          "percent": 4.992197926745481
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 360,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.1927373,
+          "cumulative": 2.7062338,
+          "percent": 4.044460223716723
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 224,
+          "name": "_validate",
+          "calls": 8831,
+          "self": 0.1555298,
+          "cumulative": 0.3141837,
+          "percent": 3.2636863217582546
+        },
+        {
+          "file": "C:\\Python314\\Lib\\dataclasses.py",
+          "line": 1445,
+          "name": "fields",
+          "calls": 20033,
+          "self": 0.1361176,
+          "cumulative": 0.2094522,
+          "percent": 2.856334601282593
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 54158,
+          "self": 0.1281961,
+          "cumulative": 0.39745990000000003,
+          "percent": 2.6901073496703103
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 400,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.11662650000000001,
+          "cumulative": 4.6807145000000006,
+          "percent": 2.447327218350047
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 146252,
+          "self": 0.11513090000000001,
+          "cumulative": 0.1738027,
+          "percent": 2.415943076771895
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 158,
+          "name": "<genexpr>",
+          "calls": 31578,
+          "self": 0.1078945,
+          "cumulative": 0.2516219,
+          "percent": 2.2640921793954987
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 175076,
+          "self": 0.1034742,
+          "cumulative": 0.15144200000000002,
+          "percent": 2.171335211611395
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 163588,
+          "self": 0.09805420000000001,
+          "cumulative": 0.1488375,
+          "percent": 2.0576002240789117
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 354,
+          "name": "_due",
+          "calls": 36678,
+          "self": 0.09373870000000001,
+          "cumulative": 0.23888030000000002,
+          "percent": 1.9670424125113033
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 412,
+          "name": "_check_limits",
+          "calls": 3220,
+          "self": 0.0927415,
+          "cumulative": 0.19682480000000002,
+          "percent": 1.9461168535505298
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.6478717,
+          "cumulative": 1.8769587
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 255,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.284364,
+          "cumulative": 0.6531288000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 360,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.1927373,
+          "cumulative": 2.7062338
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 400,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.11662650000000001,
+          "cumulative": 4.6807145000000006
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 146252,
+          "self": 0.11513090000000001,
+          "cumulative": 0.1738027
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 175076,
+          "self": 0.1034742,
+          "cumulative": 0.15144200000000002
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 163588,
+          "self": 0.09805420000000001,
+          "cumulative": 0.1488375
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 354,
+          "name": "_due",
+          "calls": 36678,
+          "self": 0.09373870000000001,
+          "cumulative": 0.23888030000000002
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 86992,
+          "self": 0.07603370000000001,
+          "cumulative": 0.1152301
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 225,
+          "name": "_spans",
+          "calls": 3120,
+          "self": 0.0670751,
+          "cumulative": 0.2843717
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 86992,
+          "self": 0.0654025,
+          "cumulative": 0.42631060000000004
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 95430,
+          "self": 0.0324006,
+          "cumulative": 0.0324006
+        },
+        {
+          "file": "<string>",
+          "line": 12,
+          "name": "__eq__",
+          "calls": 12748,
+          "self": 0.028224700000000002,
+          "cumulative": 0.045513200000000004
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.0173465,
+          "cumulative": 1.5926893000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 4244,
+          "self": 0.0146896,
+          "cumulative": 0.24996520000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 7930,
+          "self": 0.0106678,
+          "cumulative": 0.26242160000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 432,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.0048698000000000005,
+          "cumulative": 0.013569600000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.004513700000000001,
+          "cumulative": 0.0662199
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0005541000000000001,
+          "cumulative": 0.0267339
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002908,
+          "cumulative": 0.0201355
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.0002744,
+          "cumulative": 0.0066760000000000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002709,
+          "cumulative": 0.0082483
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 0.0002684,
+          "cumulative": 0.0005969
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.0001987,
+          "cumulative": 0.0048328
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 100,
+          "self": 0.00012460000000000002,
+          "cumulative": 0.002151
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 2.65e-05,
+          "cumulative": 9.42e-05
+        }
+      ]
+    },
+    {
+      "phase": "opt02",
+      "channels": 4,
+      "total_self": 42.999195500000006,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 158,
+          "name": "<genexpr>",
+          "calls": 442524,
+          "self": 5.096189000000001,
+          "cumulative": 11.2409183,
+          "percent": 11.851824064940935
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 4.5354821,
+          "cumulative": 25.1538848,
+          "percent": 10.547830133240515
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 8290553,
+          "self": 4.121718,
+          "cumulative": 5.6732261,
+          "percent": 9.585570037002203
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.hash>",
+          "calls": 6630384,
+          "self": 3.0643354,
+          "cumulative": 4.494019000000001,
+          "percent": 7.126494727093207
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 255,
+          "name": "_union",
+          "calls": 20468,
+          "self": 2.4183433,
+          "cumulative": 5.7238093,
+          "percent": 5.624159410145243
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.isinstance>",
+          "calls": 8298183,
+          "self": 1.5572299,
+          "cumulative": 1.5572299,
+          "percent": 3.621532640069975
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 360,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.4576264,
+          "cumulative": 32.967722900000005,
+          "percent": 3.38989225972844
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 701207,
+          "self": 1.3350497000000001,
+          "cumulative": 12.7782221,
+          "percent": 3.1048248332925206
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 354,
+          "name": "_due",
+          "calls": 539052,
+          "self": 1.2647125000000001,
+          "cumulative": 2.6293741,
+          "percent": 2.9412468891423793
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 2049578,
+          "self": 1.0152050000000001,
+          "cumulative": 1.5425056000000001,
+          "percent": 2.3609860328665917
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 1975658,
+          "self": 0.9265383,
+          "cumulative": 1.5315917000000001,
+          "percent": 2.1547805469988384
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 1302574,
+          "self": 0.9179571000000001,
+          "cumulative": 4.6981333,
+          "percent": 2.134823894554027
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 400,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.8907550000000001,
+          "cumulative": 43.143334800000005,
+          "percent": 2.071562013293946
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 299,
+          "name": "_evaluate",
+          "calls": 12480,
+          "self": 0.8731254,
+          "cumulative": 37.7785777,
+          "percent": 2.030562176448161
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 1302574,
+          "self": 0.7983833,
+          "cumulative": 1.1883274000000001,
+          "percent": 1.8567400871488395
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 4.5354821,
+          "cumulative": 25.1538848
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 8290553,
+          "self": 4.121718,
+          "cumulative": 5.6732261
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 255,
+          "name": "_union",
+          "calls": 20468,
+          "self": 2.4183433,
+          "cumulative": 5.7238093
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 360,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.4576264,
+          "cumulative": 32.967722900000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 354,
+          "name": "_due",
+          "calls": 539052,
+          "self": 1.2647125000000001,
+          "cumulative": 2.6293741
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 2049578,
+          "self": 1.0152050000000001,
+          "cumulative": 1.5425056000000001
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 1975658,
+          "self": 0.9265383,
+          "cumulative": 1.5315917000000001
+        },
+        {
+          "file": "<string>",
+          "line": 26,
+          "name": "__hash__",
+          "calls": 1302574,
+          "self": 0.9179571000000001,
+          "cumulative": 4.6981333
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 400,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.8907550000000001,
+          "cumulative": 43.143334800000005
+        },
+        {
+          "file": "<string>",
+          "line": 27,
+          "name": "__hash__",
+          "calls": 1302574,
+          "self": 0.7983833,
+          "cumulative": 1.1883274000000001
+        },
+        {
+          "file": "<string>",
+          "line": 12,
+          "name": "__eq__",
+          "calls": 204784,
+          "self": 0.3276257,
+          "cumulative": 0.5097778000000001
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 1488927,
+          "self": 0.294764,
+          "cumulative": 0.294764
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 225,
+          "name": "_spans",
+          "calls": 12480,
+          "self": 0.1165748,
+          "cumulative": 0.8952673000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 44308,
+          "self": 0.07372880000000001,
+          "cumulative": 1.4410772
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.060720600000000007,
+          "cumulative": 24.0838593
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 22964,
+          "self": 0.0339331,
+          "cumulative": 0.9620529000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.018139500000000003,
+          "cumulative": 0.21135540000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 432,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.014736800000000001,
+          "cumulative": 0.038612
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.00030900000000000003,
+          "cumulative": 0.0053634
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.00028700000000000004,
+          "cumulative": 0.006578400000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002595,
+          "cumulative": 0.0344642
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.00022370000000000002,
+          "cumulative": 0.009922400000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.0001833,
+          "cumulative": 0.0095937
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 0.00015570000000000002,
+          "cumulative": 0.00037670000000000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 100,
+          "self": 0.00013440000000000001,
+          "cumulative": 0.0023684
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 9.7e-06,
+          "cumulative": 5.86e-05
+        }
+      ]
+    },
+    {
+      "phase": "opt04",
+      "channels": 1,
+      "total_self": 2.478670499999999,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.2478054,
+          "cumulative": 0.6084551,
+          "percent": 9.99751277953242
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 255,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.18722570000000002,
+          "cumulative": 0.41932430000000004,
+          "percent": 7.553472718540044
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 360,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.1482793,
+          "cumulative": 1.2301954000000002,
+          "percent": 5.982211028049112
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 299,
+          "name": "_evaluate",
+          "calls": 3120,
+          "self": 0.142679,
+          "cumulative": 1.960398,
+          "percent": 5.756271355954738
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 224,
+          "name": "_validate",
+          "calls": 8831,
+          "self": 0.0987788,
+          "cumulative": 0.16237680000000002,
+          "percent": 3.985152524306883
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 354,
+          "name": "_due",
+          "calls": 36678,
+          "self": 0.0801819,
+          "cumulative": 0.1514135,
+          "percent": 3.234875309162716
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 400,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.0793461,
+          "cumulative": 2.3815859,
+          "percent": 3.201155619514576
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 218,
+          "name": "_validate_coverage",
+          "calls": 3005,
+          "self": 0.0724399,
+          "cumulative": 0.1184066,
+          "percent": 2.9225304452528094
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 146252,
+          "self": 0.06526040000000001,
+          "cumulative": 0.10266470000000001,
+          "percent": 2.6328791987478786
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.len>",
+          "calls": 212816,
+          "self": 0.06275760000000001,
+          "cumulative": 0.0627594,
+          "percent": 2.5319057131635705
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method numpy.asarray>",
+          "calls": 3654,
+          "self": 0.059795600000000004,
+          "cumulative": 0.059795600000000004,
+          "percent": 2.4124061669350576
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 412,
+          "name": "_check_limits",
+          "calls": 3220,
+          "self": 0.059514000000000004,
+          "cumulative": 0.141406,
+          "percent": 2.4010452377595177
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 38369,
+          "self": 0.0547727,
+          "cumulative": 0.0647959,
+          "percent": 2.209761240955586
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+          "line": 4,
+          "name": "spectrum",
+          "calls": 374,
+          "self": 0.049857500000000006,
+          "cumulative": 0.09040540000000001,
+          "percent": 2.0114613862552537
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 168,
+          "name": "_validate_scalars",
+          "calls": 10586,
+          "self": 0.045344300000000004,
+          "cumulative": 0.08575400000000001,
+          "percent": 1.829379903460344
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.2478054,
+          "cumulative": 0.6084551
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 255,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.18722570000000002,
+          "cumulative": 0.41932430000000004
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 360,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.1482793,
+          "cumulative": 1.2301954000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 354,
+          "name": "_due",
+          "calls": 36678,
+          "self": 0.0801819,
+          "cumulative": 0.1514135
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 400,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.0793461,
+          "cumulative": 2.3815859
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 218,
+          "name": "_validate_coverage",
+          "calls": 3005,
+          "self": 0.0724399,
+          "cumulative": 0.1184066
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 146252,
+          "self": 0.06526040000000001,
+          "cumulative": 0.10266470000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 225,
+          "name": "_spans",
+          "calls": 3120,
+          "self": 0.022918400000000002,
+          "cumulative": 0.0956855
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 7930,
+          "self": 0.0074767,
+          "cumulative": 0.12168690000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.0068469,
+          "cumulative": 0.5252394
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 6440,
+          "self": 0.006212400000000001,
+          "cumulative": 0.0093752
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 4244,
+          "self": 0.0044393,
+          "cumulative": 0.0782524
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.0037491000000000004,
+          "cumulative": 0.017999900000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 432,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.0032909000000000002,
+          "cumulative": 0.009466200000000001
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 5125,
+          "self": 0.0014882,
+          "cumulative": 0.0022943
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.00020940000000000002,
+          "cumulative": 0.0038075
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.0001897,
+          "cumulative": 0.0132344
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.00018790000000000001,
+          "cumulative": 0.0045838
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0001866,
+          "cumulative": 0.0257128
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 0.00017350000000000002,
+          "cumulative": 0.0003906
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.00014810000000000002,
+          "cumulative": 0.0021468
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 100,
+          "self": 8.71e-05,
+          "cumulative": 0.0016888
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 397,
+          "self": 7.450000000000001e-05,
+          "cumulative": 7.450000000000001e-05
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 1.0500000000000001e-05,
+          "cumulative": 5.47e-05
+        }
+      ]
+    },
+    {
+      "phase": "opt04",
+      "channels": 4,
+      "total_self": 24.877490699999996,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 2.7237555,
+          "cumulative": 8.2903629,
+          "percent": 10.948674578340816
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 255,
+          "name": "_union",
+          "calls": 20468,
+          "self": 2.4032158000000003,
+          "cumulative": 5.2479738000000005,
+          "percent": 9.660201782328476
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 218,
+          "name": "_validate_coverage",
+          "calls": 12020,
+          "self": 2.0366201,
+          "cumulative": 3.0041943,
+          "percent": 8.186597774509469
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 360,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.3146169,
+          "cumulative": 15.8493972,
+          "percent": 5.284362944209644
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 354,
+          "name": "_due",
+          "calls": 539052,
+          "self": 1.1126228,
+          "cumulative": 2.3954876,
+          "percent": 4.472407661275903
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 400,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.9498028000000001,
+          "cumulative": 24.8216964,
+          "percent": 3.81792043037524
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 2049578,
+          "self": 0.9297605000000001,
+          "cumulative": 1.4245150000000002,
+          "percent": 3.7373564368370977
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 479945,
+          "self": 0.8108550000000001,
+          "cumulative": 1.0287334000000001,
+          "percent": 3.2593922344426813
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<method 'get' of 'dict' objects>",
+          "calls": 1489486,
+          "self": 0.7620818,
+          "cumulative": 1.1277828,
+          "percent": 3.063338699188018
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<method 'append' of 'list' objects>",
+          "calls": 2481234,
+          "self": 0.7301091000000001,
+          "cumulative": 0.7301091000000001,
+          "percent": 2.934818100444512
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 299,
+          "name": "_evaluate",
+          "calls": 12480,
+          "self": 0.7181781,
+          "cumulative": 19.6344222,
+          "percent": 2.8868590834203394
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<method 'setdefault' of 'dict' objects>",
+          "calls": 1226402,
+          "self": 0.6479043,
+          "cumulative": 0.6479043,
+          "percent": 2.6043796290113783
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sum>",
+          "calls": 62900,
+          "self": 0.5322765,
+          "cumulative": 1.3748856,
+          "percent": 2.139590790802708
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.hash>",
+          "calls": 2063178,
+          "self": 0.4996894,
+          "cumulative": 0.4996894,
+          "percent": 2.0086004895984146
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.max>",
+          "calls": 1366830,
+          "self": 0.4616655,
+          "cumulative": 0.8353378,
+          "percent": 1.8557558942228851
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 2.7237555,
+          "cumulative": 8.2903629
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 255,
+          "name": "_union",
+          "calls": 20468,
+          "self": 2.4032158000000003,
+          "cumulative": 5.2479738000000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 218,
+          "name": "_validate_coverage",
+          "calls": 12020,
+          "self": 2.0366201,
+          "cumulative": 3.0041943
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 360,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.3146169,
+          "cumulative": 15.8493972
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 354,
+          "name": "_due",
+          "calls": 539052,
+          "self": 1.1126228,
+          "cumulative": 2.3954876
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 400,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.9498028000000001,
+          "cumulative": 24.8216964
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 2049578,
+          "self": 0.9297605000000001,
+          "cumulative": 1.4245150000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 225,
+          "name": "_spans",
+          "calls": 12480,
+          "self": 0.1572367,
+          "cumulative": 0.5217242000000001
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 13600,
+          "self": 0.1059385,
+          "cumulative": 0.11087340000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.07342270000000001,
+          "cumulative": 7.813463100000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 44308,
+          "self": 0.059478300000000005,
+          "cumulative": 0.6168634000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 22964,
+          "self": 0.031939800000000004,
+          "cumulative": 0.4875706
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 25457,
+          "self": 0.024906400000000002,
+          "cumulative": 0.034158
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 432,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.0167879,
+          "cumulative": 0.1449115
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.0162927,
+          "cumulative": 0.10078930000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0003218,
+          "cumulative": 0.0063173000000000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.0003031,
+          "cumulative": 0.00689
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002788,
+          "cumulative": 0.0077016
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002709,
+          "cumulative": 0.0396641
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.0001909,
+          "cumulative": 0.010386000000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 100,
+          "self": 0.0001452,
+          "cumulative": 0.004698900000000001
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 397,
+          "self": 0.00011430000000000001,
+          "cumulative": 0.00011430000000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 9.7e-05,
+          "cumulative": 0.00023080000000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 7.2000000000000005e-06,
+          "cumulative": 3.5000000000000004e-05
+        }
+      ]
+    },
+    {
+      "phase": "opt05",
+      "channels": 1,
+      "total_self": 3.873139299999995,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.4570041,
+          "cumulative": 1.1113389,
+          "percent": 11.799319998637813
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 258,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.326693,
+          "cumulative": 0.6972411000000001,
+          "percent": 8.434837342411113
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 302,
+          "name": "_evaluate",
+          "calls": 3120,
+          "self": 0.2696296,
+          "cumulative": 3.3936916000000004,
+          "percent": 6.961526015860064
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 363,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.2060912,
+          "cumulative": 2.1424238,
+          "percent": 5.3210376399320385
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 224,
+          "name": "_validate",
+          "calls": 8831,
+          "self": 0.136517,
+          "cumulative": 0.235404,
+          "percent": 3.5247118532504156
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 218,
+          "name": "_validate_coverage",
+          "calls": 3005,
+          "self": 0.1328466,
+          "cumulative": 0.1964267,
+          "percent": 3.4299463486892963
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 168,
+          "name": "_validate_scalars",
+          "calls": 10586,
+          "self": 0.12393910000000001,
+          "cumulative": 0.2043899,
+          "percent": 3.1999649483301615
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 38369,
+          "self": 0.0999555,
+          "cumulative": 0.1194868,
+          "percent": 2.580735993667982
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method numpy.asarray>",
+          "calls": 3654,
+          "self": 0.0970246,
+          "cumulative": 0.0970246,
+          "percent": 2.505063528182426
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+          "line": 4,
+          "name": "spectrum",
+          "calls": 374,
+          "self": 0.0867034,
+          "cumulative": 0.15348230000000002,
+          "percent": 2.2385820205330624
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<method 'append' of 'list' objects>",
+          "calls": 177754,
+          "self": 0.08063050000000001,
+          "cumulative": 0.08063050000000001,
+          "percent": 2.0817867304695215
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 86576,
+          "self": 0.0804147,
+          "cumulative": 0.11140000000000001,
+          "percent": 2.0762150227852665
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sum>",
+          "calls": 16100,
+          "self": 0.0701476,
+          "cumulative": 0.1577126,
+          "percent": 1.8111303148843652
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.len>",
+          "calls": 216014,
+          "self": 0.06918730000000001,
+          "cumulative": 0.0691892,
+          "percent": 1.7863364738779237
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.max>",
+          "calls": 93635,
+          "self": 0.06905990000000001,
+          "cumulative": 0.109211,
+          "percent": 1.783047152473966
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 10586,
+          "self": 0.4570041,
+          "cumulative": 1.1113389
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 258,
+          "name": "_union",
+          "calls": 5117,
+          "self": 0.326693,
+          "cumulative": 0.6972411000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 363,
+          "name": "_snapshot",
+          "calls": 3120,
+          "self": 0.2060912,
+          "cumulative": 2.1424238
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 218,
+          "name": "_validate_coverage",
+          "calls": 3005,
+          "self": 0.1328466,
+          "cumulative": 0.1964267
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 86576,
+          "self": 0.0804147,
+          "cumulative": 0.11140000000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 403,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.0417895,
+          "cumulative": 3.7525931000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 228,
+          "name": "_spans",
+          "calls": 3120,
+          "self": 0.0417628,
+          "cumulative": 0.17478670000000002
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 357,
+          "name": "_due",
+          "calls": 6840,
+          "self": 0.034392,
+          "cumulative": 0.07337890000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 7930,
+          "self": 0.024037700000000002,
+          "cumulative": 0.1753604
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.0155469,
+          "cumulative": 0.9596398
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 6440,
+          "self": 0.012092700000000001,
+          "cumulative": 0.014448200000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 3120,
+          "self": 0.007463300000000001,
+          "cumulative": 0.0262754
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 4244,
+          "self": 0.0064903,
+          "cumulative": 0.1518809
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 446,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.0045116,
+          "cumulative": 0.013911900000000001
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 5125,
+          "self": 0.002268,
+          "cumulative": 0.0035001000000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.0002968,
+          "cumulative": 0.013059600000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.000286,
+          "cumulative": 0.0205469
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002746,
+          "cumulative": 0.0048961000000000005
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 0.0002687,
+          "cumulative": 0.0005649
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.000254,
+          "cumulative": 0.043488900000000004
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.0002421,
+          "cumulative": 0.0032854000000000004
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 100,
+          "self": 0.0001331,
+          "cumulative": 0.0033343
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 397,
+          "self": 0.0001161,
+          "cumulative": 0.0001161
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 1.4700000000000002e-05,
+          "cumulative": 7.92e-05
+        }
+      ]
+    },
+    {
+      "phase": "opt05",
+      "channels": 4,
+      "total_self": 23.4898251,
+      "top_self": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 2.9576819000000003,
+          "cumulative": 8.8937665,
+          "percent": 12.591332150872422
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 258,
+          "name": "_union",
+          "calls": 20468,
+          "self": 2.5222511,
+          "cumulative": 5.5677081,
+          "percent": 10.737632524986319
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 218,
+          "name": "_validate_coverage",
+          "calls": 12020,
+          "self": 2.0339141,
+          "cumulative": 3.1278366,
+          "percent": 8.658702614179958
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 363,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.5989630000000001,
+          "cumulative": 17.292591400000003,
+          "percent": 6.807045149093086
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sorted>",
+          "calls": 479945,
+          "self": 0.8853875000000001,
+          "cumulative": 1.1173884,
+          "percent": 3.7692383669557423
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<method 'append' of 'list' objects>",
+          "calls": 2483338,
+          "self": 0.8812223,
+          "cumulative": 0.8812223,
+          "percent": 3.751506434162424
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 302,
+          "name": "_evaluate",
+          "calls": 12480,
+          "self": 0.8692532000000001,
+          "cumulative": 21.389669700000002,
+          "percent": 3.7005520317816245
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 1026194,
+          "self": 0.6531192,
+          "cumulative": 1.013578,
+          "percent": 2.7804344954445828
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.len>",
+          "calls": 2035704,
+          "self": 0.5860036000000001,
+          "cumulative": 0.5860036000000001,
+          "percent": 2.4947124872377193
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<method 'setdefault' of 'dict' objects>",
+          "calls": 1226402,
+          "self": 0.5736603,
+          "cumulative": 0.5736603,
+          "percent": 2.4421650546899984
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.sum>",
+          "calls": 62900,
+          "self": 0.4947147,
+          "cumulative": 1.4115993,
+          "percent": 2.106080815391001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 213,
+          "name": "_span_key",
+          "calls": 1302574,
+          "self": 0.4303693,
+          "cumulative": 0.4303693,
+          "percent": 1.8321519984412313
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 224,
+          "name": "_validate",
+          "calls": 45209,
+          "self": 0.424597,
+          "cumulative": 0.6394054,
+          "percent": 1.80757837996844
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "name": "<built-in method builtins.max>",
+          "calls": 867618,
+          "self": 0.3774197,
+          "cumulative": 0.8217831000000001,
+          "percent": 1.606736952673181
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 227,
+          "name": "<genexpr>",
+          "calls": 987792,
+          "self": 0.37620390000000004,
+          "cumulative": 0.37620390000000004,
+          "percent": 1.6015610946375245
+        }
+      ],
+      "selected": [
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 78,
+          "name": "_validate_state",
+          "calls": 48026,
+          "self": 2.9576819000000003,
+          "cumulative": 8.8937665
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 258,
+          "name": "_union",
+          "calls": 20468,
+          "self": 2.5222511,
+          "cumulative": 5.5677081
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 218,
+          "name": "_validate_coverage",
+          "calls": 12020,
+          "self": 2.0339141,
+          "cumulative": 3.1278366
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 363,
+          "name": "_snapshot",
+          "calls": 12480,
+          "self": 1.5989630000000001,
+          "cumulative": 17.292591400000003
+        },
+        {
+          "file": "C:\\Python314\\Lib\\enum.py",
+          "line": 1298,
+          "name": "__hash__",
+          "calls": 1026194,
+          "self": 0.6531192,
+          "cumulative": 1.013578
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 403,
+          "name": "_drain",
+          "calls": 100,
+          "self": 0.1969064,
+          "cumulative": 23.528990800000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 357,
+          "name": "_due",
+          "calls": 27360,
+          "self": 0.1447185,
+          "cumulative": 0.2427871
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 228,
+          "name": "_spans",
+          "calls": 12480,
+          "self": 0.1206879,
+          "cumulative": 0.5780617
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 53,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.0824068,
+          "cumulative": 8.349763900000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 97,
+          "name": "__post_init__",
+          "calls": 44308,
+          "self": 0.07180890000000001,
+          "cumulative": 0.6596439000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 39,
+          "name": "__post_init__",
+          "calls": 22964,
+          "self": 0.0429806,
+          "cumulative": 0.5697063
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 291,
+          "name": "__eq__",
+          "calls": 25457,
+          "self": 0.026776,
+          "cumulative": 0.035813700000000004
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 31,
+          "name": "__post_init__",
+          "calls": 12480,
+          "self": 0.023541600000000003,
+          "cumulative": 0.1153315
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+          "line": 446,
+          "name": "_trim",
+          "calls": 100,
+          "self": 0.0174738,
+          "cumulative": 0.0466733
+        },
+        {
+          "file": "C:\\Python314\\Lib\\uuid.py",
+          "line": 319,
+          "name": "__hash__",
+          "calls": 13600,
+          "self": 0.006365900000000001,
+          "cumulative": 0.011212000000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 58,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0003214,
+          "cumulative": 0.0063787
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 104,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 0.00031380000000000004,
+          "cumulative": 0.0006335000000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0003013,
+          "cumulative": 0.0069458
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 87,
+          "name": "__post_init__",
+          "calls": 200,
+          "self": 0.0002551,
+          "cumulative": 0.027226100000000003
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 46,
+          "name": "__post_init__",
+          "calls": 201,
+          "self": 0.0002199,
+          "cumulative": 0.009810000000000001
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+          "line": 74,
+          "name": "__post_init__",
+          "calls": 102,
+          "self": 0.00018470000000000002,
+          "cumulative": 0.0080785
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+          "line": 19,
+          "name": "__post_init__",
+          "calls": 100,
+          "self": 0.00015360000000000002,
+          "cumulative": 0.0024611000000000004
+        },
+        {
+          "file": "<string>",
+          "line": 13,
+          "name": "__eq__",
+          "calls": 397,
+          "self": 0.0001338,
+          "cumulative": 0.0001338
+        },
+        {
+          "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+          "line": 166,
+          "name": "__post_init__",
+          "calls": 2,
+          "self": 1.3300000000000001e-05,
+          "cumulative": 6.92e-05
+        }
+      ]
+    }
+  ],
+  "long_exposure": {
+    "seconds": 40,
+    "channels": 1,
+    "block_ms": 250,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 368.24485000033746,
+      "p95": 544.8696649993508,
+      "p99": 858.4731809994986
+    },
+    "wall_seconds": 59.943070699999225,
+    "states": 125320,
+    "span_references": 15175918,
+    "peak_retained_chunks": 160,
+    "peak_exposure_spans": 160,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 48230400,
+      "peak_working_set_bytes": 48975872
+    },
+    "last_borrowed_pcm_bytes": 48000,
+    "retained_ndarray_bytes": 0,
+    "first_positive_frame": 990144,
+    "expected_first_positive_frame": 990144,
+    "max_ode_absolute_error": 1.2468961418932167e-09,
+    "last_exposure": 0.7285344380947029,
+    "derived_first_positive_frame": 990144,
+    "derived_state_count": 125320,
+    "retained_all_160_chunks": true,
+    "final_evidence_coverage": "PASS"
+  },
+  "stress": {
+    "status": "NOT COMPLETED - declared wall budget",
+    "exception": null,
+    "requested_frames": 240000,
+    "completed_frames": 26112,
+    "completed_audio_seconds": 0.544,
+    "wall_seconds": 240.07631290000063,
+    "cpu_seconds": 204.453125,
+    "states": 1691,
+    "published_evidence_references": 17326224,
+    "budget_seconds": 240,
+    "limits": {
+      "max_channels": 4,
+      "max_input_duration_ns": 250000000,
+      "max_raw_lookback_duration_ns": 100000000,
+      "max_retained_chunk_records": 300000,
+      "max_retained_source_spans": 600000,
+      "max_discontinuity_ids": 4000,
+      "max_states_per_operation": 8192,
+      "max_batch_span_references": 20000000,
+      "max_logical_state_bytes": 536870912,
+      "max_identity_utf8_bytes": 192,
+      "max_integer_bits": 128,
+      "max_frequency_knots": 32
+    },
+    "checkpoints": [
+      {
+        "frames": 4800,
+        "audio_seconds": 0.1,
+        "wall_seconds": 24.346523200001684,
+        "states": 300,
+        "published_evidence_references": 1549968,
+        "chunks": 4800,
+        "lineage": 0,
+        "raw_frames": 4800,
+        "process_latency_ms": {
+          "p50": 3.975949999585282,
+          "p95": 11.150619998625192,
+          "p99": 33.40879299699744,
+          "max": 144.09859999796026
+        },
+        "process_memory": {
+          "working_set_bytes": 50286592,
+          "peak_working_set_bytes": 50286592
+        }
+      },
+      {
+        "frames": 9600,
+        "audio_seconds": 0.2,
+        "wall_seconds": 74.40742339999997,
+        "states": 613,
+        "published_evidence_references": 5100048,
+        "chunks": 4800,
+        "lineage": 0,
+        "raw_frames": 4800,
+        "process_latency_ms": {
+          "p50": 7.950949999212753,
+          "p95": 26.372025001546717,
+          "p99": 63.294766998769845,
+          "max": 242.82880000100704
+        },
+        "process_memory": {
+          "working_set_bytes": 51441664,
+          "peak_working_set_bytes": 51441664
+        }
+      },
+      {
+        "frames": 14400,
+        "audio_seconds": 0.3,
+        "wall_seconds": 121.90163200000097,
+        "states": 927,
+        "published_evidence_references": 8658192,
+        "chunks": 4800,
+        "lineage": 0,
+        "raw_frames": 4800,
+        "process_latency_ms": {
+          "p50": 7.320750000872067,
+          "p95": 25.9133949988609,
+          "p99": 60.89817000174687,
+          "max": 518.3842000005825
+        },
+        "process_memory": {
+          "working_set_bytes": 51449856,
+          "peak_working_set_bytes": 51449856
+        }
+      },
+      {
+        "frames": 19200,
+        "audio_seconds": 0.4,
+        "wall_seconds": 170.34368990000075,
+        "states": 1240,
+        "published_evidence_references": 12216048,
+        "chunks": 4800,
+        "lineage": 0,
+        "raw_frames": 4800,
+        "process_latency_ms": {
+          "p50": 7.724800001597032,
+          "p95": 25.655835000543465,
+          "p99": 60.07104600052122,
+          "max": 379.4751000023098
+        },
+        "process_memory": {
+          "working_set_bytes": 51449856,
+          "peak_working_set_bytes": 51449856
+        }
+      },
+      {
+        "frames": 24000,
+        "audio_seconds": 0.5,
+        "wall_seconds": 219.36694390000048,
+        "states": 1553,
+        "published_evidence_references": 15766128,
+        "chunks": 4800,
+        "lineage": 0,
+        "raw_frames": 4800,
+        "process_latency_ms": {
+          "p50": 7.630899999639951,
+          "p95": 27.232290000029035,
+          "p99": 68.80005400191297,
+          "max": 305.3412000008393
+        },
+        "process_memory": {
+          "working_set_bytes": 51466240,
+          "peak_working_set_bytes": 51466240
+        }
+      }
+    ],
+    "final_chunks": 4800,
+    "final_lineage": 0,
+    "process_memory": {
+      "working_set_bytes": 51601408,
+      "peak_working_set_bytes": 51601408
+    }
+  },
+  "delivery": [
+    {
+      "block_frames": 480,
+      "states": 23,
+      "first_positive_endpoint": 288,
+      "first_positive_after_entry_ms": 3.5194,
+      "remaining_to_return_ms": 1.2444,
+      "caller_return_ms": 4.7638,
+      "mechanism_work_ms_excluding_aggregate": 1.5569,
+      "aggregate_assessment_ms": 1.7672,
+      "batch_construction_ms": 0.0058,
+      "clock_semantics": "actual AuditClock perf_counter_ns readings; instrumentation overhead included"
+    },
+    {
+      "block_frames": 4800,
+      "states": 300,
+      "first_positive_endpoint": 288,
+      "first_positive_after_entry_ms": 1.4265,
+      "remaining_to_return_ms": 191.285,
+      "caller_return_ms": 192.7115,
+      "mechanism_work_ms_excluding_aggregate": 88.9574,
+      "aggregate_assessment_ms": 85.5904,
+      "batch_construction_ms": 0.0174,
+      "clock_semantics": "actual AuditClock perf_counter_ns readings; instrumentation overhead included"
+    },
+    {
+      "block_frames": 12000,
+      "states": 768,
+      "first_positive_endpoint": 288,
+      "first_positive_after_entry_ms": 1.0852,
+      "remaining_to_return_ms": 337.1617,
+      "caller_return_ms": 338.2469,
+      "mechanism_work_ms_excluding_aggregate": 153.2995,
+      "aggregate_assessment_ms": 153.6877,
+      "batch_construction_ms": 0.0684,
+      "clock_semantics": "actual AuditClock perf_counter_ns readings; instrumentation overhead included"
+    }
+  ],
+  "random_equivalence": {
+    "exact_equivalence": true,
+    "cases": 10,
+    "states": 18608,
+    "seconds_per_case": 0.5,
+    "partition_seed": 20261209,
+    "partition_frames": [
+      1,
+      37,
+      48,
+      240,
+      480,
+      960,
+      4800
+    ]
+  },
+  "sustained": [
+    {
+      "channels": 1,
+      "audio_window": 0,
+      "wall_seconds": 2.0065200999997614,
+      "latency_ms": {
+        "p50": 13.14364999961981,
+        "p95": 50.40475999812769,
+        "p99": 81.04219700187998,
+        "max": 138.00650000121095
+      },
+      "states": 3120,
+      "evidence_references": 82285,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 1,
+      "audio_window": 1,
+      "wall_seconds": 2.72608979999859,
+      "latency_ms": {
+        "p50": 18.34180000150809,
+        "p95": 76.7221549998794,
+        "p99": 91.5187979996337,
+        "max": 125.43600000208244
+      },
+      "states": 3133,
+      "evidence_references": 86563,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 1,
+      "audio_window": 2,
+      "wall_seconds": 2.2347921000000497,
+      "latency_ms": {
+        "p50": 18.458549999195384,
+        "p95": 47.46659499978704,
+        "p99": 61.79934799940391,
+        "max": 76.44620000064606
+      },
+      "states": 3134,
+      "evidence_references": 86613,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 1,
+      "audio_window": 3,
+      "wall_seconds": 1.7218848999982583,
+      "latency_ms": {
+        "p50": 11.034099999960745,
+        "p95": 52.25280500144436,
+        "p99": 72.30119500287415,
+        "max": 100.66419999930076
+      },
+      "states": 3133,
+      "evidence_references": 86624,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 1,
+      "audio_window": 4,
+      "wall_seconds": 0.5265961000004609,
+      "latency_ms": {
+        "p50": 5.012199999328004,
+        "p95": 8.751324999684584,
+        "p99": 11.242913001078708,
+        "max": 11.798600000474835
+      },
+      "states": 3133,
+      "evidence_references": 86563,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 1,
+      "total_audio_seconds": 5,
+      "total_wall_seconds": 9.300011199997243,
+      "cpu_seconds": 4.3125,
+      "states": 15653,
+      "evidence_references": 428648,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 4,
+      "audio_window": 0,
+      "wall_seconds": 9.054507799999556,
+      "latency_ms": {
+        "p50": 67.86324999848148,
+        "p95": 212.6367950000713,
+        "p99": 481.6267019986118,
+        "max": 507.4064999971597
+      },
+      "states": 12480,
+      "evidence_references": 1283746,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 4,
+      "audio_window": 1,
+      "wall_seconds": 7.383286500000395,
+      "latency_ms": {
+        "p50": 66.82410000030359,
+        "p95": 149.4382699980633,
+        "p99": 233.3546969986128,
+        "max": 237.6509999994596
+      },
+      "states": 12532,
+      "evidence_references": 1351912,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 4,
+      "audio_window": 2,
+      "wall_seconds": 7.8118055000013555,
+      "latency_ms": {
+        "p50": 70.11040000179491,
+        "p95": 151.96659499724774,
+        "p99": 223.15998299898672,
+        "max": 289.59719999693334
+      },
+      "states": 12536,
+      "evidence_references": 1352676,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 4,
+      "audio_window": 3,
+      "wall_seconds": 11.370384800000465,
+      "latency_ms": {
+        "p50": 86.80770000137272,
+        "p95": 220.80084999979587,
+        "p99": 252.17579600004703,
+        "max": 293.94350000075065
+      },
+      "states": 12532,
+      "evidence_references": 1352912,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 4,
+      "audio_window": 4,
+      "wall_seconds": 7.023947800000315,
+      "latency_ms": {
+        "p50": 66.37785000020813,
+        "p95": 122.78655500031162,
+        "p99": 200.92623000171525,
+        "max": 357.6461999982712
+      },
+      "states": 12532,
+      "evidence_references": 1351912,
+      "chunks": 10,
+      "lineage": 0,
+      "resource_outcome": "SUCCESS"
+    },
+    {
+      "channels": 4,
+      "total_audio_seconds": 5,
+      "total_wall_seconds": 42.705798400002095,
+      "cpu_seconds": 30.640625,
+      "states": 62612,
+      "evidence_references": 6693158,
+      "resource_outcome": "SUCCESS"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "phase": "baseline",
+    "channels": 1,
+    "spans": 18638,
+    "uuid_eq": 1096455,
+    "uuid_hash": 723903,
+    "due": 36678
+  },
+  {
+    "phase": "baseline",
+    "channels": 4,
+    "spans": 200432,
+    "uuid_eq": 12563545,
+    "uuid_hash": 5125572,
+    "due": 539052
+  },
+  {
+    "phase": "opt01",
+    "channels": 1,
+    "spans": 18638,
+    "uuid_eq": 209898,
+    "uuid_hash": 266458,
+    "due": 36678
+  },
+  {
+    "phase": "opt01",
+    "channels": 4,
+    "spans": 200432,
+    "uuid_eq": 9017317,
+    "uuid_hash": 3295792,
+    "due": 539052
+  },
+  {
+    "phase": "opt02",
+    "channels": 1,
+    "spans": 7930,
+    "uuid_eq": 163588,
+    "uuid_hash": 175076,
+    "due": 36678
+  },
+  {
+    "phase": "opt02",
+    "channels": 4,
+    "spans": 44308,
+    "uuid_eq": 8290553,
+    "uuid_hash": 1975658,
+    "due": 539052
+  },
+  {
+    "phase": "opt04",
+    "channels": 1,
+    "spans": 7930,
+    "uuid_eq": 6440,
+    "uuid_hash": 5125,
+    "due": 36678
+  },
+  {
+    "phase": "opt04",
+    "channels": 4,
+    "spans": 44308,
+    "uuid_eq": 25457,
+    "uuid_hash": 13600,
+    "due": 539052
+  },
+  {
+    "phase": "opt05",
+    "channels": 1,
+    "spans": 7930,
+    "uuid_eq": 6440,
+    "uuid_hash": 5125,
+    "due": 6840
+  },
+  {
+    "phase": "opt05",
+    "channels": 4,
+    "spans": 44308,
+    "uuid_eq": 25457,
+    "uuid_hash": 13600,
+    "due": 27360
+  },
+  {
+    "phase": "opt03b",
+    "channels": 1,
+    "spans": 7930,
+    "uuid_eq": 6440,
+    "uuid_hash": 1255,
+    "due": 6840
+  },
+  {
+    "phase": "opt03b",
+    "channels": 4,
+    "spans": 44308,
+    "uuid_eq": 25457,
+    "uuid_hash": 1255,
+    "due": 27360
+  }
+]

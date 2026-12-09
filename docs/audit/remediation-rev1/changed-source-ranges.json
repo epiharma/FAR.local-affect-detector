@@ -1,0 +1,32 @@
+[
+  {
+    "file": "FAR.local-affect-detector/src/far_local_affect_detector/detector.py",
+    "function": "notify_discontinuity",
+    "start": 518,
+    "end": 587
+  },
+  {
+    "file": "FAR.local-affect-detector/src/far_local_affect_detector/contracts.py",
+    "function": "_validate_state",
+    "start": 78,
+    "end": 148
+  },
+  {
+    "file": "FAR.local-affect-detector/src/far_local_affect_detector/contracts.py",
+    "function": "_evidence_is_covered",
+    "start": 151,
+    "end": 171
+  },
+  {
+    "file": "FAR.contracts/src/far_contracts/sensory.py",
+    "function": "_validate",
+    "start": 224,
+    "end": 310
+  },
+  {
+    "file": "FAR.contracts/src/far_contracts/sensory.py",
+    "function": "_validate_unique_evidence",
+    "start": 313,
+    "end": 323
+  }
+]

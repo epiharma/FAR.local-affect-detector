@@ -1,0 +1,12 @@
+[
+  "FAR.local-affect-detector/docs/audit/audio-pain-detector-independent-technical-audit-rev1.md",
+  "FAR.local-affect-detector/docs/audit/audio-pain-detector-performance-profiling-rev1.md",
+  "FAR.local-affect-detector/docs/implementation-verification.md",
+  "FAR.local-affect-detector/docs/audit/audit_harness.py",
+  "FAR.local-affect-detector/docs/audit/independent-tests.json",
+  "FAR.local-affect-detector/docs/audit/baseline-reproduction.json",
+  "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-local-pain-streaming-state-design-rev1.md",
+  "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-audio-pain-streaming-state-implementation-proposal-rev1.md",
+  "FAR.intellectual-artifacts/FAR.core/docs/design/DESIGN-27-FAR-local-affect-detectors-design-rev3.md",
+  "FAR.intellectual-artifacts/FAR.core/docs/design/DESIGN-28-FAR-local-affect-detectors-design-rev4.md"
+]

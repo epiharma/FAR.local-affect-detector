@@ -1,0 +1,180 @@
+[
+  {
+    "channels": 1,
+    "audio_window": 0,
+    "wall_seconds": 2.205216800000926,
+    "latency_ms": {
+      "p50": 15.396000000691856,
+      "p95": 61.45154999958322,
+      "p99": 92.8542940018088,
+      "max": 102.58539999995264
+    },
+    "states": 3120,
+    "evidence_references": 82285,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 1,
+    "audio_window": 1,
+    "wall_seconds": 1.052210699999705,
+    "latency_ms": {
+      "p50": 9.562549999827752,
+      "p95": 18.12685500117368,
+      "p99": 29.492429000820284,
+      "max": 33.138500002678484
+    },
+    "states": 3133,
+    "evidence_references": 86563,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 1,
+    "audio_window": 2,
+    "wall_seconds": 1.8620970000010857,
+    "latency_ms": {
+      "p50": 14.841700000033597,
+      "p95": 48.78683499791805,
+      "p99": 55.48987699861773,
+      "max": 91.28599999894504
+    },
+    "states": 3134,
+    "evidence_references": 86613,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 1,
+    "audio_window": 3,
+    "wall_seconds": 2.7089414000001852,
+    "latency_ms": {
+      "p50": 19.925200000216137,
+      "p95": 72.17595000111031,
+      "p99": 83.15947799761513,
+      "max": 129.28140000076382
+    },
+    "states": 3133,
+    "evidence_references": 86624,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 1,
+    "audio_window": 4,
+    "wall_seconds": 0.6108024999994086,
+    "latency_ms": {
+      "p50": 4.579749996992177,
+      "p95": 15.75491499843338,
+      "p99": 18.93160099978572,
+      "max": 44.42420000123093
+    },
+    "states": 3133,
+    "evidence_references": 86563,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 1,
+    "total_audio_seconds": 5,
+    "total_wall_seconds": 8.586304799999198,
+    "cpu_seconds": 4.09375,
+    "states": 15653,
+    "evidence_references": 428648,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 4,
+    "audio_window": 0,
+    "wall_seconds": 6.903585300002305,
+    "latency_ms": {
+      "p50": 64.65980000029958,
+      "p95": 161.4285899986498,
+      "p99": 217.87627699777715,
+      "max": 325.6652000018221
+    },
+    "states": 12480,
+    "evidence_references": 1283746,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 4,
+    "audio_window": 1,
+    "wall_seconds": 8.876972500002012,
+    "latency_ms": {
+      "p50": 65.72500000038417,
+      "p95": 197.0631049993244,
+      "p99": 354.59456900269294,
+      "max": 364.17470000014873
+    },
+    "states": 12532,
+    "evidence_references": 1351912,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 4,
+    "audio_window": 2,
+    "wall_seconds": 7.080128500001592,
+    "latency_ms": {
+      "p50": 51.61874999976135,
+      "p95": 201.09960000063435,
+      "p99": 338.0004159985401,
+      "max": 341.36799999760115
+    },
+    "states": 12536,
+    "evidence_references": 1352676,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 4,
+    "audio_window": 3,
+    "wall_seconds": 7.747281100000691,
+    "latency_ms": {
+      "p50": 69.78939999862632,
+      "p95": 160.66861999861428,
+      "p99": 227.64926299918457,
+      "max": 255.2666000010504
+    },
+    "states": 12532,
+    "evidence_references": 1352912,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 4,
+    "audio_window": 4,
+    "wall_seconds": 6.525582499998563,
+    "latency_ms": {
+      "p50": 60.05329999970854,
+      "p95": 204.81288999835667,
+      "p99": 229.64941599948378,
+      "max": 261.35079999949085
+    },
+    "states": 12532,
+    "evidence_references": 1351912,
+    "chunks": 10,
+    "lineage": 0,
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "channels": 4,
+    "total_audio_seconds": 5,
+    "total_wall_seconds": 37.198505000000296,
+    "cpu_seconds": 27.3125,
+    "states": 62612,
+    "evidence_references": 6693158,
+    "resource_outcome": "SUCCESS"
+  }
+]

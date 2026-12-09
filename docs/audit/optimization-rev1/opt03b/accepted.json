@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "source": {
+    "FAR.contracts/src/far_contracts/clock.py": "6a9aaf12a30a24c7d11036783ed01cc7633602f3055f7b0829bc8276f2e5a160",
+    "FAR.contracts/src/far_contracts/detector.py": "c54679748b0c5f5c46ad7c1c98d09c492840d097f76de844ca1684f996f8284c",
+    "FAR.contracts/src/far_contracts/py.typed": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "FAR.contracts/src/far_contracts/sensitivity.py": "d2cf9881d8ba2c05c7ae34badf6561b5a970d7abf1e9de151f53177ad96d842d",
+    "FAR.contracts/src/far_contracts/sensory.py": "cdb9661210c1e3f1cadfc7d6151ad65b620a5b7adc90c3316f59d7cab40b912b",
+    "FAR.contracts/src/far_contracts/__init__.py": "ee399bc9ce651f9f32c01327397010257eb334910740a635597db71cad205013",
+    "FAR.local-affect-detector/src/far_local_affect_detector/contracts.py": "5a7b5ab6a518044c92bc076864e7b02fe9d16589b4771edfae1ab54d7a8d734f",
+    "FAR.local-affect-detector/src/far_local_affect_detector/detector.py": "38d35cf30a8e528125e34d9d66a82c886dbfe629237dee52b465a0093e5b4fc5",
+    "FAR.local-affect-detector/src/far_local_affect_detector/profile.py": "5214a16c30f552db58bc36e406aaf65b452b214ce2f3d04937e364dd84859667",
+    "FAR.local-affect-detector/src/far_local_affect_detector/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "FAR.local-affect-detector/src/far_local_affect_detector/_spectral.py": "597b9f154ab17ef8b4ce87473d8ff19357734b0585929b3736de96c260924ca9",
+    "FAR.local-affect-detector/src/far_local_affect_detector/__init__.py": "5e11bea25b2ed1c404b03741d06d8b7c7b6a9d5d3e3e710ed89da7e67e0538aa"
+  }
+}

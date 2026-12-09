@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "irregular-positive",
+    "seconds": 0.25,
+    "channels": 1,
+    "partition_seed": 92,
+    "wall_seconds": 0.1664624000004551,
+    "cpu_seconds": 0.15625,
+    "rtf": 1.501840655903775,
+    "states": 768,
+    "evidence_references": 16479,
+    "latency_ms": {
+      "p50": 3.6815500006923685,
+      "p95": 59.21490999917293,
+      "p99": 74.71690199778097,
+      "max": 78.59239999743295
+    },
+    "resource_outcome": "SUCCESS",
+    "retained_chunks": 12,
+    "lineage": 12,
+    "process_memory": {
+      "working_set_bytes": 48836608,
+      "peak_working_set_bytes": 48836608
+    }
+  },
+  {
+    "kind": "known-gap",
+    "seconds": 0.25,
+    "channels": 1,
+    "partition_seed": 92,
+    "wall_seconds": 0.1632196999998996,
+    "cpu_seconds": 0.125,
+    "rtf": 1.5316778550637808,
+    "states": 741,
+    "evidence_references": 11653,
+    "latency_ms": {
+      "p50": 3.2052499991550576,
+      "p95": 59.51336499911122,
+      "p99": 61.94115299887926,
+      "max": 62.54809999882127
+    },
+    "resource_outcome": "SUCCESS",
+    "retained_chunks": 11,
+    "lineage": 11,
+    "process_memory": {
+      "working_set_bytes": 49041408,
+      "peak_working_set_bytes": 49041408
+    }
+  },
+  {
+    "kind": "staggered-subsets",
+    "seconds": 0.25,
+    "channels": 2,
+    "partition_seed": 92,
+    "wall_seconds": 0.33286949999819626,
+    "cpu_seconds": 0.296875,
+    "rtf": 0.7510450792318152,
+    "states": 1536,
+    "evidence_references": 39971,
+    "latency_ms": {
+      "p50": 3.9359000002150424,
+      "p95": 67.28333999963066,
+      "p99": 78.69123799759109,
+      "max": 81.2601999969047
+    },
+    "resource_outcome": "SUCCESS",
+    "retained_chunks": 24,
+    "lineage": 24,
+    "process_memory": {
+      "working_set_bytes": 49717248,
+      "peak_working_set_bytes": 49717248
+    }
+  }
+]

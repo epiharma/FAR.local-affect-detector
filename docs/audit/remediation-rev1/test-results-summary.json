@@ -1,0 +1,15 @@
+{
+  "before_original": 42,
+  "before_independent_pass": 9,
+  "before_independent_fail": 5,
+  "after_original": 42,
+  "after_new_regressions": 18,
+  "after_total": 60,
+  "all_original_case_ids_preserved": true,
+  "targeted_final_command": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\remediation-rev1\\verification.py",
+    "targeted"
+  ]
+}

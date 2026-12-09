@@ -1,0 +1,42 @@
+{
+  "status": "NOT COMPLETED - wall budget",
+  "exception": null,
+  "requested_frames": 240000,
+  "completed_frames": 12664,
+  "completed_audio_seconds": 0.2638333333333333,
+  "wall_seconds": 120.00556169999982,
+  "budget_seconds": 120.0,
+  "states": 809,
+  "limits": {
+    "max_channels": 4,
+    "max_input_duration_ns": 250000000,
+    "max_raw_lookback_duration_ns": 100000000,
+    "max_retained_chunk_records": 300000,
+    "max_retained_source_spans": 600000,
+    "max_discontinuity_ids": 4000,
+    "max_states_per_operation": 8192,
+    "max_batch_span_references": 20000000,
+    "max_logical_state_bytes": 536870912,
+    "max_identity_utf8_bytes": 192,
+    "max_integer_bits": 128,
+    "max_frequency_knots": 32
+  },
+  "checkpoints": [
+    {
+      "frames": 4800,
+      "seconds": 0.1,
+      "wall": 10.189999700000044,
+      "states": 300,
+      "chunks": 4800,
+      "lineage": 0
+    },
+    {
+      "frames": 9600,
+      "seconds": 0.2,
+      "wall": 74.20723989999897,
+      "states": 613,
+      "chunks": 4800,
+      "lineage": 0
+    }
+  ]
+}

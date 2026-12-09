@@ -1,0 +1,81 @@
+{
+  "files_checked": 255,
+  "changed_files": [],
+  "head_changes": [],
+  "staging_changes": [],
+  "unexpected_new_files": [],
+  "status_changes": [],
+  "repos": {
+    "FAR.local-affect-detector": {
+      "head": null,
+      "new_files": [
+        "docs/audit/README.md",
+        "docs/audit/allocations.json",
+        "docs/audit/audio-pain-detector-independent-technical-audit-rev1.md",
+        "docs/audit/audio-pain-detector-performance-profiling-rev1.md",
+        "docs/audit/audit_harness-measured.py",
+        "docs/audit/audit_harness.py",
+        "docs/audit/baseline-reproduction.json",
+        "docs/audit/baseline.json",
+        "docs/audit/benchmark-matrix.csv",
+        "docs/audit/benchmark-matrix.json",
+        "docs/audit/clock_control.py",
+        "docs/audit/correctness-final.log",
+        "docs/audit/correctness-initial.log",
+        "docs/audit/correctness.log",
+        "docs/audit/cpu-profiles.json",
+        "docs/audit/delivery-latency.json",
+        "docs/audit/existing-tests-result.json",
+        "docs/audit/existing-tests.log",
+        "docs/audit/five-second-one-frame-stress.json",
+        "docs/audit/hardware.json",
+        "docs/audit/independent-tests-initial.json",
+        "docs/audit/independent-tests.json",
+        "docs/audit/integrity-verification.json",
+        "docs/audit/invalid-1ch-480f-pre0.pstats",
+        "docs/audit/latency.log",
+        "docs/audit/matrix.log",
+        "docs/audit/original-clock-control.json",
+        "docs/audit/original-clock-mono.pstats",
+        "docs/audit/packaging-and-test-inventory.json",
+        "docs/audit/pipeline-status.json",
+        "docs/audit/positive-1ch-4800f-pre5.pstats",
+        "docs/audit/profile-analysis.json",
+        "docs/audit/profiles.log",
+        "docs/audit/reviewed-artifacts.json",
+        "docs/audit/sample-edge-probes.json",
+        "docs/audit/sample_edges.py",
+        "docs/audit/silence-1ch-480f-pre0.pstats",
+        "docs/audit/silence-4ch-480f-pre0.pstats",
+        "docs/audit/source-index.json",
+        "docs/audit/stress.log",
+        "docs/audit/verify_baseline.py"
+      ]
+    },
+    "FAR.contracts": {
+      "head": "a450a8f54d104b046177f3eb429e8edeb7e35911",
+      "new_files": []
+    },
+    "FAR.clock": {
+      "head": "f87843acf00283df5fdf8c0e79523a43021d7a6d",
+      "new_files": []
+    },
+    "FAR.audio-salience-detector": {
+      "head": "1d0c556777ada5bcebb6186e258160a921e26d06",
+      "new_files": []
+    },
+    "FAR.thalamus": {
+      "head": "6e2c19b7547832170cfa1abe7535f7f6020fd79a",
+      "new_files": []
+    },
+    "FAR.core": {
+      "head": "4fc2dfd3bdf0ff1091c314f4dca45ddf1ddea37f",
+      "new_files": []
+    },
+    "FAR.intellectual-artifacts": {
+      "head": "9fd6347f5d20acef60e58dc60174d2a5359a2b18",
+      "new_files": []
+    }
+  },
+  "passed": true
+}

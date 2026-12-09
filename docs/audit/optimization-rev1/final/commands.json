@@ -1,0 +1,145 @@
+[
+  {
+    "name": "primary",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "primary",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 45.805871200002
+  },
+  {
+    "name": "sustained",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "sustained",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 53.61823770000046
+  },
+  {
+    "name": "matrix",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "matrix",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 179.52511370000138
+  },
+  {
+    "name": "irregular",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "irregular",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 2.3508685999986483
+  },
+  {
+    "name": "delivery",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "delivery",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 1.9211814000009326
+  },
+  {
+    "name": "edges",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "edges",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 2.8440619000029983
+  },
+  {
+    "name": "allocations",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "allocations",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 61.090102600002865
+  },
+  {
+    "name": "visits",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "visits",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 10.270807500000956
+  },
+  {
+    "name": "long-exposure",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\verify.py",
+      "long_exposure",
+      "after",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 63.46439409999948
+  },
+  {
+    "name": "random-before",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\random_equivalence.py",
+      "before"
+    ],
+    "returncode": 0,
+    "wall": 21.15908529999797
+  },
+  {
+    "name": "random-after",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\random_equivalence.py",
+      "after"
+    ],
+    "returncode": 0,
+    "wall": 14.60927989999982
+  },
+  {
+    "name": "stress",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "stress",
+      "final"
+    ],
+    "returncode": 0,
+    "wall": 241.95733570000084
+  }
+]

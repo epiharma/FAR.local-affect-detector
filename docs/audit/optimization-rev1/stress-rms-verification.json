@@ -1,0 +1,8 @@
+{
+  "samples": 48000,
+  "rms_dbfs": -70.0,
+  "expected_rms_dbfs": -70,
+  "peak_amplitude": 0.00044721359549995795,
+  "historical_corrected_harness_inspected": true,
+  "outcome": "PASS"
+}

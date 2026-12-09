@@ -1,0 +1,54 @@
+[
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-26-FAR-local-pain-bliss-design-rev1.md",
+    "lines": 135
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-26-FAR-local-affect-detectors-design-rev2.md",
+    "lines": 227
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-27-FAR-local-affect-detectors-design-rev3.md",
+    "lines": 233
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-28-FAR-local-affect-detectors-design-rev4.md",
+    "lines": 189
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-29-FAR-acoustic-pain-detector-algorithmic-specification-rev1.md",
+    "lines": 766
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-29-FAR-acoustic-pain-detector-implementation-readiness-review-rev1.md",
+    "lines": 255
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR-sensory-contracts-pre-implementation-audit-rev1.md",
+    "lines": 2162
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR-architecture-and-design-specification.md",
+    "lines": 1956
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-24-FAR-clock-design.md",
+    "lines": 188
+  },
+  {
+    "path": "FAR.local-affect-detector/docs/implementation-verification.md",
+    "lines": 233
+  },
+  {
+    "path": "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-local-pain-streaming-state-design-rev1.md",
+    "lines": 167
+  },
+  {
+    "path": "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-audio-pain-streaming-state-compatibility-assessment-rev1.md",
+    "lines": 148
+  },
+  {
+    "path": "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-audio-pain-streaming-state-implementation-proposal-rev1.md",
+    "lines": 413
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "frames": 4800,
+    "audio_seconds": 0.1,
+    "wall_seconds": 24.346523200001684,
+    "states": 300,
+    "published_evidence_references": 1549968,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 3.975949999585282,
+      "p95": 11.150619998625192,
+      "p99": 33.40879299699744,
+      "max": 144.09859999796026
+    },
+    "process_memory": {
+      "working_set_bytes": 50286592,
+      "peak_working_set_bytes": 50286592
+    }
+  },
+  {
+    "frames": 9600,
+    "audio_seconds": 0.2,
+    "wall_seconds": 74.40742339999997,
+    "states": 613,
+    "published_evidence_references": 5100048,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 7.950949999212753,
+      "p95": 26.372025001546717,
+      "p99": 63.294766998769845,
+      "max": 242.82880000100704
+    },
+    "process_memory": {
+      "working_set_bytes": 51441664,
+      "peak_working_set_bytes": 51441664
+    }
+  },
+  {
+    "frames": 14400,
+    "audio_seconds": 0.3,
+    "wall_seconds": 121.90163200000097,
+    "states": 927,
+    "published_evidence_references": 8658192,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 7.320750000872067,
+      "p95": 25.9133949988609,
+      "p99": 60.89817000174687,
+      "max": 518.3842000005825
+    },
+    "process_memory": {
+      "working_set_bytes": 51449856,
+      "peak_working_set_bytes": 51449856
+    }
+  },
+  {
+    "frames": 19200,
+    "audio_seconds": 0.4,
+    "wall_seconds": 170.34368990000075,
+    "states": 1240,
+    "published_evidence_references": 12216048,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 7.724800001597032,
+      "p95": 25.655835000543465,
+      "p99": 60.07104600052122,
+      "max": 379.4751000023098
+    },
+    "process_memory": {
+      "working_set_bytes": 51449856,
+      "peak_working_set_bytes": 51449856
+    }
+  },
+  {
+    "frames": 24000,
+    "audio_seconds": 0.5,
+    "wall_seconds": 219.36694390000048,
+    "states": 1553,
+    "published_evidence_references": 15766128,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 7.630899999639951,
+      "p95": 27.232290000029035,
+      "p99": 68.80005400191297,
+      "max": 305.3412000008393
+    },
+    "process_memory": {
+      "working_set_bytes": 51466240,
+      "peak_working_set_bytes": 51466240
+    }
+  }
+]

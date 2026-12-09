@@ -1,0 +1,14 @@
+[
+  {
+    "name": "primary",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final_experiments.py",
+      "primary",
+      "final"
+    ],
+    "returncode": 1,
+    "wall": 1.0238362999989477
+  }
+]

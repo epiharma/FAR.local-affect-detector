@@ -1,0 +1,140 @@
+{
+  "project": {
+    "build-system": {
+      "requires": [
+        "setuptools>=77"
+      ],
+      "build-backend": "setuptools.build_meta"
+    },
+    "project": {
+      "name": "far-local-affect-detector",
+      "version": "0.1.0.dev0",
+      "requires-python": ">=3.11",
+      "description": "Experimental uncalibrated Audio Pain streaming states",
+      "readme": "README.md",
+      "dependencies": [
+        "far-contracts==0.1.0.dev0",
+        "numpy>=1.26"
+      ]
+    },
+    "tool": {
+      "setuptools": {
+        "packages": {
+          "find": {
+            "where": [
+              "src"
+            ]
+          }
+        },
+        "package-data": {
+          "far_local_affect_detector": [
+            "py.typed"
+          ]
+        }
+      }
+    }
+  },
+  "isolated_import_returncode": 0,
+  "isolated_import_stdout": "isolated import/start/close passed\n",
+  "isolated_import_stderr": "",
+  "installed_far_contracts": null,
+  "tools": {
+    "setuptools": false,
+    "build": false,
+    "pytest": false
+  },
+  "python311_grammar": "PASS",
+  "actual_python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "test_inventory": {
+    "FAR.local-affect-detector\\tests\\test_detector.py": {
+      "test_functions": 17,
+      "assert_nodes": 0,
+      "unittest_assert_calls": 50,
+      "skip_markers": 0
+    },
+    "FAR.local-affect-detector\\tests\\test_numerics.py": {
+      "test_functions": 9,
+      "assert_nodes": 0,
+      "unittest_assert_calls": 30,
+      "skip_markers": 0
+    },
+    "FAR.local-affect-detector\\tests\\test_safety.py": {
+      "test_functions": 10,
+      "assert_nodes": 0,
+      "unittest_assert_calls": 49,
+      "skip_markers": 0
+    },
+    "FAR.contracts\\tests\\test_clock.py": {
+      "test_functions": 1,
+      "assert_nodes": 5,
+      "unittest_assert_calls": 0,
+      "skip_markers": 0
+    },
+    "FAR.contracts\\tests\\test_sensitivity.py": {
+      "test_functions": 5,
+      "assert_nodes": 6,
+      "unittest_assert_calls": 0,
+      "skip_markers": 0
+    },
+    "FAR.contracts\\tests\\test_sensory.py": {
+      "test_functions": 5,
+      "assert_nodes": 0,
+      "unittest_assert_calls": 21,
+      "skip_markers": 0
+    },
+    "FAR.clock\\tests\\test_audit_concurrency.py": {
+      "test_functions": 2,
+      "assert_nodes": 3,
+      "unittest_assert_calls": 0,
+      "skip_markers": 0
+    },
+    "FAR.clock\\tests\\test_audit_failures.py": {
+      "test_functions": 4,
+      "assert_nodes": 8,
+      "unittest_assert_calls": 0,
+      "skip_markers": 0
+    },
+    "FAR.clock\\tests\\test_audit_windows.py": {
+      "test_functions": 3,
+      "assert_nodes": 6,
+      "unittest_assert_calls": 1,
+      "skip_markers": 0
+    },
+    "FAR.clock\\tests\\test_clock.py": {
+      "test_functions": 12,
+      "assert_nodes": 28,
+      "unittest_assert_calls": 0,
+      "skip_markers": 0
+    },
+    "FAR.clock\\tests\\test_concurrency.py": {
+      "test_functions": 3,
+      "assert_nodes": 9,
+      "unittest_assert_calls": 0,
+      "skip_markers": 0
+    },
+    "FAR.clock\\tests\\test_sources.py": {
+      "test_functions": 6,
+      "assert_nodes": 7,
+      "unittest_assert_calls": 0,
+      "skip_markers": 0
+    }
+  },
+  "runtime_from_imports": [
+    "__future__",
+    "dataclasses",
+    "enum",
+    "uuid",
+    "far_contracts",
+    "far_contracts.detector",
+    "far_contracts.sensory",
+    "math",
+    "dataclasses",
+    "dataclasses",
+    "math",
+    "uuid",
+    "far_contracts",
+    "dataclasses",
+    "math",
+    "far_contracts"
+  ]
+}

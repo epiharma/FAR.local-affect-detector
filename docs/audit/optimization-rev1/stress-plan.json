@@ -1,0 +1,16 @@
+{
+  "declared_before_execution": true,
+  "budget_seconds": 240,
+  "requested_seconds": 5,
+  "sample_rate": 48000,
+  "partition_frames": 1,
+  "stimulus": ["1 s zero", "1 s 1 kHz RMS -70 dBFS", "1 s constant 0.8", "1 s 1 kHz RMS -70 dBFS", "1 s zero"],
+  "weak_phase_peak": "sqrt(2) * 10**(-70/20)",
+  "limit_overrides": {
+    "max_retained_chunk_records": 300000,
+    "max_retained_source_spans": 600000,
+    "max_batch_span_references": 20000000,
+    "max_logical_state_bytes": 536870912
+  },
+  "termination": "Finish all 240000 frames, explicit resource/processing failure, or 240 s wall budget checked between process calls. Record partial execution as NOT COMPLETED."
+}

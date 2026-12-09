@@ -1,0 +1,682 @@
+[
+  {
+    "kind": "positive",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 48,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.7098264000014751,
+    "cpu_seconds": 0.59375,
+    "rtf": 0.35219879114031327,
+    "latency_ms": {
+      "p50": 2.07725,
+      "p95": 6.2006549999999985,
+      "p99": 9.112325999999998,
+      "max": 13.8247
+    },
+    "states": 768,
+    "evidence_references": 241452,
+    "max_batch": 7,
+    "retained": [
+      {
+        "at_frame": 48,
+        "chunks": 1,
+        "lineage": 0,
+        "raw_frames": 48
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 250,
+        "lineage": 248,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 240,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.2548067000025185,
+    "cpu_seconds": 0.25,
+    "rtf": 0.981135896338397,
+    "latency_ms": {
+      "p50": 4.575,
+      "p95": 9.009894999999998,
+      "p99": 10.415416,
+      "max": 10.4799
+    },
+    "states": 768,
+    "evidence_references": 50895,
+    "max_batch": 19,
+    "retained": [
+      {
+        "at_frame": 240,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 240
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 50,
+        "lineage": 50,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 480,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.2106735999986995,
+    "cpu_seconds": 0.203125,
+    "rtf": 1.186669805811185,
+    "latency_ms": {
+      "p50": 7.6766,
+      "p95": 14.114759999999997,
+      "p99": 15.801751999999997,
+      "max": 16.2644
+    },
+    "states": 768,
+    "evidence_references": 26789,
+    "max_batch": 33,
+    "retained": [
+      {
+        "at_frame": 480,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 480
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 25,
+        "lineage": 25,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 960,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.22255419999783044,
+    "cpu_seconds": 0.203125,
+    "rtf": 1.1233218694701657,
+    "latency_ms": {
+      "p50": 14.2148,
+      "p95": 27.13462,
+      "p99": 27.633964,
+      "max": 27.7588
+    },
+    "states": 768,
+    "evidence_references": 14901,
+    "max_batch": 63,
+    "retained": [
+      {
+        "at_frame": 960,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 960
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 13,
+        "lineage": 13,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 4800,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.18374910000056843,
+    "cpu_seconds": 0.171875,
+    "rtf": 1.3605508816055514,
+    "latency_ms": {
+      "p50": 70.4973,
+      "p95": 73.61112,
+      "p99": 73.887904,
+      "max": 73.9571
+    },
+    "states": 768,
+    "evidence_references": 6109,
+    "max_batch": 313,
+    "retained": [
+      {
+        "at_frame": 4800,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 4800
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 3,
+        "lineage": 3,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 12000,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.22274489999836078,
+    "cpu_seconds": 0.203125,
+    "rtf": 1.1223601528108602,
+    "latency_ms": {
+      "p50": 221.3941,
+      "p95": 221.3941,
+      "p99": 221.3941,
+      "max": 221.3941
+    },
+    "states": 768,
+    "evidence_references": 4462,
+    "max_batch": 768,
+    "retained": [
+      {
+        "at_frame": 12000,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "silence",
+    "seconds": 1,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 480,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.836825599999429,
+    "cpu_seconds": 0.796875,
+    "rtf": 1.1949921226127431,
+    "latency_ms": {
+      "p50": 8.2327,
+      "p95": 10.992409999999998,
+      "p99": 13.130781000000004,
+      "max": 13.8417
+    },
+    "states": 3120,
+    "evidence_references": 82285,
+    "max_batch": 33,
+    "retained": [
+      {
+        "at_frame": 480,
+        "chunks": 1,
+        "lineage": 0,
+        "raw_frames": 480
+      },
+      {
+        "at_frame": 48000,
+        "chunks": 10,
+        "lineage": 0,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "silence",
+    "seconds": 1,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 2,
+    "block_frames": 480,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 2.117936599999666,
+    "cpu_seconds": 2.0,
+    "rtf": 0.4721576651539794,
+    "latency_ms": {
+      "p50": 20.63385,
+      "p95": 28.426819999999996,
+      "p99": 32.42882600000002,
+      "max": 35.8865
+    },
+    "states": 6240,
+    "evidence_references": 323671,
+    "max_batch": 66,
+    "retained": [
+      {
+        "at_frame": 480,
+        "chunks": 1,
+        "lineage": 0,
+        "raw_frames": 960
+      },
+      {
+        "at_frame": 48000,
+        "chunks": 10,
+        "lineage": 0,
+        "raw_frames": 9600
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "silence",
+    "seconds": 1,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 4,
+    "block_frames": 480,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 5.732329700000264,
+    "cpu_seconds": 5.53125,
+    "rtf": 0.17444914237922393,
+    "latency_ms": {
+      "p50": 57.86745,
+      "p95": 71.241375,
+      "p99": 83.86250800000009,
+      "max": 99.7726
+    },
+    "states": 12480,
+    "evidence_references": 1283746,
+    "max_batch": 132,
+    "retained": [
+      {
+        "at_frame": 480,
+        "chunks": 1,
+        "lineage": 0,
+        "raw_frames": 1920
+      },
+      {
+        "at_frame": 48000,
+        "chunks": 10,
+        "lineage": 0,
+        "raw_frames": 19200
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "weak",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 480,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.1980930999998236,
+    "cpu_seconds": 0.1875,
+    "rtf": 1.2620328522307067,
+    "latency_ms": {
+      "p50": 8.0473,
+      "p95": 10.00742,
+      "p99": 12.018435999999994,
+      "max": 12.6361
+    },
+    "states": 768,
+    "evidence_references": 17234,
+    "max_batch": 33,
+    "retained": [
+      {
+        "at_frame": 480,
+        "chunks": 1,
+        "lineage": 0,
+        "raw_frames": 480
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 10,
+        "lineage": 0,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "mixed",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 480,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.22775059999912628,
+    "cpu_seconds": 0.21875,
+    "rtf": 1.097691949004565,
+    "latency_ms": {
+      "p50": 8.739,
+      "p95": 13.84552,
+      "p99": 14.649283999999998,
+      "max": 14.8991
+    },
+    "states": 768,
+    "evidence_references": 26789,
+    "max_batch": 33,
+    "retained": [
+      {
+        "at_frame": 480,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 480
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 25,
+        "lineage": 25,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "transient",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 480,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.2470205999998143,
+    "cpu_seconds": 0.25,
+    "rtf": 1.0120613422531883,
+    "latency_ms": {
+      "p50": 9.5371,
+      "p95": 13.52988,
+      "p99": 17.71429199999999,
+      "max": 19.0167
+    },
+    "states": 768,
+    "evidence_references": 26789,
+    "max_batch": 33,
+    "retained": [
+      {
+        "at_frame": 480,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 480
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 25,
+        "lineage": 25,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "invalid",
+    "seconds": 0.25,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 480,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.09124900000097114,
+    "cpu_seconds": 0.09375,
+    "rtf": 2.739756052091961,
+    "latency_ms": {
+      "p50": 3.3199,
+      "p95": 5.578439999999999,
+      "p99": 5.972891999999999,
+      "max": 6.0693
+    },
+    "states": 549,
+    "evidence_references": 1696,
+    "max_batch": 22,
+    "retained": [
+      {
+        "at_frame": 480,
+        "chunks": 1,
+        "lineage": 0,
+        "raw_frames": 456
+      },
+      {
+        "at_frame": 12000,
+        "chunks": 1,
+        "lineage": 0,
+        "raw_frames": 456
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.1,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 4800,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.0718265000032261,
+    "cpu_seconds": 0.078125,
+    "rtf": 1.3922438096734282,
+    "latency_ms": {
+      "p50": 70.9545,
+      "p95": 70.9545,
+      "p99": 70.9545,
+      "max": 70.9545
+    },
+    "states": 300,
+    "evidence_references": 1500,
+    "max_batch": 300,
+    "retained": [
+      {
+        "at_frame": 4800,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.1,
+    "preload_seconds": 1,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 4800,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.08544459999757237,
+    "cpu_seconds": 0.078125,
+    "rtf": 1.1703489746905151,
+    "latency_ms": {
+      "p50": 84.9176,
+      "p95": 84.9176,
+      "p99": 84.9176,
+      "max": 84.9176
+    },
+    "states": 313,
+    "evidence_references": 6909,
+    "max_batch": 313,
+    "retained": [
+      {
+        "at_frame": 52800,
+        "chunks": 11,
+        "lineage": 11,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.1,
+    "preload_seconds": 5,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 4800,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.10944880000170087,
+    "cpu_seconds": 0.109375,
+    "rtf": 0.9136692224898397,
+    "latency_ms": {
+      "p50": 108.8239,
+      "p95": 108.8239,
+      "p99": 108.8239,
+      "max": 108.8239
+    },
+    "states": 314,
+    "evidence_references": 24913,
+    "max_batch": 314,
+    "retained": [
+      {
+        "at_frame": 244800,
+        "chunks": 51,
+        "lineage": 51,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.1,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 12000,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.09359360000235029,
+    "cpu_seconds": 0.078125,
+    "rtf": 1.0684491246996466,
+    "latency_ms": {
+      "p50": 91.9138,
+      "p95": 91.9138,
+      "p99": 91.9138,
+      "max": 91.9138
+    },
+    "states": 300,
+    "evidence_references": 1500,
+    "max_batch": 300,
+    "retained": [
+      {
+        "at_frame": 4800,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.1,
+    "preload_seconds": 1,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 12000,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.07952379999915138,
+    "cpu_seconds": 0.078125,
+    "rtf": 1.2574851805505665,
+    "latency_ms": {
+      "p50": 78.9151,
+      "p95": 78.9151,
+      "p99": 78.9151,
+      "max": 78.9151
+    },
+    "states": 313,
+    "evidence_references": 4209,
+    "max_batch": 313,
+    "retained": [
+      {
+        "at_frame": 52800,
+        "chunks": 5,
+        "lineage": 5,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.1,
+    "preload_seconds": 5,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 12000,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.08882230000017444,
+    "cpu_seconds": 0.09375,
+    "rtf": 1.1258433974328925,
+    "latency_ms": {
+      "p50": 87.9676,
+      "p95": 87.9676,
+      "p99": 87.9676,
+      "max": 87.9676
+    },
+    "states": 314,
+    "evidence_references": 11413,
+    "max_batch": 314,
+    "retained": [
+      {
+        "at_frame": 244800,
+        "chunks": 21,
+        "lineage": 21,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  }
+]

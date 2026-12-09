@@ -1,0 +1,364 @@
+[
+  {
+    "name": "independent_counts_all_rates_1_2_4_channels",
+    "status": "PASS",
+    "detail": [
+      [
+        8000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        8000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        8000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        16000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        16000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        16000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        24000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        24000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        24000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        44100,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        44100,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        44100,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        48000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        48000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        48000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        96000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        96000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        96000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "literal_approved_fixture",
+    "status": "PASS",
+    "detail": {
+      "matched": true
+    }
+  },
+  {
+    "name": "direct_dft_hann_parseval_independent_of_fft",
+    "status": "PASS",
+    "detail": {
+      "seed": 59,
+      "max_tolerance": 1e-13
+    }
+  },
+  {
+    "name": "forward_notification_accounts_for_entire_missing_interval",
+    "status": "PASS",
+    "detail": {
+      "rejected": true
+    }
+  },
+  {
+    "name": "late_contradiction_rejected_while_different_gap_open",
+    "status": "PASS",
+    "detail": {
+      "rejected": true
+    }
+  },
+  {
+    "name": "state_contract_rejects_foreign_contribution_provenance",
+    "status": "PASS",
+    "detail": {
+      "rejected": true
+    }
+  },
+  {
+    "name": "state_contract_excludes_identical_duplicate_spans",
+    "status": "PASS",
+    "detail": {
+      "rejected": true
+    }
+  },
+  {
+    "name": "occurrence_contract_excludes_duplicate_spans",
+    "status": "PASS",
+    "detail": {
+      "rejected": true
+    }
+  },
+  {
+    "name": "random_invalid_stereo_layout_partition_immutability",
+    "status": "PASS",
+    "detail": {
+      "seed": 20261209,
+      "partition_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "states": 580
+    }
+  },
+  {
+    "name": "independent_complement_channelmax_and_unknown",
+    "status": "PASS",
+    "detail": {
+      "complete": 0.5,
+      "partial_lower": 0.44000000000000006
+    }
+  },
+  {
+    "name": "fractional_exposure_and_terminal_exact_cover",
+    "status": "PASS",
+    "detail": {
+      "cells": 26,
+      "frames": 4410
+    }
+  },
+  {
+    "name": "concurrent_independent_instances",
+    "status": "PASS",
+    "detail": {
+      "states": 300
+    }
+  },
+  {
+    "name": "fault_injection_and_old_output_lifetime",
+    "status": "PASS",
+    "detail": {
+      "fail_stop": true,
+      "prior_unchanged": true
+    }
+  },
+  {
+    "name": "discontinuity_reason_matrix",
+    "status": "PASS",
+    "detail": [
+      [
+        "missing_data",
+        0.0007004557733272319
+      ],
+      [
+        "invalid_data",
+        0.0007004557733272319
+      ],
+      [
+        "source_restart",
+        0
+      ],
+      [
+        "source_reconfiguration",
+        0
+      ],
+      [
+        "source_unavailable",
+        0.0007004557733272319
+      ]
+    ]
+  }
+]

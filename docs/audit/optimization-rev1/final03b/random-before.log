@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "silence",
+    "rate": 48000,
+    "channels": 1,
+    "partition_frames": 4569,
+    "states": 1553,
+    "semantic_sha256": "5c11cbe4398100b3681839a5330450f63f0f481d96a04d6113aa95fe394b7b50",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "positive",
+    "rate": 48000,
+    "channels": 1,
+    "partition_frames": 4569,
+    "states": 1553,
+    "semantic_sha256": "66e93e88013eb98634e924593e552ef474b29478eff88159693c7d56884c98de",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "moderate",
+    "rate": 48000,
+    "channels": 1,
+    "partition_frames": 4569,
+    "states": 1553,
+    "semantic_sha256": "f23858857494fab804178b177623bf71a38182c6798af7bd6512e835194269a3",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "mixed",
+    "rate": 48000,
+    "channels": 2,
+    "partition_frames": 4569,
+    "states": 3106,
+    "semantic_sha256": "11a24b15b958a179b0fb3e19eaba62cc89d2d88db404c2533ba9f7d3a7131456",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "invalid",
+    "rate": 48000,
+    "channels": 2,
+    "partition_frames": 4569,
+    "states": 3074,
+    "semantic_sha256": "441866028bdfe8be1fc314504d689405538925a775da9b5945a51120ac07e605",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "moderate",
+    "rate": 44100,
+    "channels": 1,
+    "partition_frames": 2619,
+    "states": 1554,
+    "semantic_sha256": "8ed25f1840f28030e5b7d9637167dbd91420ee77cd59347b8049dffac4ec4635",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "transient",
+    "rate": 48000,
+    "channels": 1,
+    "partition_frames": 4569,
+    "states": 1553,
+    "semantic_sha256": "ee93bd202ab3123f6389565a275f4db9b3b88451423234414d9dedda8d9048cc",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "gaps",
+    "rate": 48000,
+    "channels": 1,
+    "partition_frames": 4569,
+    "states": 1553,
+    "semantic_sha256": "5c11cbe4398100b3681839a5330450f63f0f481d96a04d6113aa95fe394b7b50",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "large",
+    "rate": 48000,
+    "channels": 1,
+    "partition_frames": 4569,
+    "states": 1553,
+    "semantic_sha256": "27395791d895427fe61ccf334f420c22fb76ebad77f9faa30f52be77c437f967",
+    "timestamp_and_immutability_checks": "PASS"
+  },
+  {
+    "kind": "epoch",
+    "rate": 48000,
+    "channels": 1,
+    "partition_frames": 4569,
+    "states": 1556,
+    "semantic_sha256": "108f4cec643ad29ee8595855e6371fc2bb8313db040d29db4b6de3a92e64eed3",
+    "timestamp_and_immutability_checks": "PASS"
+  }
+]

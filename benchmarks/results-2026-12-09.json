@@ -1,0 +1,107 @@
+{
+  "host": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "runs": [
+    {
+      "seconds": 1,
+      "channels": 1,
+      "block_ms": 10,
+      "traced": false,
+      "process_ms_percentiles": {
+        "p50": 9.815400000661612,
+        "p95": 16.83472000086112,
+        "p99": 18.647282000019917
+      },
+      "wall_seconds": 1.0725526999995054,
+      "states": 3120,
+      "span_references": 82285,
+      "peak_retained_chunks": 10,
+      "peak_exposure_spans": 0,
+      "traced_current_peak_bytes": null,
+      "process_memory": {
+        "working_set_bytes": 37416960,
+        "peak_working_set_bytes": 37416960
+      },
+      "last_borrowed_pcm_bytes": 1920,
+      "retained_ndarray_bytes": 0
+    },
+    {
+      "seconds": 1,
+      "channels": 4,
+      "block_ms": 10,
+      "traced": false,
+      "process_ms_percentiles": {
+        "p50": 60.875200000737095,
+        "p95": 75.31980499961719,
+        "p99": 78.14931800050545
+      },
+      "wall_seconds": 6.155817099999695,
+      "states": 12480,
+      "span_references": 1283746,
+      "peak_retained_chunks": 10,
+      "peak_exposure_spans": 0,
+      "traced_current_peak_bytes": null,
+      "process_memory": {
+        "working_set_bytes": 39112704,
+        "peak_working_set_bytes": 39112704
+      },
+      "last_borrowed_pcm_bytes": 7680,
+      "retained_ndarray_bytes": 0
+    },
+    {
+      "seconds": 1,
+      "channels": 1,
+      "block_ms": 10,
+      "traced": true,
+      "process_ms_percentiles": {
+        "p50": 28.084849999686412,
+        "p95": 38.854209998771694,
+        "p99": 40.536941999453134
+      },
+      "wall_seconds": 2.8896229000001767,
+      "states": 3120,
+      "span_references": 82285,
+      "peak_retained_chunks": 10,
+      "peak_exposure_spans": 0,
+      "traced_current_peak_bytes": [
+        225097,
+        426865
+      ],
+      "process_memory": {
+        "working_set_bytes": 38731776,
+        "peak_working_set_bytes": 39546880
+      },
+      "last_borrowed_pcm_bytes": 1920,
+      "retained_ndarray_bytes": 0
+    },
+    {
+      "seconds": 40,
+      "channels": 1,
+      "block_ms": 250,
+      "traced": false,
+      "process_ms_percentiles": {
+        "p50": 312.7142000003005,
+        "p95": 435.3237199996329,
+        "p99": 451.6965180004808
+      },
+      "wall_seconds": 48.957815000001574,
+      "states": 125320,
+      "span_references": 15175918,
+      "peak_retained_chunks": 160,
+      "peak_exposure_spans": 160,
+      "traced_current_peak_bytes": null,
+      "process_memory": {
+        "working_set_bytes": 43847680,
+        "peak_working_set_bytes": 45219840
+      },
+      "last_borrowed_pcm_bytes": 48000,
+      "retained_ndarray_bytes": 0,
+      "first_positive_frame": 990144,
+      "expected_first_positive_frame": 990144,
+      "max_ode_absolute_error": 1.2468961418932167e-09,
+      "last_exposure": 0.7285344380947029
+    }
+  ]
+}

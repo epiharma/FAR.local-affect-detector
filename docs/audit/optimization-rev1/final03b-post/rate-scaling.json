@@ -1,0 +1,116 @@
+[
+  {
+    "kind": "positive",
+    "seconds": 0.2,
+    "preload_seconds": 0,
+    "rate": 8000,
+    "channels": 1,
+    "block_frames": 80,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.07321330000195303,
+    "cpu_seconds": 0.078125,
+    "rtf": 2.7317440956037338,
+    "latency_ms": {
+      "p50": 3.1195,
+      "p95": 5.396230000000001,
+      "p99": 6.726685999999998,
+      "max": 7.0593
+    },
+    "states": 613,
+    "evidence_references": 18543,
+    "max_batch": 33,
+    "retained": [
+      {
+        "at_frame": 80,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 80
+      },
+      {
+        "at_frame": 1600,
+        "chunks": 20,
+        "lineage": 20,
+        "raw_frames": 800
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.2,
+    "preload_seconds": 0,
+    "rate": 16000,
+    "channels": 1,
+    "block_frames": 160,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.06466920000093523,
+    "cpu_seconds": 0.078125,
+    "rtf": 3.092662349265302,
+    "latency_ms": {
+      "p50": 2.95855,
+      "p95": 4.261145000000001,
+      "p99": 5.1935889999999985,
+      "max": 5.4267
+    },
+    "states": 613,
+    "evidence_references": 18543,
+    "max_batch": 33,
+    "retained": [
+      {
+        "at_frame": 160,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 160
+      },
+      {
+        "at_frame": 3200,
+        "chunks": 20,
+        "lineage": 20,
+        "raw_frames": 1600
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  },
+  {
+    "kind": "positive",
+    "seconds": 0.2,
+    "preload_seconds": 0,
+    "rate": 24000,
+    "channels": 1,
+    "block_frames": 240,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 0.07661939999889,
+    "cpu_seconds": 0.078125,
+    "rtf": 2.610304961966518,
+    "latency_ms": {
+      "p50": 3.25595,
+      "p95": 6.695300000000002,
+      "p99": 8.496499999999996,
+      "max": 8.9468
+    },
+    "states": 613,
+    "evidence_references": 18543,
+    "max_batch": 33,
+    "retained": [
+      {
+        "at_frame": 240,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 240
+      },
+      {
+        "at_frame": 4800,
+        "chunks": 20,
+        "lineage": 20,
+        "raw_frames": 2400
+      }
+    ],
+    "resource_outcome": "SUCCESS"
+  }
+]

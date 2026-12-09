@@ -1,0 +1,130 @@
+[
+  {
+    "channels": 1,
+    "seconds": 0.1,
+    "executed_loop_body_visits": {
+      "buckets.setdefault(": 3712,
+      "for channels in wanted.get(": 1941,
+      "covered = span.start_frame": 1149
+    },
+    "workload": {
+      "kind": "silence",
+      "seconds": 0.1,
+      "preload_seconds": 0,
+      "rate": 48000,
+      "channels": 1,
+      "block_frames": 480,
+      "layout": "interleaved",
+      "traced": false,
+      "profiled": false,
+      "wall_seconds": 0.8219147000017983,
+      "cpu_seconds": 0.234375,
+      "rtf": 0.1216671267709182,
+      "latency_ms": {
+        "p50": 60.48255,
+        "p95": 170.37964999999994,
+        "p99": 189.77033,
+        "max": 194.618
+      },
+      "states": 300,
+      "evidence_references": 4345,
+      "max_batch": 33,
+      "retained": [
+        {
+          "at_frame": 480,
+          "chunks": 1,
+          "lineage": 0,
+          "raw_frames": 480
+        },
+        {
+          "at_frame": 4800,
+          "chunks": 10,
+          "lineage": 0,
+          "raw_frames": 4800
+        }
+      ],
+      "resource_outcome": "SUCCESS"
+    },
+    "locations": [
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 270,
+        "meaning": "buckets.setdefault("
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+        "line": 226,
+        "meaning": "for channels in wanted.get("
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+        "line": 232,
+        "meaning": "covered = span.start_frame"
+      }
+    ]
+  },
+  {
+    "channels": 4,
+    "seconds": 0.1,
+    "executed_loop_body_visits": {
+      "buckets.setdefault(": 46726,
+      "for channels in wanted.get(": 53186,
+      "covered = span.start_frame": 15552
+    },
+    "workload": {
+      "kind": "silence",
+      "seconds": 0.1,
+      "preload_seconds": 0,
+      "rate": 48000,
+      "channels": 4,
+      "block_frames": 480,
+      "layout": "interleaved",
+      "traced": false,
+      "profiled": false,
+      "wall_seconds": 1.6397417000007408,
+      "cpu_seconds": 1.546875,
+      "rtf": 0.06098521492742109,
+      "latency_ms": {
+        "p50": 147.037,
+        "p95": 273.16533999999996,
+        "p99": 290.174908,
+        "max": 294.4273
+      },
+      "states": 1200,
+      "evidence_references": 66496,
+      "max_batch": 132,
+      "retained": [
+        {
+          "at_frame": 480,
+          "chunks": 1,
+          "lineage": 0,
+          "raw_frames": 1920
+        },
+        {
+          "at_frame": 4800,
+          "chunks": 10,
+          "lineage": 0,
+          "raw_frames": 19200
+        }
+      ],
+      "resource_outcome": "SUCCESS"
+    },
+    "locations": [
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 270,
+        "meaning": "buckets.setdefault("
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+        "line": 226,
+        "meaning": "for channels in wanted.get("
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+        "line": 232,
+        "meaning": "covered = span.start_frame"
+      }
+    ]
+  }
+]

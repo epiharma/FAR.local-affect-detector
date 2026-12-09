@@ -1,0 +1,4 @@
+{
+  "command": "python -B FAR.local-affect-detector/tests/run_tests.py",
+  "returncode": 0
+}

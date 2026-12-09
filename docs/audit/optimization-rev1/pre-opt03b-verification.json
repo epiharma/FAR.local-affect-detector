@@ -1,0 +1,63 @@
+{
+  "opt01": {
+    "regressions": 63,
+    "independent": 14,
+    "exact_equivalence_states": 3573,
+    "phase_gate": "PASS"
+  },
+  "opt02": {
+    "regressions": 66,
+    "independent": 14,
+    "exact_equivalence_states": 3573,
+    "phase_gate": "PASS"
+  },
+  "opt04": {
+    "regressions": 68,
+    "independent": 14,
+    "exact_equivalence_states": 3573,
+    "phase_gate": "PASS"
+  },
+  "opt05": {
+    "regressions": 68,
+    "independent": 14,
+    "exact_equivalence_states": 3573,
+    "phase_gate": "PASS"
+  },
+  "constructors": {
+    "mutations": 1078,
+    "acceptance_equivalence": "PASS"
+  },
+  "extended_equivalence": {
+    "exact_equivalence": true,
+    "cases": 10,
+    "states": 18608,
+    "seconds_per_case": 0.5,
+    "partition_seed": 20261209,
+    "partition_frames": [
+      1,
+      37,
+      48,
+      240,
+      480,
+      960,
+      4800
+    ]
+  },
+  "complete_long_exposure": "PASS",
+  "sample_edges": 10,
+  "final_subprocesses": {
+    "count": 12,
+    "all_returned_zero": true
+  },
+  "post_subprocesses": {
+    "count": 4,
+    "all_returned_zero": true
+  },
+  "stress": {
+    "status": "NOT COMPLETED - declared wall budget",
+    "complete": false,
+    "independently_derived_prefix_states": 1691,
+    "passed": false
+  },
+  "repository_integrity": "PASS"
+}

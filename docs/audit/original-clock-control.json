@@ -1,0 +1,2109 @@
+{
+  "runs": [
+    {
+      "seconds": 1,
+      "channels": 1,
+      "block_ms": 10,
+      "traced": false,
+      "process_ms_percentiles": {
+        "p50": 26.16594999926747,
+        "p95": 39.42682500164665,
+        "p99": 53.240853999705124
+      },
+      "wall_seconds": 2.7890795999992406,
+      "states": 3120,
+      "span_references": 82285,
+      "peak_retained_chunks": 10,
+      "peak_exposure_spans": 0,
+      "traced_current_peak_bytes": null,
+      "process_memory": {
+        "working_set_bytes": 34672640,
+        "peak_working_set_bytes": 34672640
+      },
+      "last_borrowed_pcm_bytes": 1920,
+      "retained_ndarray_bytes": 0
+    },
+    {
+      "seconds": 1,
+      "channels": 1,
+      "block_ms": 10,
+      "traced": false,
+      "process_ms_percentiles": {
+        "p50": 29.030699999566423,
+        "p95": 40.99427999917679,
+        "p99": 53.58204599844612
+      },
+      "wall_seconds": 2.967159799998626,
+      "states": 3120,
+      "span_references": 82285,
+      "peak_retained_chunks": 10,
+      "peak_exposure_spans": 0,
+      "traced_current_peak_bytes": null,
+      "process_memory": {
+        "working_set_bytes": 34816000,
+        "peak_working_set_bytes": 34816000
+      },
+      "last_borrowed_pcm_bytes": 1920,
+      "retained_ndarray_bytes": 0
+    }
+  ],
+  "profiled_result": {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 81.91980000083277,
+      "p95": 104.28623999960108,
+      "p99": 108.69337799984352
+    },
+    "wall_seconds": 8.215548299998773,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 35332096,
+      "peak_working_set_bytes": 35332096
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0
+  },
+  "trace_hook": "None",
+  "profile_hook_after": "None",
+  "functions": [
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 221,
+      "name": "_spans",
+      "calls": 3120,
+      "self_seconds": 0.7817373000000001,
+      "cumulative_seconds": 1.8920638
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 291,
+      "name": "__eq__",
+      "calls": 932792,
+      "self_seconds": 0.6371084,
+      "cumulative_seconds": 0.8992359000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 78,
+      "name": "_validate_state",
+      "calls": 10586,
+      "self_seconds": 0.5964028,
+      "cumulative_seconds": 1.1098384000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 224,
+      "name": "_validate",
+      "calls": 25779,
+      "self_seconds": 0.5283168,
+      "cumulative_seconds": 0.9937344
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.hash>",
+      "calls": 910557,
+      "self_seconds": 0.41077850000000005,
+      "cumulative_seconds": 0.5106166000000001
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 319,
+      "name": "__hash__",
+      "calls": 636911,
+      "self_seconds": 0.3957624,
+      "cumulative_seconds": 0.6106060000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 247,
+      "name": "_evaluate",
+      "calls": 3120,
+      "self_seconds": 0.35299260000000005,
+      "cumulative_seconds": 6.5392634
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1445,
+      "name": "fields",
+      "calls": 36981,
+      "self_seconds": 0.2707353,
+      "cumulative_seconds": 0.4256654
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.isinstance>",
+      "calls": 937560,
+      "self_seconds": 0.266529,
+      "cumulative_seconds": 0.266529
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 235,
+      "name": "_union",
+      "calls": 5117,
+      "self_seconds": 0.2621201,
+      "cumulative_seconds": 1.5046649
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 308,
+      "name": "_snapshot",
+      "calls": 3120,
+      "self_seconds": 0.2509967,
+      "cumulative_seconds": 3.1044834000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'update' of 'set' objects>",
+      "calls": 1000,
+      "self_seconds": 0.247234,
+      "cumulative_seconds": 0.6752175
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 347,
+      "name": "_drain",
+      "calls": 100,
+      "self_seconds": 0.14863590000000002,
+      "cumulative_seconds": 7.280509500000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 302,
+      "name": "_due",
+      "calls": 36678,
+      "self_seconds": 0.13339320000000002,
+      "cumulative_seconds": 0.2715654
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+      "line": 4,
+      "name": "spectrum",
+      "calls": 374,
+      "self_seconds": 0.1247709,
+      "cumulative_seconds": 0.2147927
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asarray>",
+      "calls": 3654,
+      "self_seconds": 0.11420240000000001,
+      "cumulative_seconds": 0.11420240000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.getattr>",
+      "calls": 251379,
+      "self_seconds": 0.11134540000000001,
+      "cumulative_seconds": 0.11136190000000001
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1460,
+      "name": "<genexpr>",
+      "calls": 249519,
+      "self_seconds": 0.1063623,
+      "cumulative_seconds": 0.1063623
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 1298,
+      "name": "__hash__",
+      "calls": 146252,
+      "self_seconds": 0.0980554,
+      "cumulative_seconds": 0.15681730000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 359,
+      "name": "_check_limits",
+      "calls": 3220,
+      "self_seconds": 0.0963349,
+      "cumulative_seconds": 0.24002720000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sorted>",
+      "calls": 8438,
+      "self_seconds": 0.09361130000000001,
+      "cumulative_seconds": 0.26756800000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reduce' of 'numpy.ufunc' objects>",
+      "calls": 3625,
+      "self_seconds": 0.07797660000000001,
+      "cumulative_seconds": 0.07797660000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.max>",
+      "calls": 80206,
+      "self_seconds": 0.0672301,
+      "cumulative_seconds": 0.1369378
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 123,
+      "name": "_now",
+      "calls": 6241,
+      "self_seconds": 0.0655061,
+      "cumulative_seconds": 0.23715000000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.len>",
+      "calls": 164059,
+      "self_seconds": 0.0623874,
+      "cumulative_seconds": 0.0623874
+    },
+    {
+      "file": "<string>",
+      "line": 26,
+      "name": "__hash__",
+      "calls": 63697,
+      "self_seconds": 0.061872800000000006,
+      "cumulative_seconds": 0.323766
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 335,
+      "name": "bytes",
+      "calls": 71646,
+      "self_seconds": 0.061065400000000006,
+      "cumulative_seconds": 0.10672730000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 58,
+      "name": "_raw_fft",
+      "calls": 374,
+      "self_seconds": 0.060852800000000005,
+      "cumulative_seconds": 0.0624142
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sum>",
+      "calls": 16100,
+      "self_seconds": 0.058669500000000006,
+      "cumulative_seconds": 0.153702
+    },
+    {
+      "file": "<string>",
+      "line": 27,
+      "name": "__hash__",
+      "calls": 63697,
+      "self_seconds": 0.0565818,
+      "cumulative_seconds": 0.08485190000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'get' of 'dict' objects>",
+      "calls": 56000,
+      "self_seconds": 0.053556000000000006,
+      "cumulative_seconds": 0.09049700000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 110,
+      "name": "<genexpr>",
+      "calls": 30805,
+      "self_seconds": 0.0498716,
+      "cumulative_seconds": 0.0585253
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 237,
+      "name": "<lambda>",
+      "calls": 44009,
+      "self_seconds": 0.0467662,
+      "cumulative_seconds": 0.11663770000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'to_bytes' of 'int' objects>",
+      "calls": 71646,
+      "self_seconds": 0.045661900000000005,
+      "cumulative_seconds": 0.045661900000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'append' of 'list' objects>",
+      "calls": 88643,
+      "self_seconds": 0.0450841,
+      "cumulative_seconds": 0.0450841
+    },
+    {
+      "file": "<string>",
+      "line": 12,
+      "name": "__eq__",
+      "calls": 14981,
+      "self_seconds": 0.0388326,
+      "cumulative_seconds": 0.061778900000000005
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 780,
+      "name": "<genexpr>",
+      "calls": 66241,
+      "self_seconds": 0.0369689,
+      "cumulative_seconds": 0.0369689
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 97,
+      "name": "__post_init__",
+      "calls": 18638,
+      "self_seconds": 0.0366914,
+      "cumulative_seconds": 0.7713239000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'values' of 'dict' objects>",
+      "calls": 50062,
+      "self_seconds": 0.0359376,
+      "cumulative_seconds": 0.0359376
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 46,
+      "name": "append",
+      "calls": 3120,
+      "self_seconds": 0.0344876,
+      "cumulative_seconds": 0.0795941
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 237,
+      "name": "<genexpr>",
+      "calls": 68814,
+      "self_seconds": 0.0330453,
+      "cumulative_seconds": 0.0330453
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 774,
+      "name": "uuid4",
+      "calls": 3223,
+      "self_seconds": 0.0312715,
+      "cumulative_seconds": 0.08115420000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 66,
+      "name": "_wrapreduction",
+      "calls": 3200,
+      "self_seconds": 0.0300563,
+      "cumulative_seconds": 0.1021996
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 221,
+      "name": "_integer",
+      "calls": 37877,
+      "self_seconds": 0.0280466,
+      "cumulative_seconds": 0.0280466
+    },
+    {
+      "file": "FAR.local-affect-detector/benchmarks/synthetic.py",
+      "line": 37,
+      "name": "run",
+      "calls": 1,
+      "self_seconds": 0.0271802,
+      "cumulative_seconds": 8.222364200000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 373,
+      "name": "<genexpr>",
+      "calls": 22540,
+      "self_seconds": 0.0257877,
+      "cumulative_seconds": 0.0257877
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.urandom>",
+      "calls": 3223,
+      "self_seconds": 0.0255538,
+      "cumulative_seconds": 0.0255538
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 253,
+      "name": "<genexpr>",
+      "calls": 38078,
+      "self_seconds": 0.024705,
+      "cumulative_seconds": 0.024705
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 107,
+      "name": "now",
+      "calls": 6241,
+      "self_seconds": 0.023988600000000002,
+      "cumulative_seconds": 0.10732760000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 101,
+      "name": "_current",
+      "calls": 6241,
+      "self_seconds": 0.021956200000000002,
+      "cumulative_seconds": 0.0702345
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.prod>",
+      "calls": 3120,
+      "self_seconds": 0.021248100000000002,
+      "cumulative_seconds": 0.0334121
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 776,
+      "name": "__iter__",
+      "calls": 9463,
+      "self_seconds": 0.0207558,
+      "cumulative_seconds": 0.0207558
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 342,
+      "name": "<lambda>",
+      "calls": 27637,
+      "self_seconds": 0.0203884,
+      "cumulative_seconds": 0.0572442
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.arange>",
+      "calls": 848,
+      "self_seconds": 0.0196925,
+      "cumulative_seconds": 0.0196925
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 94,
+      "name": "_read_source",
+      "calls": 6242,
+      "self_seconds": 0.0193113,
+      "cumulative_seconds": 0.0482932
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 114,
+      "name": "<genexpr>",
+      "calls": 30757,
+      "self_seconds": 0.0189064,
+      "cumulative_seconds": 0.0189064
+    },
+    {
+      "file": "FAR.local-affect-detector/benchmarks/synthetic.py",
+      "line": 54,
+      "name": "<genexpr>",
+      "calls": 21840,
+      "self_seconds": 0.0180384,
+      "cumulative_seconds": 0.0233094
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 327,
+      "name": "<genexpr>",
+      "calls": 19162,
+      "self_seconds": 0.017942700000000002,
+      "cumulative_seconds": 0.027967400000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 3011,
+      "name": "max",
+      "calls": 3120,
+      "self_seconds": 0.0176765,
+      "cumulative_seconds": 0.117521
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__enter__' of '_thread.lock' objects>",
+      "calls": 18727,
+      "self_seconds": 0.0174667,
+      "cumulative_seconds": 0.0174667
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.hasattr>",
+      "calls": 26381,
+      "self_seconds": 0.017216500000000003,
+      "cumulative_seconds": 0.017216500000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 47,
+      "name": "<genexpr>",
+      "calls": 21840,
+      "self_seconds": 0.0166735,
+      "cumulative_seconds": 0.022417100000000002
+    },
+    {
+      "file": "C:\\Python314\\Lib\\uuid.py",
+      "line": 267,
+      "name": "_from_int",
+      "calls": 3223,
+      "self_seconds": 0.0161952,
+      "cumulative_seconds": 0.0203686
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.fsum>",
+      "calls": 3120,
+      "self_seconds": 0.015505300000000001,
+      "cumulative_seconds": 0.0434727
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 442,
+      "name": "_ingest_slice",
+      "calls": 100,
+      "self_seconds": 0.0151953,
+      "cumulative_seconds": 8.0102543
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 379,
+      "name": "_trim",
+      "calls": 100,
+      "self_seconds": 0.014608200000000002,
+      "cumulative_seconds": 0.6900821
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 311,
+      "name": "_immutable",
+      "calls": 3600,
+      "self_seconds": 0.014294300000000001,
+      "cumulative_seconds": 0.0344389
+    },
+    {
+      "file": "<string>",
+      "line": 13,
+      "name": "__eq__",
+      "calls": 43063,
+      "self_seconds": 0.014069100000000001,
+      "cumulative_seconds": 0.014069100000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 115,
+      "name": "<genexpr>",
+      "calls": 21840,
+      "self_seconds": 0.0139865,
+      "cumulative_seconds": 0.0139865
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\sources.py",
+      "line": 30,
+      "name": "now_ns",
+      "calls": 6242,
+      "self_seconds": 0.0135537,
+      "cumulative_seconds": 0.0225804
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 19,
+      "name": "__post_init__",
+      "calls": 6340,
+      "self_seconds": 0.013304900000000001,
+      "cumulative_seconds": 0.20395690000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 123,
+      "name": "<genexpr>",
+      "calls": 19162,
+      "self_seconds": 0.012164000000000001,
+      "cumulative_seconds": 0.012164000000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__exit__' of '_thread.lock' objects>",
+      "calls": 18727,
+      "self_seconds": 0.011981100000000001,
+      "cumulative_seconds": 0.011981100000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 236,
+      "name": "<genexpr>",
+      "calls": 25360,
+      "self_seconds": 0.011798600000000001,
+      "cumulative_seconds": 0.011798600000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 121,
+      "name": "<genexpr>",
+      "calls": 21840,
+      "self_seconds": 0.011623600000000001,
+      "cumulative_seconds": 0.011623600000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 57,
+      "name": "timeline_id",
+      "calls": 6243,
+      "self_seconds": 0.0113197,
+      "cumulative_seconds": 0.0297753
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 84,
+      "name": "timeline_id",
+      "calls": 6243,
+      "self_seconds": 0.011143,
+      "cumulative_seconds": 0.018455600000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 61,
+      "name": "now",
+      "calls": 6241,
+      "self_seconds": 0.0107886,
+      "cumulative_seconds": 0.1181162
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 122,
+      "name": "<genexpr>",
+      "calls": 19162,
+      "self_seconds": 0.010140900000000001,
+      "cumulative_seconds": 0.010140900000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log1p>",
+      "calls": 16042,
+      "self_seconds": 0.010024700000000001,
+      "cumulative_seconds": 0.010024700000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log10>",
+      "calls": 5198,
+      "self_seconds": 0.0096495,
+      "cumulative_seconds": 0.0096495
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'bit_length' of 'int' objects>",
+      "calls": 13455,
+      "self_seconds": 0.0095759,
+      "cumulative_seconds": 0.0095759
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 98,
+      "name": "<genexpr>",
+      "calls": 8951,
+      "self_seconds": 0.009412100000000001,
+      "cumulative_seconds": 0.009412100000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 493,
+      "name": "process",
+      "calls": 100,
+      "self_seconds": 0.009185800000000001,
+      "cumulative_seconds": 8.0874232
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 366,
+      "name": "<genexpr>",
+      "calls": 6440,
+      "self_seconds": 0.0091772,
+      "cumulative_seconds": 0.011174900000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 39,
+      "name": "__post_init__",
+      "calls": 4244,
+      "self_seconds": 0.0091745,
+      "cumulative_seconds": 0.2138796
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 53,
+      "name": "__post_init__",
+      "calls": 3120,
+      "self_seconds": 0.009004700000000001,
+      "cumulative_seconds": 0.8336290000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 23,
+      "name": "__call__",
+      "calls": 9737,
+      "self_seconds": 0.008484400000000001,
+      "cumulative_seconds": 0.008484400000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 161,
+      "name": "_resource",
+      "calls": 24042,
+      "self_seconds": 0.0083906,
+      "cumulative_seconds": 0.0083906
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.isfinite>",
+      "calls": 14371,
+      "self_seconds": 0.0080146,
+      "cumulative_seconds": 0.0080146
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 31,
+      "name": "__post_init__",
+      "calls": 3120,
+      "self_seconds": 0.0075034,
+      "cumulative_seconds": 0.078546
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_helper.py",
+      "line": 180,
+      "name": "rfftfreq",
+      "calls": 374,
+      "self_seconds": 0.007482900000000001,
+      "cumulative_seconds": 0.010918800000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 319,
+      "name": "<genexpr>",
+      "calls": 3600,
+      "self_seconds": 0.006751200000000001,
+      "cumulative_seconds": 0.0273083
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 165,
+      "name": "_preflight",
+      "calls": 100,
+      "self_seconds": 0.0065449,
+      "cumulative_seconds": 0.0525122
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 376,
+      "name": "<genexpr>",
+      "calls": 6440,
+      "self_seconds": 0.006493100000000001,
+      "cumulative_seconds": 0.0079006
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\sources.py",
+      "line": 15,
+      "name": "_nonnegative_integer",
+      "calls": 6243,
+      "self_seconds": 0.0064026000000000005,
+      "cumulative_seconds": 0.0064026000000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.min>",
+      "calls": 4141,
+      "self_seconds": 0.0063676,
+      "cumulative_seconds": 0.0063676
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.isclose>",
+      "calls": 3120,
+      "self_seconds": 0.0056743,
+      "cumulative_seconds": 0.0056743
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'items' of 'dict' objects>",
+      "calls": 6622,
+      "self_seconds": 0.0056241,
+      "cumulative_seconds": 0.0056241
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 131,
+      "name": "_registration_preflight",
+      "calls": 100,
+      "self_seconds": 0.0054164,
+      "cumulative_seconds": 0.011758800000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'tolist' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self_seconds": 0.004942500000000001,
+      "cumulative_seconds": 0.004942500000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 103,
+      "name": "clock",
+      "calls": 12482,
+      "self_seconds": 0.004780700000000001,
+      "cumulative_seconds": 0.004780700000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method __new__ of type object at 0x00007FFEF2936D90>",
+      "calls": 3223,
+      "self_seconds": 0.0041734,
+      "cumulative_seconds": 0.0041734
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.expm1>",
+      "calls": 3370,
+      "self_seconds": 0.003978000000000001,
+      "cumulative_seconds": 0.003978000000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method from_bytes>",
+      "calls": 3223,
+      "self_seconds": 0.0039603,
+      "cumulative_seconds": 0.0039603
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 115,
+      "name": "limits",
+      "calls": 9873,
+      "self_seconds": 0.0036816,
+      "cumulative_seconds": 0.0036816
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'repeat' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self_seconds": 0.0026795,
+      "cumulative_seconds": 0.0026795
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sum' of 'numpy.ndarray' objects>",
+      "calls": 421,
+      "self_seconds": 0.0026549,
+      "cumulative_seconds": 0.0126005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy._core._multiarray_umath.interp>",
+      "calls": 80,
+      "self_seconds": 0.0025161000000000003,
+      "cumulative_seconds": 0.0025161000000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 324,
+      "name": "rfft",
+      "calls": 374,
+      "self_seconds": 0.0025046,
+      "cumulative_seconds": 0.06545440000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 748,
+      "name": "dot",
+      "calls": 3494,
+      "self_seconds": 0.0022326,
+      "cumulative_seconds": 0.0022326
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 3006,
+      "name": "_max_dispatcher",
+      "calls": 3120,
+      "self_seconds": 0.0019876,
+      "cumulative_seconds": 0.0019876
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'astype' of 'numpy.ndarray' objects>",
+      "calls": 102,
+      "self_seconds": 0.0018575000000000002,
+      "cumulative_seconds": 0.0018575000000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 136,
+      "name": "<genexpr>",
+      "calls": 3222,
+      "self_seconds": 0.0018393,
+      "cumulative_seconds": 0.0018393
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 467,
+      "name": "<genexpr>",
+      "calls": 100,
+      "self_seconds": 0.0017934000000000001,
+      "cumulative_seconds": 0.0017934000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 111,
+      "name": "profile",
+      "calls": 3732,
+      "self_seconds": 0.0017120000000000002,
+      "cumulative_seconds": 0.0017120000000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 679,
+      "name": "flatnonzero",
+      "calls": 100,
+      "self_seconds": 0.0015954,
+      "cumulative_seconds": 0.0051436
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 242,
+      "name": "<genexpr>",
+      "calls": 1005,
+      "self_seconds": 0.0014693,
+      "cumulative_seconds": 0.0019948
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.frombuffer>",
+      "calls": 100,
+      "self_seconds": 0.0014347000000000001,
+      "cumulative_seconds": 0.0014347000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 1538,
+      "name": "interp",
+      "calls": 80,
+      "self_seconds": 0.0013537,
+      "cumulative_seconds": 0.0045152000000000005
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 392,
+      "name": "<genexpr>",
+      "calls": 2370,
+      "self_seconds": 0.0013419,
+      "cumulative_seconds": 0.0013419
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 95,
+      "name": "sensor_id",
+      "calls": 3220,
+      "self_seconds": 0.0013266,
+      "cumulative_seconds": 0.0013266
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 48,
+      "name": "_wrapfunc",
+      "calls": 200,
+      "self_seconds": 0.0013048,
+      "cumulative_seconds": 0.0050934000000000005
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 41,
+      "name": "__init__",
+      "calls": 101,
+      "self_seconds": 0.0012882,
+      "cumulative_seconds": 0.0012882
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_methods.py",
+      "line": 47,
+      "name": "_sum",
+      "calls": 421,
+      "self_seconds": 0.0012704,
+      "cumulative_seconds": 0.0099456
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 99,
+      "name": "detector_id",
+      "calls": 3120,
+      "self_seconds": 0.0012474,
+      "cumulative_seconds": 0.0012474
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.lib.array_utils.normalize_axis_index>",
+      "calls": 374,
+      "self_seconds": 0.0010957,
+      "cumulative_seconds": 0.0010957
+    },
+    {
+      "file": "C:\\Python314\\Lib\\dataclasses.py",
+      "line": 1468,
+      "name": "is_dataclass",
+      "calls": 600,
+      "self_seconds": 0.0010811,
+      "cumulative_seconds": 0.0017594000000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'extend' of 'list' objects>",
+      "calls": 200,
+      "self_seconds": 0.0010249,
+      "cumulative_seconds": 0.0010249
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2304,
+      "name": "sum",
+      "calls": 80,
+      "self_seconds": 0.0009019000000000001,
+      "cumulative_seconds": 0.0036467
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'encode' of 'str' objects>",
+      "calls": 1001,
+      "self_seconds": 0.0008782000000000001,
+      "cumulative_seconds": 0.0008782000000000001
+    },
+    {
+      "file": "<string>",
+      "line": 2,
+      "name": "__init__",
+      "calls": 102,
+      "self_seconds": 0.0008600000000000001,
+      "cumulative_seconds": 0.010781800000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1879,
+      "name": "ravel",
+      "calls": 100,
+      "self_seconds": 0.0008344,
+      "cumulative_seconds": 0.002007
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 317,
+      "name": "<genexpr>",
+      "calls": 800,
+      "self_seconds": 0.0008312,
+      "cumulative_seconds": 0.0018180000000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.zeros>",
+      "calls": 100,
+      "self_seconds": 0.0008192000000000001,
+      "cumulative_seconds": 0.0008192000000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.exp>",
+      "calls": 250,
+      "self_seconds": 0.0007490000000000001,
+      "cumulative_seconds": 0.0007490000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 104,
+      "name": "__post_init__",
+      "calls": 2,
+      "self_seconds": 0.0006942000000000001,
+      "cumulative_seconds": 0.0024411000000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reshape' of 'numpy.ndarray' objects>",
+      "calls": 101,
+      "self_seconds": 0.000692,
+      "cumulative_seconds": 0.000692
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'nonzero' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self_seconds": 0.0006891,
+      "cumulative_seconds": 0.0006891
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 437,
+      "name": "repeat",
+      "calls": 100,
+      "self_seconds": 0.0006627,
+      "cumulative_seconds": 0.0045909
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 58,
+      "name": "__post_init__",
+      "calls": 200,
+      "self_seconds": 0.000615,
+      "cumulative_seconds": 0.0079051
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'tobytes' of 'numpy.ndarray' objects>",
+      "calls": 100,
+      "self_seconds": 0.0005276,
+      "cumulative_seconds": 0.0005276
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'ravel' of 'numpy.ndarray' objects>",
+      "calls": 102,
+      "self_seconds": 0.00048070000000000003,
+      "cumulative_seconds": 0.00048070000000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 119,
+      "name": "_active",
+      "calls": 100,
+      "self_seconds": 0.0004668,
+      "cumulative_seconds": 0.0005438
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+      "line": 74,
+      "name": "__post_init__",
+      "calls": 102,
+      "self_seconds": 0.0004554,
+      "cumulative_seconds": 0.009921800000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py",
+      "line": 270,
+      "name": "iscomplexobj",
+      "calls": 80,
+      "self_seconds": 0.0004511,
+      "cumulative_seconds": 0.0005328
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 74,
+      "name": "__post_init__",
+      "calls": 200,
+      "self_seconds": 0.00042330000000000004,
+      "cumulative_seconds": 0.0120964
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 46,
+      "name": "__post_init__",
+      "calls": 201,
+      "self_seconds": 0.0004155,
+      "cumulative_seconds": 0.0105717
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.__build_class__>",
+      "calls": 3,
+      "self_seconds": 0.000402,
+      "cumulative_seconds": 0.0007267
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 87,
+      "name": "__post_init__",
+      "calls": 200,
+      "self_seconds": 0.0003735,
+      "cumulative_seconds": 0.039704
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+      "line": 277,
+      "name": "<genexpr>",
+      "calls": 400,
+      "self_seconds": 0.00032980000000000005,
+      "cumulative_seconds": 0.00032980000000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asanyarray>",
+      "calls": 108,
+      "self_seconds": 0.00032230000000000003,
+      "cumulative_seconds": 0.00032230000000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+      "line": 116,
+      "name": "_fft_dispatcher",
+      "calls": 374,
+      "self_seconds": 0.00030890000000000003,
+      "cumulative_seconds": 0.00030890000000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 710,
+      "name": "result_type",
+      "calls": 748,
+      "self_seconds": 0.000291,
+      "cumulative_seconds": 0.000291
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method time.perf_counter>",
+      "calls": 202,
+      "self_seconds": 0.0002874,
+      "cumulative_seconds": 0.0002874
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1993,
+      "name": "nonzero",
+      "calls": 100,
+      "self_seconds": 0.0002795,
+      "cumulative_seconds": 0.0014447000000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 390,
+      "name": "<genexpr>",
+      "calls": 200,
+      "self_seconds": 0.0002717,
+      "cumulative_seconds": 0.0002717
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 188,
+      "name": "<genexpr>",
+      "calls": 198,
+      "self_seconds": 0.00026450000000000003,
+      "cumulative_seconds": 0.00026450000000000003
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\_layout.py",
+      "line": 42,
+      "name": "get_layout",
+      "calls": 1,
+      "self_seconds": 0.0002121,
+      "cumulative_seconds": 0.0002977
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+      "line": 15,
+      "name": "concentration",
+      "calls": 47,
+      "self_seconds": 0.00018470000000000002,
+      "cumulative_seconds": 0.00092
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 115,
+      "name": "empty_like",
+      "calls": 374,
+      "self_seconds": 0.00017470000000000002,
+      "cumulative_seconds": 0.00017470000000000002
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 388,
+      "name": "<genexpr>",
+      "calls": 100,
+      "self_seconds": 0.0001695,
+      "cumulative_seconds": 0.0001695
+    },
+    {
+      "file": "FAR.local-affect-detector/benchmarks/synthetic.py",
+      "line": 22,
+      "name": "process_memory",
+      "calls": 1,
+      "self_seconds": 0.00015800000000000002,
+      "cumulative_seconds": 0.0012145
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4714,
+      "name": "_quantile",
+      "calls": 1,
+      "self_seconds": 0.0001544,
+      "cumulative_seconds": 0.0007699
+    },
+    {
+      "file": "FAR.local-affect-detector/benchmarks/synthetic.py",
+      "line": 55,
+      "name": "<genexpr>",
+      "calls": 200,
+      "self_seconds": 0.0001398,
+      "cumulative_seconds": 0.0001675
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 59,
+      "name": "__init__",
+      "calls": 1,
+      "self_seconds": 0.0001341,
+      "cumulative_seconds": 0.0020851000000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 433,
+      "name": "_repeat_dispatcher",
+      "calls": 100,
+      "self_seconds": 0.00012450000000000002,
+      "cumulative_seconds": 0.00012450000000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "calls": 1,
+      "self_seconds": 0.00010580000000000001,
+      "cumulative_seconds": 0.00010580000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4052,
+      "name": "percentile",
+      "calls": 1,
+      "self_seconds": 0.00010140000000000001,
+      "cumulative_seconds": 0.0010683000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 209,
+      "name": "_bind",
+      "calls": 1,
+      "self_seconds": 9.82e-05,
+      "cumulative_seconds": 0.0004327
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.issubclass>",
+      "calls": 89,
+      "self_seconds": 9.55e-05,
+      "cumulative_seconds": 9.55e-05
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 271,
+      "name": "POINTER",
+      "calls": 1,
+      "self_seconds": 8.67e-05,
+      "cumulative_seconds": 8.83e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4679,
+      "name": "_get_indexes",
+      "calls": 1,
+      "self_seconds": 8.2e-05,
+      "cumulative_seconds": 0.00022740000000000003
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 7,
+      "name": "_finite",
+      "calls": 48,
+      "self_seconds": 8.19e-05,
+      "cumulative_seconds": 0.0001144
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.LoadLibrary>",
+      "calls": 2,
+      "self_seconds": 8.08e-05,
+      "cumulative_seconds": 8.08e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 107,
+      "name": "state",
+      "calls": 104,
+      "self_seconds": 7.98e-05,
+      "cumulative_seconds": 7.98e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 452,
+      "name": "<lambda>",
+      "calls": 100,
+      "self_seconds": 7.41e-05,
+      "cumulative_seconds": 7.41e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 675,
+      "name": "_flatnonzero_dispatcher",
+      "calls": 100,
+      "self_seconds": 6.93e-05,
+      "cumulative_seconds": 6.93e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 1534,
+      "name": "_interp_dispatcher",
+      "calls": 80,
+      "self_seconds": 6.280000000000001e-05,
+      "cumulative_seconds": 6.280000000000001e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2299,
+      "name": "_sum_dispatcher",
+      "calls": 80,
+      "self_seconds": 5.94e-05,
+      "cumulative_seconds": 5.94e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4582,
+      "name": "_lerp",
+      "calls": 1,
+      "self_seconds": 5.61e-05,
+      "cumulative_seconds": 5.61e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 128,
+      "name": "<genexpr>",
+      "calls": 36,
+      "self_seconds": 5.36e-05,
+      "cumulative_seconds": 0.00011530000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4639,
+      "name": "_quantile_ureduce_func",
+      "calls": 1,
+      "self_seconds": 5.2300000000000004e-05,
+      "cumulative_seconds": 0.0008308
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 488,
+      "name": "__getitem__",
+      "calls": 2,
+      "self_seconds": 5.13e-05,
+      "cumulative_seconds": 5.31e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1875,
+      "name": "_ravel_dispatcher",
+      "calls": 100,
+      "self_seconds": 5.0700000000000006e-05,
+      "cumulative_seconds": 5.0700000000000006e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 593,
+      "name": "close",
+      "calls": 1,
+      "self_seconds": 4.8400000000000004e-05,
+      "cumulative_seconds": 0.0001786
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1989,
+      "name": "_nonzero_dispatcher",
+      "calls": 100,
+      "self_seconds": 4.58e-05,
+      "cumulative_seconds": 4.58e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py",
+      "line": 350,
+      "name": "_unique1d",
+      "calls": 1,
+      "self_seconds": 4.39e-05,
+      "cumulative_seconds": 0.00010470000000000001
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 417,
+      "name": "__init__",
+      "calls": 2,
+      "self_seconds": 4.3e-05,
+      "cumulative_seconds": 0.0002904
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'any' of 'numpy.ndarray' objects>",
+      "calls": 3,
+      "self_seconds": 4.22e-05,
+      "cumulative_seconds": 0.00012090000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 167,
+      "name": "<genexpr>",
+      "calls": 26,
+      "self_seconds": 4.07e-05,
+      "cumulative_seconds": 6.53e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py",
+      "line": 171,
+      "name": "_is_type_dispatcher",
+      "calls": 80,
+      "self_seconds": 4.05e-05,
+      "cumulative_seconds": 4.05e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py",
+      "line": 145,
+      "name": "unique",
+      "calls": 1,
+      "self_seconds": 3.2000000000000005e-05,
+      "cumulative_seconds": 0.0001397
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 166,
+      "name": "__post_init__",
+      "calls": 2,
+      "self_seconds": 3.1700000000000005e-05,
+      "cumulative_seconds": 0.00016340000000000001
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 585,
+      "name": "_cleanup",
+      "calls": 1,
+      "self_seconds": 2.9900000000000002e-05,
+      "cumulative_seconds": 5.2000000000000004e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4500,
+      "name": "_quantile_unchecked",
+      "calls": 1,
+      "self_seconds": 2.9100000000000003e-05,
+      "cumulative_seconds": 0.0008896
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4522,
+      "name": "_quantile_is_valid",
+      "calls": 1,
+      "self_seconds": 2.78e-05,
+      "cumulative_seconds": 2.78e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 68,
+      "name": "__init__",
+      "calls": 1,
+      "self_seconds": 2.5900000000000003e-05,
+      "cumulative_seconds": 0.0001179
+    },
+    {
+      "file": "FAR.local-affect-detector/benchmarks/synthetic.py",
+      "line": 38,
+      "name": "<genexpr>",
+      "calls": 2,
+      "self_seconds": 2.5e-05,
+      "cumulative_seconds": 2.5e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 3815,
+      "name": "_ureduce",
+      "calls": 1,
+      "self_seconds": 2.4500000000000003e-05,
+      "cumulative_seconds": 0.0008605
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numerictypes.py",
+      "line": 475,
+      "name": "issubdtype",
+      "calls": 3,
+      "self_seconds": 2.4500000000000003e-05,
+      "cumulative_seconds": 5.9300000000000005e-05
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 481,
+      "name": "__getattr__",
+      "calls": 2,
+      "self_seconds": 2.4200000000000002e-05,
+      "cumulative_seconds": 8.240000000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sort' of 'numpy.ndarray' objects>",
+      "calls": 1,
+      "self_seconds": 2.26e-05,
+      "cumulative_seconds": 2.26e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 143,
+      "name": "<genexpr>",
+      "calls": 14,
+      "self_seconds": 2.19e-05,
+      "cumulative_seconds": 2.19e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 86,
+      "name": "_wrapreduction_any_all",
+      "calls": 1,
+      "self_seconds": 2.11e-05,
+      "cumulative_seconds": 4.89e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numerictypes.py",
+      "line": 293,
+      "name": "issubclass_",
+      "calls": 6,
+      "self_seconds": 2.1000000000000002e-05,
+      "cumulative_seconds": 3.33e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy._core._multiarray_umath._unique_hash>",
+      "calls": 1,
+      "self_seconds": 2.08e-05,
+      "cumulative_seconds": 2.08e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4558,
+      "name": "_get_gamma",
+      "calls": 1,
+      "self_seconds": 2e-05,
+      "cumulative_seconds": 2.39e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'partition' of 'numpy.ndarray' objects>",
+      "calls": 1,
+      "self_seconds": 1.9900000000000003e-05,
+      "cumulative_seconds": 1.9900000000000003e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'clear' of 'dict' objects>",
+      "calls": 5,
+      "self_seconds": 1.95e-05,
+      "cumulative_seconds": 1.95e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 132,
+      "name": "<lambda>",
+      "calls": 1,
+      "self_seconds": 1.84e-05,
+      "cumulative_seconds": 1.84e-05
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 436,
+      "name": "_load_library",
+      "calls": 2,
+      "self_seconds": 1.76e-05,
+      "cumulative_seconds": 9.84e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 111,
+      "name": "start",
+      "calls": 1,
+      "self_seconds": 1.73e-05,
+      "cumulative_seconds": 3.62e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2436,
+      "name": "any",
+      "calls": 1,
+      "self_seconds": 1.66e-05,
+      "cumulative_seconds": 6.55e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 149,
+      "name": "start",
+      "calls": 1,
+      "self_seconds": 1.4900000000000001e-05,
+      "cumulative_seconds": 0.0001942
+    },
+    {
+      "file": "FAR.local-affect-detector/benchmarks/synthetic.py",
+      "line": 27,
+      "name": "Counters",
+      "calls": 1,
+      "self_seconds": 1.3500000000000001e-05,
+      "cumulative_seconds": 1.3500000000000001e-05
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\__init__.py",
+      "line": 421,
+      "name": "_FuncPtr",
+      "calls": 2,
+      "self_seconds": 1.3500000000000001e-05,
+      "cumulative_seconds": 1.3500000000000001e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 77,
+      "name": "<genexpr>",
+      "calls": 2,
+      "self_seconds": 1.34e-05,
+      "cumulative_seconds": 1.83e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.buffer_info>",
+      "calls": 10,
+      "self_seconds": 1.2600000000000001e-05,
+      "cumulative_seconds": 1.2600000000000001e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\sources.py",
+      "line": 26,
+      "name": "__init__",
+      "calls": 1,
+      "self_seconds": 1.1000000000000001e-05,
+      "cumulative_seconds": 1.2100000000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'flatten' of 'numpy.ndarray' objects>",
+      "calls": 2,
+      "self_seconds": 1.09e-05,
+      "cumulative_seconds": 1.09e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.sizeof>",
+      "calls": 11,
+      "self_seconds": 1.0500000000000001e-05,
+      "cumulative_seconds": 1.0500000000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'any' of 'numpy.generic' objects>",
+      "calls": 1,
+      "self_seconds": 9.600000000000001e-06,
+      "cumulative_seconds": 2.39e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_methods.py",
+      "line": 55,
+      "name": "_any",
+      "calls": 4,
+      "self_seconds": 9.4e-06,
+      "cumulative_seconds": 9.300000000000001e-05
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\_layout.py",
+      "line": 18,
+      "name": "round_up",
+      "calls": 11,
+      "self_seconds": 8.8e-06,
+      "cumulative_seconds": 8.8e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 75,
+      "name": "<genexpr>",
+      "calls": 7,
+      "self_seconds": 8.7e-06,
+      "cumulative_seconds": 1.02e-05
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 186,
+      "name": "__get__",
+      "calls": 6,
+      "self_seconds": 7.9e-06,
+      "cumulative_seconds": 1.2800000000000001e-05
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py",
+      "line": 107,
+      "name": "<genexpr>",
+      "calls": 4,
+      "self_seconds": 7.5e-06,
+      "cumulative_seconds": 7.5e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ma\\core.py",
+      "line": 6862,
+      "name": "is_masked",
+      "calls": 1,
+      "self_seconds": 6.6e-06,
+      "cumulative_seconds": 1.2100000000000001e-05
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1401,
+      "name": "_handle_fromlist",
+      "calls": 1,
+      "self_seconds": 5.600000000000001e-06,
+      "cumulative_seconds": 1.01e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.alignment>",
+      "calls": 10,
+      "self_seconds": 5e-06,
+      "cumulative_seconds": 5e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\enum.py",
+      "line": 1323,
+      "name": "value",
+      "calls": 6,
+      "self_seconds": 4.9000000000000005e-06,
+      "cumulative_seconds": 4.9000000000000005e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ma\\core.py",
+      "line": 1400,
+      "name": "getmask",
+      "calls": 1,
+      "self_seconds": 4.5e-06,
+      "cumulative_seconds": 5.500000000000001e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\_layout.py",
+      "line": 325,
+      "name": "padding_spec",
+      "calls": 11,
+      "self_seconds": 4.5e-06,
+      "cumulative_seconds": 4.5e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'startswith' of 'str' objects>",
+      "calls": 2,
+      "self_seconds": 3.1000000000000004e-06,
+      "cumulative_seconds": 3.1000000000000004e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'add' of 'set' objects>",
+      "calls": 1,
+      "self_seconds": 2.9e-06,
+      "cumulative_seconds": 2.9e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.callable>",
+      "calls": 2,
+      "self_seconds": 2.8000000000000003e-06,
+      "cumulative_seconds": 2.8000000000000003e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'clear' of 'set' objects>",
+      "calls": 1,
+      "self_seconds": 2.6e-06,
+      "cumulative_seconds": 2.6e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 434,
+      "name": "_fragment",
+      "calls": 1,
+      "self_seconds": 2.4000000000000003e-06,
+      "cumulative_seconds": 2.4000000000000003e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2431,
+      "name": "_any_dispatcher",
+      "calls": 1,
+      "self_seconds": 2.3e-06,
+      "cumulative_seconds": 2.3e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'join' of 'str' objects>",
+      "calls": 1,
+      "self_seconds": 2.3e-06,
+      "cumulative_seconds": 2.3e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _ctypes.byref>",
+      "calls": 1,
+      "self_seconds": 2.3e-06,
+      "cumulative_seconds": 2.3e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method nt.fspath>",
+      "calls": 2,
+      "self_seconds": 2.2e-06,
+      "cumulative_seconds": 2.2e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'wrap' of 'numpy._core._multiarray_umath._array_converter' objects>",
+      "calls": 1,
+      "self_seconds": 2.0000000000000003e-06,
+      "cumulative_seconds": 2.0000000000000003e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.setattr>",
+      "calls": 2,
+      "self_seconds": 2.0000000000000003e-06,
+      "cumulative_seconds": 2.0000000000000003e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 4047,
+      "name": "_percentile_dispatcher",
+      "calls": 1,
+      "self_seconds": 1.8000000000000001e-06,
+      "cumulative_seconds": 1.8000000000000001e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py",
+      "line": 131,
+      "name": "_unpack_tuple",
+      "calls": 1,
+      "self_seconds": 1.7e-06,
+      "cumulative_seconds": 2.2e-06
+    },
+    {
+      "file": "C:\\Python314\\Lib\\ctypes\\_layout.py",
+      "line": 27,
+      "name": "__init__",
+      "calls": 1,
+      "self_seconds": 1.1e-06,
+      "cumulative_seconds": 1.1e-06
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py",
+      "line": 139,
+      "name": "_unique_dispatcher",
+      "calls": 1,
+      "self_seconds": 7.000000000000001e-07,
+      "cumulative_seconds": 7.000000000000001e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+      "line": 599,
+      "name": "<lambda>",
+      "calls": 1,
+      "self_seconds": 7.000000000000001e-07,
+      "cumulative_seconds": 7.000000000000001e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py",
+      "line": 133,
+      "name": "<lambda>",
+      "calls": 1,
+      "self_seconds": 5.000000000000001e-07,
+      "cumulative_seconds": 5.000000000000001e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 197,
+      "name": "concatenate",
+      "calls": 1,
+      "self_seconds": 4.0000000000000003e-07,
+      "cumulative_seconds": 4.0000000000000003e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 54,
+      "name": "__init__",
+      "calls": 1,
+      "self_seconds": 4.0000000000000003e-07,
+      "cumulative_seconds": 4.0000000000000003e-07
+    },
+    {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.clock\\src\\far_clock\\clock.py",
+      "line": 80,
+      "name": "view",
+      "calls": 1,
+      "self_seconds": 3.0000000000000004e-07,
+      "cumulative_seconds": 3.0000000000000004e-07
+    }
+  ]
+}

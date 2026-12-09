@@ -1,0 +1,449 @@
+--- corrected-baseline/FAR.local-affect-detector/src/far_local_affect_detector/detector.py
++++ optimized/FAR.local-affect-detector/src/far_local_affect_detector/detector.py
+@@ -1,5 +1,7 @@
+ """Synchronous experimental streaming state detector; no transport or workers."""
+ from dataclasses import dataclass, field
++from bisect import bisect_right
++from heapq import heapify, heappop, heappush
+ from math import exp, expm1, log10, log1p, isfinite, fsum
+ from uuid import UUID, uuid4
+ import numpy as np
+@@ -17,12 +19,15 @@
+ from .profile import StreamingAudioPainProfile, AudioPainResourceLimits
+ from ._spectral import spectrum, concentration
+ 
++_UNMAPPED = EvidenceInterval(TemporalStatus.UNSYNCHRONIZED, None, None, None)
++
+ @dataclass
+ class _Lane:
+     cursor: int = 0
+     origin: int = 0
+     raw: list = field(default_factory=list)
+-    ids: list = field(default_factory=list)
++    provenance: list = field(default_factory=list)
++    provenance_stops: list = field(default_factory=list)
+     run: int = 0
+     steps: dict = field(default_factory=dict)
+     previous: tuple | None = None
+@@ -42,10 +47,12 @@
+         super().__init__()
+         self.references = 0
+         self.logical_bytes = 64
++        self.validation_scratch = 0
+ 
+     def append(self, state):
+         refs = len(state.source_evidence) + sum((len(v.source_evidence) for v in state.mechanisms))
+         self.references += refs
++        self.validation_scratch = max(self.validation_scratch, 512 * refs)
+         self.logical_bytes += 512 + 512 * len(state.mechanisms) + 256 * len(state.source_evidence) + 32 * len(state.chunk_ids) + 16 * refs
+         super().append(state)
+ 
+@@ -221,19 +228,67 @@
+     def _spans(self, c, a, b):
+         lane = self._lanes[c]
+         out = []
+-        start = a
+-        uid = lane.ids[a - lane.origin]
+-        for i in range(a + 1, b):
+-            next_id = lane.ids[i - lane.origin]
+-            if next_id != uid:
+-                out.append(AudioEvidenceSpan(uid, self._registration, start, i, (c,)))
+-                uid = next_id
+-                start = i
+-        out.append(AudioEvidenceSpan(uid, self._registration, start, b, (c,)))
++        covered = a
++        index = bisect_right(lane.provenance_stops, a)
++        while index < len(lane.provenance):
++            start, stop, uid = lane.provenance[index]
++            if start >= b:
++                break
++            start, stop = max(a, start), min(b, stop)
++            if start != covered:
++                raise DetectorProcessingError('source index does not cover the analysis window')
++            out.append(AudioEvidenceSpan(uid, self._registration, start, stop, (c,)))
++            covered = stop
++            if covered == b:
++                break
++            index += 1
++        if covered != b:
++            raise DetectorProcessingError('source index does not cover the analysis window')
+         return tuple(out)
++
++    @staticmethod
++    def _index_source(lane, start, stop, chunk_id):
++        if lane.provenance and lane.provenance[-1][1] == start and lane.provenance[-1][2] == chunk_id:
++            lane.provenance[-1] = (lane.provenance[-1][0], stop, chunk_id)
++            lane.provenance_stops[-1] = stop
++        else:
++            lane.provenance.append((start, stop, chunk_id))
++            lane.provenance_stops.append(stop)
+ 
+     @staticmethod
+     def _union(*groups):
++        # All ordinary detector evidence belongs to the same frozen registration.
++        # Keep the general path for mixed registrations (including fault probes).
++        first = next((span for group in groups for span in group), None)
++        if first is None:
++            return ()
++        registration = first.registration
++        if all(span.registration is registration for group in groups for span in group):
++            buckets = {}
++            for group in groups:
++                for span in group:
++                    buckets.setdefault((span.channel_ids, span.chunk_id.int), []).append(span)
++            out = []
++            for key in sorted(buckets):
++                spans = sorted(buckets[key], key=lambda span: (span.start_frame, span.stop_frame))
++                representative = spans[0]
++                start, stop = representative.start_frame, representative.stop_frame
++                for span in spans[1:]:
++                    if span.start_frame <= stop:
++                        stop = max(stop, span.stop_frame)
++                        if span.start_frame == start and span.stop_frame == stop:
++                            representative = span
++                        elif representative is not None and representative.stop_frame < stop:
++                            representative = None
++                    else:
++                        out.append(representative if representative is not None else AudioEvidenceSpan(spans[0].chunk_id, registration, start, stop, key[0]))
++                        representative = span
++                        start, stop = span.start_frame, span.stop_frame
++                out.append(representative if representative is not None else AudioEvidenceSpan(spans[0].chunk_id, registration, start, stop, key[0]))
++            for group in groups:
++                if type(group) is tuple and len(group) == len(out) and all(a is b for a,b in zip(group,out)):
++                    return group
++            return tuple(out)
+         spans = sorted(set((s for g in groups for s in g)), key=lambda s: (s.registration.source_id, s.registration.session_id, s.registration.epoch_id, s.channel_ids, s.chunk_id.bytes, s.start_frame, s.stop_frame))
+         out = []
+         for s in spans:
+@@ -296,7 +351,7 @@
+         t = self._now()
+         lane.steps[m] += 1
+         until = self._due(lane, m)
+-        self._values[m, c] = MechanismContribution(m, c, ContributionStatus.VALID, float(v), t, until, EvidenceInterval(TemporalStatus.UNSYNCHRONIZED, None, None, None), evidence)
++        self._values[m, c] = MechanismContribution(m, c, ContributionStatus.VALID, float(v), t, until, _UNMAPPED, evidence)
+         return self._snapshot(b, evidence)
+ 
+     def _due(self, lane, m):
+@@ -329,6 +384,7 @@
+         status = AssessmentStatus.COMPLETE if complete else AssessmentStatus.PARTIAL if valid else AssessmentStatus.UNAVAILABLE
+         evidence = self._union(trigger, *valid)
+         time = self._now()
++        chunk_ids = {span.chunk_id.int: span.chunk_id for span in evidence}
+         self._sequence += 1
+         return LocalPainState(
+             id=uuid4(), sensor_id=self.sensor_id, detector_id=self.detector_id,
+@@ -339,22 +395,31 @@
+             known_intensity_lower_bound=lower,
+             possible_intensity_upper_bound=lower if complete else 1.,
+             mechanisms=tuple(records),
+-            chunk_ids=tuple(sorted({s.chunk_id for s in evidence},key=lambda u:u.bytes)),
+-            evidence_interval=EvidenceInterval(TemporalStatus.UNSYNCHRONIZED,None,None,None),
++            chunk_ids=tuple(chunk_ids[key] for key in sorted(chunk_ids)),
++            evidence_interval=_UNMAPPED,
+             source_evidence=evidence,
+         )
+ 
+     def _drain(self, ends, output):
+-        while True:
+-            ready = [(self._due(lane, m), i, j, c, m) for j, (c, lane) in enumerate(self._lanes.items()) for i, m in enumerate(MechanismId) if self._due(lane, m) <= ends.get(c, lane.cursor)]
+-            if not ready:
+-                break
+-            end, _, _, c, m = min(ready)
++        # One ready item per channel/mechanism, with the original tie order.
++        # Rebuild at every drain boundary, so gaps/epochs need no cache repair.
++        ready = []
++        for j, (c, lane) in enumerate(self._lanes.items()):
++            for i, m in enumerate(MechanismId):
++                end = self._due(lane, m)
++                if end <= ends.get(c, lane.cursor):
++                    ready.append((end, i, j, c, m))
++        heapify(ready)
++        while ready:
++            end, i, j, c, m = heappop(ready)
+             lane = self._lanes[c]
+             N = max(1, (self._specs[m].schedule.window_ns * self._registration.sample_rate_hz + 500000000) // 1000000000)
+             start = (lane.run if lane.exposure_end is None else lane.exposure_end) if m is MechanismId.EXPOSURE else end - N
+             output.append(self._evaluate(c, m, start, end))
+             self._check_limits(output)
++            following = self._due(lane, m)
++            if following <= ends.get(c, lane.cursor):
++                heappush(ready, (following, i, j, c, m))
+ 
+     def _check_limits(self, output):
+         """Conservative logical admission charges; not allocator-specific RSS.
+@@ -373,7 +438,9 @@
+         window = max((s.schedule.window_ns for s in self._specs.values())) * rate // 1000000000 + 1
+         fft = 1 << (window - 1).bit_length()
+         scratch = 96 * fft + 64 * window
+-        size = 32768 + scratch + sum((len(l.raw) * 64 + 1024 for l in self._lanes.values())) + len(self._chunks) * 1024 + spans * 256 + len(self._notifications) * 2048 + len(self._gaps) * 1024 + len(self._epochs)*1024 + output.logical_bytes
++        # Additional conservative reserves for transient validation indexes and
++        # at most six heap entries per lane. No former charge is reduced.
++        size = 32768 + scratch + sum((len(l.raw) * 64 + len(l.provenance) * 256 + 1024 for l in self._lanes.values())) + len(self._chunks) * 1024 + spans * 256 + len(self._notifications) * 2048 + len(self._gaps) * 1024 + len(self._epochs)*1024 + output.logical_bytes + output.validation_scratch + 1536 * len(self._lanes)
+         self._resource(size <= L.max_logical_state_bytes, 'logical state capacity')
+ 
+     def _trim(self):
+@@ -382,15 +449,20 @@
+             keep = max(l.run, l.cursor - self.limits.max_raw_lookback_duration_ns * self._registration.sample_rate_hz // 1000000000)
+             n = max(0, keep - l.origin)
+             del l.raw[:n]
+-            del l.ids[:n]
+             l.origin += n
+-            used.update(l.ids)
+-            used.update((s.chunk_id for s in l.lineage))
++            retired = bisect_right(l.provenance_stops, l.origin)
++            del l.provenance[:retired]
++            del l.provenance_stops[:retired]
++            if l.provenance and l.provenance[0][0] < l.origin:
++                _, stop, uid = l.provenance[0]
++                l.provenance[0] = (l.origin, stop, uid)
++            used.update(uid.int for _, _, uid in l.provenance)
++            used.update((s.chunk_id.int for s in l.lineage))
+             if l.previous:
+-                used.update((s.chunk_id for s in l.previous[2]))
++                used.update((s.chunk_id.int for s in l.previous[2]))
+         for v in self._values.values():
+-            used.update((s.chunk_id for s in v.source_evidence))
+-        self._chunks = {k: v for k, v in self._chunks.items() if k in used}
++            used.update((s.chunk_id.int for s in v.source_evidence))
++        self._chunks = {k: v for k, v in self._chunks.items() if k.int in used}
+ 
+     def _gap(self, c, a, b, unknown=False):
+         l = self._lanes[c]
+@@ -413,7 +485,8 @@
+         l.gap_start = a
+         l.gap_stop = stop
+         l.raw.clear()
+-        l.ids.clear()
++        l.provenance.clear()
++        l.provenance_stops.clear()
+         l.origin = stop
+         l.run = stop
+         l.steps = {m: 0 for m in MechanismId}
+@@ -484,7 +557,7 @@
+                         lane.steps = {m:0 for m in MechanismId}
+                         lane.exposure_end = None
+                     lane.raw.extend(arrays[c][off+left:off+right].tolist())
+-                    lane.ids.extend([chunk_id]*(right-left))
++                    self._index_source(lane, a, b, chunk_id)
+                     lane.cursor = b
+             self._drain({c:self._lanes[c].cursor for c in channels},output)
+             self._trim()
+--- corrected-baseline/FAR.local-affect-detector/src/far_local_affect_detector/contracts.py
++++ optimized/FAR.local-affect-detector/src/far_local_affect_detector/contracts.py
+@@ -77,28 +77,20 @@
+ 
+ def _validate_state(x):
+     from math import isfinite, prod, isclose
+-    from dataclasses import fields
+-    for f in fields(x):
+-        v = getattr(x, f.name)
+-        if f.name in ('id', 'sensor_id', 'detector_id') and type(v) is not UUID:
+-            raise ValueError('UUID required')
+-        if f.name in ('known_intensity_lower_bound','possible_intensity_upper_bound') and v is None:
+-            raise ValueError('state bounds are required')
+-        if f.name in ('frontier_frame','sequence') or (f.name=='evaluated_at' and type(x) is LocalPainState):
+-            if type(v) is not int or v<0:raise ValueError('required coordinate/time missing')
+-        if f.name in ('intensity', 'value', 'known_intensity_lower_bound', 'possible_intensity_upper_bound') and v is not None and (type(v) not in (float, int) or (not 0 <= v <= 1) or not isfinite(v)):
+-            raise ValueError('invalid state intensity')
+-        if f.name in ('sequence', 'frontier_frame', 'supported_until_frame', 'evaluated_at', 'detected_at') and v is not None and (type(v) is not int or v < 0):
+-            raise ValueError('invalid coordinate/time')
+-        if f.name in ('mechanisms', 'chunk_ids', 'source_evidence', 'states') and type(v) is not tuple:
+-            raise ValueError('immutable tuple required')
++    _validate_scalars(x)
+     if type(x) is MechanismContribution:
+         if type(x.mechanism) is not MechanismId or type(x.status) is not ContributionStatus:
+             raise ValueError('invalid contribution type')
+         if type(x.channel_id) is not str or not x.channel_id or any(type(s) is not AudioEvidenceSpan or s.channel_ids!=(x.channel_id,) for s in x.source_evidence):
+             raise ValueError('invalid contributor evidence/channel')
+-        if len(set(x.source_evidence)) != len(x.source_evidence):
+-            raise ValueError('duplicate contributor evidence')
++        if x.source_evidence:
++            reg = x.source_evidence[0].registration
++            if all(s.registration is reg for s in x.source_evidence):
++                unique = {_span_key(s) for s in x.source_evidence}
++            else:
++                unique = set(x.source_evidence)
++            if len(unique) != len(x.source_evidence):
++                raise ValueError('duplicate contributor evidence')
+         if x.status is ContributionStatus.VALID:
+             if x.value is None or x.evaluated_at is None or x.supported_until_frame is None or (not x.source_evidence) or type(x.evidence_interval) is not EvidenceInterval:
+                 raise ValueError('valid contribution missing evidence')
+@@ -109,23 +101,30 @@
+             raise ValueError('invalid sequence/status')
+         if type(x.context) is not AudioEvaluationContext or type(x.evidence_interval) is not EvidenceInterval:
+             raise ValueError('invalid state context/interval')
+-        if any(type(s) is not AudioEvidenceSpan or s.registration!=x.context.registration for s in x.source_evidence):
++        reg = x.context.registration
++        if any(type(s) is not AudioEvidenceSpan or (s.registration is not reg and s.registration!=reg) for s in x.source_evidence):
+             raise ValueError('invalid state source evidence')
+-        aggregate_spans = set(x.source_evidence)
++        aggregate_spans = {_span_key(s) for s in x.source_evidence}
+         if len(aggregate_spans) != len(x.source_evidence):
+             raise ValueError('duplicate state source evidence')
+-        if not x.source_evidence or set(x.chunk_ids) != {s.chunk_id for s in x.source_evidence}:
++        if any(type(v) is not UUID for v in x.chunk_ids):
++            raise ValueError('invalid chunk identities')
++        chunk_keys = {v.int for v in x.chunk_ids}
++        if not x.source_evidence or chunk_keys != {s.chunk_id.int for s in x.source_evidence}:
+             raise ValueError('invalid evidence projection')
+-        if len(set(x.chunk_ids))!=len(x.chunk_ids) or any(type(v) is not UUID for v in x.chunk_ids):raise ValueError('invalid chunk identities')
++        if len(chunk_keys)!=len(x.chunk_ids):raise ValueError('invalid chunk identities')
+         if not x.mechanisms or any(type(v) is not MechanismContribution for v in x.mechanisms):raise ValueError('invalid mechanism records')
+         pairs={(v.mechanism,v.channel_id) for v in x.mechanisms};channels={v.channel_id for v in x.mechanisms}
+-        if len(pairs)!=len(x.mechanisms) or pairs!={(m,c) for m in MechanismId for c in channels} or not channels<=set(x.context.registration.channel_ids):raise ValueError('incomplete contributor roster')
++        if len(pairs)!=len(x.mechanisms) or pairs!={(m,c) for m in MechanismId for c in channels} or not channels<=set(reg.channel_ids):raise ValueError('incomplete contributor roster')
++        missing = []
+         for contribution in x.mechanisms:
+             for span in contribution.source_evidence:
+-                if span.registration != x.context.registration:
++                if span.registration is not reg and span.registration != reg:
+                     raise ValueError('contributor evidence outside state registration')
+-                if span not in aggregate_spans and not _evidence_is_covered(span, x.source_evidence):
+-                    raise ValueError('aggregate evidence does not cover contributor evidence')
++                if _span_key(span) not in aggregate_spans:
++                    missing.append(span)
++        if missing:
++            _validate_coverage(missing, x.source_evidence)
+         valid=[v for v in x.mechanisms if v.status is ContributionStatus.VALID]
+         expected=AssessmentStatus.COMPLETE if len(valid)==len(x.mechanisms) else AssessmentStatus.PARTIAL if valid else AssessmentStatus.UNAVAILABLE
+         if x.assessment is not expected:raise ValueError('inconsistent completeness')
+@@ -148,24 +147,94 @@
+         raise ValueError('wrong state family')
+ 
+ 
+-def _evidence_is_covered(required, aggregate):
+-    """Check interval coverage, including merged, adjacent or overlapping spans.
+-
+-    Source registration is checked by the caller. A range from another chunk
+-    or channel cannot satisfy a direct dependency at the same coordinates.
+-    No evidence is changed or retained by this constructor check.
+-    """
+-    intervals = sorted(
+-        (span.start_frame, span.stop_frame)
+-        for span in aggregate
+-        if span.chunk_id == required.chunk_id
+-        and all(channel in span.channel_ids for channel in required.channel_ids)
+-    )
+-    covered_until = required.start_frame
+-    for start, stop in intervals:
+-        if start > covered_until:
+-            break
+-        covered_until = max(covered_until, stop)
+-        if covered_until >= required.stop_frame:
+-            return True
+-    return False
++def _time(v, required=False):
++    if (required or v is not None) and (type(v) is not int or v < 0):
++        raise ValueError('invalid coordinate/time')
++
++
++def _unit(v, required=False):
++    from math import isfinite
++    if required and v is None:
++        raise ValueError('state bounds are required')
++    if v is not None and (type(v) not in (float, int) or not 0 <= v <= 1 or not isfinite(v)):
++        raise ValueError('invalid state intensity')
++
++
++def _tuple(v):
++    if type(v) is not tuple:
++        raise ValueError('immutable tuple required')
++
++
++def _validate_scalars(x):
++    if type(x) is AudioEvaluationContext:
++        _time(x.frontier_frame, True)
++        return
++    if type(x) is MechanismContribution:
++        _unit(x.value)
++        _time(x.evaluated_at)
++        _time(x.supported_until_frame)
++        _tuple(x.source_evidence)
++        return
++    if type(x) is AudioPainStateBatch:
++        _tuple(x.states)
++        return
++    if type(x) is LocalPainState:
++        if any(type(v) is not UUID for v in (x.id, x.sensor_id, x.detector_id)):
++            raise ValueError('UUID required')
++        _time(x.sequence, True)
++        _time(x.evaluated_at, True)
++        _time(x.detected_at)
++        _unit(x.intensity)
++        _unit(x.known_intensity_lower_bound, True)
++        _unit(x.possible_intensity_upper_bound, True)
++        _tuple(x.mechanisms)
++        _tuple(x.chunk_ids)
++        _tuple(x.source_evidence)
++        return
++    # Preserve the former reflective behavior for subclasses and other records.
++    from math import isfinite
++    from dataclasses import fields
++    for f in fields(x):
++        v = getattr(x, f.name)
++        if f.name in ('id', 'sensor_id', 'detector_id') and type(v) is not UUID:
++            raise ValueError('UUID required')
++        if f.name in ('known_intensity_lower_bound','possible_intensity_upper_bound') and v is None:
++            raise ValueError('state bounds are required')
++        if f.name in ('frontier_frame','sequence') or (f.name=='evaluated_at' and type(x) is LocalPainState):
++            if type(v) is not int or v<0:raise ValueError('required coordinate/time missing')
++        if f.name in ('intensity', 'value', 'known_intensity_lower_bound', 'possible_intensity_upper_bound') and v is not None and (type(v) not in (float, int) or (not 0 <= v <= 1) or not isfinite(v)):
++            raise ValueError('invalid state intensity')
++        if f.name in ('sequence', 'frontier_frame', 'supported_until_frame', 'evaluated_at', 'detected_at') and v is not None and (type(v) is not int or v < 0):
++            raise ValueError('invalid coordinate/time')
++        if f.name in ('mechanisms', 'chunk_ids', 'source_evidence', 'states') and type(v) is not tuple:
++            raise ValueError('immutable tuple required')
++
++
++def _span_key(span):
++    # Registration equality is established separately before using this key.
++    return (span.chunk_id.int, span.start_frame, span.stop_frame, span.channel_ids)
++
++
++def _validate_coverage(required, aggregate):
++    # Per-construction scratch only. Avoid rescanning every aggregate span for
++    # each dependency. Multi-channel public spans retain the subset rule.
++    wanted = {}
++    for span in required:
++        wanted.setdefault(span.chunk_id.int, set()).add(span.channel_ids)
++    intervals = {}
++    for span in aggregate:
++        for channels in wanted.get(span.chunk_id.int, ()):
++            if all(channel in span.channel_ids for channel in channels):
++                intervals.setdefault((span.chunk_id.int, channels), []).append((span.start_frame, span.stop_frame))
++    for ranges in intervals.values():
++        ranges.sort()
++    for span in required:
++        covered = span.start_frame
++        for start, stop in intervals.get((span.chunk_id.int, span.channel_ids), ()):
++            if start > covered:
++                break
++            covered = max(covered, stop)
++            if covered >= span.stop_frame:
++                break
++        if covered < span.stop_frame:
++            raise ValueError('aggregate evidence does not cover contributor evidence')
+--- corrected-baseline/FAR.contracts/src/far_contracts/sensory.py
++++ optimized/FAR.contracts/src/far_contracts/sensory.py
+@@ -222,6 +222,21 @@
+     return type(x) is int and x >= 0
+ 
+ def _validate(value):
++    # This high-volume record has the same checks as the generic path below.
++    # Keep validation on every public construction; only avoid field reflection.
++    if type(value) is AudioEvidenceSpan:
++        if type(value.chunk_id) is not UUID:
++            raise ValueError('chunk_id must be UUID')
++        c = value.channel_ids
++        if type(c) is not tuple or not c or any(type(x) is not str or not x for x in c) or len(set(c)) != len(c):
++            raise ValueError('invalid channels')
++        if type(value.registration) is not AudioRegistration:
++            raise ValueError('invalid registration')
++        if any(channel not in value.registration.channel_ids for channel in c):
++            raise ValueError('unregistered channels')
++        if not _integer(value.start_frame) or not _integer(value.stop_frame) or value.start_frame >= value.stop_frame:
++            raise ValueError('invalid frame range')
++        return
+     from math import isfinite
+     from dataclasses import fields
+     n = type(value).__name__

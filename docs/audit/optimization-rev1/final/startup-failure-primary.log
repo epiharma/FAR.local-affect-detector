@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\xarma\Projects\FAR\FAR.local-affect-detector\docs\audit\optimization-rev1\final_experiments.py", line 25, in <module>
+    if callable(fn) and getattr(fn,'__module__',None)=='<run_path>':fn.__globals__['HERE']=out
+                                                                    ^^^^^^^^^^^^^^
+AttributeError: type object 'AuditClock' has no attribute '__globals__'

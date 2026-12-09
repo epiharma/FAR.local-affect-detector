@@ -1,0 +1,62 @@
+[
+  {
+    "value": "0.0",
+    "states": 300,
+    "complete_count": 41,
+    "outcome": "PASS"
+  },
+  {
+    "value": "-0.0",
+    "states": 300,
+    "complete_count": 41,
+    "outcome": "PASS"
+  },
+  {
+    "value": "1.401298464324817e-45",
+    "states": 300,
+    "complete_count": 41,
+    "outcome": "PASS"
+  },
+  {
+    "value": "1.0",
+    "states": 300,
+    "complete_count": 41,
+    "outcome": "PASS"
+  },
+  {
+    "value": "-1.0",
+    "states": 300,
+    "complete_count": 41,
+    "outcome": "PASS"
+  },
+  {
+    "value": "nan",
+    "states": 0,
+    "complete_count": 0,
+    "outcome": "PASS"
+  },
+  {
+    "value": "inf",
+    "states": 0,
+    "complete_count": 0,
+    "outcome": "PASS"
+  },
+  {
+    "value": "-inf",
+    "states": 0,
+    "complete_count": 0,
+    "outcome": "PASS"
+  },
+  {
+    "value": "1.01",
+    "states": 0,
+    "complete_count": 0,
+    "outcome": "PASS"
+  },
+  {
+    "value": "-1.01",
+    "states": 0,
+    "complete_count": 0,
+    "outcome": "PASS"
+  }
+]

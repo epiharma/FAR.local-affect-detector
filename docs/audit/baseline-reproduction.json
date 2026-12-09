@@ -1,0 +1,331 @@
+[
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 28.812800001105643,
+      "p95": 46.86650000112422,
+      "p99": 47.531973001969185
+    },
+    "wall_seconds": 3.0387249999985215,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45760512,
+      "peak_working_set_bytes": 45760512
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 0,
+    "cpu_seconds": 2.921875,
+    "rtf": 0.32908538943158283
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 26.97394999813696,
+      "p95": 47.546879999572404,
+      "p99": 69.35394499796536
+    },
+    "wall_seconds": 3.00480609999795,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45780992,
+      "peak_working_set_bytes": 45780992
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 1,
+    "cpu_seconds": 2.703125,
+    "rtf": 0.33280017635769654
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 25.198849998560036,
+      "p95": 43.56882000065525,
+      "p99": 48.2782660003068
+    },
+    "wall_seconds": 2.718865499999083,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 46313472,
+      "peak_working_set_bytes": 46313472
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 2,
+    "cpu_seconds": 2.609375,
+    "rtf": 0.36780046677569644
+  },
+  {
+    "seconds": 1,
+    "channels": 4,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 175.45229999996081,
+      "p95": 252.37693499839224,
+      "p99": 279.1563950016286
+    },
+    "wall_seconds": 18.292574200000672,
+    "states": 12480,
+    "span_references": 1283746,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 47702016,
+      "peak_working_set_bytes": 47702016
+    },
+    "last_borrowed_pcm_bytes": 7680,
+    "retained_ndarray_bytes": 0,
+    "repeat": 0,
+    "cpu_seconds": 17.09375,
+    "rtf": 0.05466699159268482
+  },
+  {
+    "seconds": 1,
+    "channels": 4,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 163.56859999905282,
+      "p95": 231.96007499991535,
+      "p99": 244.0253679981834
+    },
+    "wall_seconds": 16.610589899999468,
+    "states": 12480,
+    "span_references": 1283746,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 47718400,
+      "peak_working_set_bytes": 47718400
+    },
+    "last_borrowed_pcm_bytes": 7680,
+    "retained_ndarray_bytes": 0,
+    "repeat": 1,
+    "cpu_seconds": 16.203125,
+    "rtf": 0.060202557887485506
+  },
+  {
+    "seconds": 1,
+    "channels": 4,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 166.6474499998003,
+      "p95": 213.22861000116973,
+      "p99": 253.6868260013217
+    },
+    "wall_seconds": 16.67869729999802,
+    "states": 12480,
+    "span_references": 1283746,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 47656960,
+      "peak_working_set_bytes": 47718400
+    },
+    "last_borrowed_pcm_bytes": 7680,
+    "retained_ndarray_bytes": 0,
+    "repeat": 2,
+    "cpu_seconds": 15.796875,
+    "rtf": 0.059956720960462465
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": true,
+    "process_ms_percentiles": {
+      "p50": 93.00779999830411,
+      "p95": 111.92248500010464,
+      "p99": 123.86806100093972
+    },
+    "wall_seconds": 9.365429399997083,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": [
+      225009,
+      426817
+    ],
+    "process_memory": {
+      "working_set_bytes": 47783936,
+      "peak_working_set_bytes": 47783936
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 0,
+    "cpu_seconds": 8.8125,
+    "rtf": 0.10677567010438534
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": true,
+    "process_ms_percentiles": {
+      "p50": 98.8257999997586,
+      "p95": 135.31633500169846,
+      "p99": 150.45990200054808
+    },
+    "wall_seconds": 10.247755099997448,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": [
+      225009,
+      426817
+    ],
+    "process_memory": {
+      "working_set_bytes": 47714304,
+      "peak_working_set_bytes": 47783936
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 1,
+    "cpu_seconds": 9.765625,
+    "rtf": 0.097582347571933
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": true,
+    "process_ms_percentiles": {
+      "p50": 90.3841499984992,
+      "p95": 107.86720499963847,
+      "p99": 114.84124299837276
+    },
+    "wall_seconds": 9.108916000001045,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": [
+      225005,
+      426813
+    ],
+    "process_memory": {
+      "working_set_bytes": 47738880,
+      "peak_working_set_bytes": 47783936
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 2,
+    "cpu_seconds": 8.546875,
+    "rtf": 0.10978254712195011
+  },
+  {
+    "kind": "exposure",
+    "seconds": 40,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 12000,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 145.80185569999958,
+    "cpu_seconds": 137.015625,
+    "rtf": 0.2743449307140754,
+    "latency_ms": {
+      "p50": 920.37565,
+      "p95": 1432.99692,
+      "p99": 1604.5077459999998,
+      "max": 1645.0723
+    },
+    "states": 125320,
+    "evidence_references": 15175918,
+    "max_batch": 785,
+    "retained": [
+      {
+        "at_frame": 12000,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 4800
+      },
+      {
+        "at_frame": 1920000,
+        "chunks": 160,
+        "lineage": 160,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS",
+    "first_positive_frame": 990144,
+    "derived_positive_frame": 990144,
+    "max_ode_error": 1.2468961418932167e-09,
+    "derived_output_count": 125320,
+    "repeat": 0
+  },
+  {
+    "kind": "exposure",
+    "seconds": 40,
+    "preload_seconds": 0,
+    "rate": 48000,
+    "channels": 1,
+    "block_frames": 12000,
+    "layout": "interleaved",
+    "traced": false,
+    "profiled": false,
+    "wall_seconds": 149.81642699999793,
+    "cpu_seconds": 140.84375,
+    "rtf": 0.26699341855216285,
+    "latency_ms": {
+      "p50": 928.50885,
+      "p95": 1443.0099699999996,
+      "p99": 1552.65949,
+      "max": 1569.6659
+    },
+    "states": 125320,
+    "evidence_references": 15175918,
+    "max_batch": 785,
+    "retained": [
+      {
+        "at_frame": 12000,
+        "chunks": 1,
+        "lineage": 1,
+        "raw_frames": 4800
+      },
+      {
+        "at_frame": 1920000,
+        "chunks": 160,
+        "lineage": 160,
+        "raw_frames": 4800
+      }
+    ],
+    "resource_outcome": "SUCCESS",
+    "first_positive_frame": 990144,
+    "derived_positive_frame": 990144,
+    "max_ode_error": 1.2468961418932167e-09,
+    "derived_output_count": 125320,
+    "repeat": 1
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 21.32675000029849,
+      "p95": 64.67424000184108,
+      "p99": 83.02429900009905
+    },
+    "wall_seconds": 2.6139929999990272,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 44634112,
+      "peak_working_set_bytes": 44634112
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 0,
+    "cpu_seconds": 1.921875,
+    "rtf": 0.3825564949869308
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 17.028650001520873,
+      "p95": 73.66359500138057,
+      "p99": 98.59401699846816
+    },
+    "wall_seconds": 2.414334200002486,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 44662784,
+      "peak_working_set_bytes": 44662784
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 1,
+    "cpu_seconds": 1.515625,
+    "rtf": 0.41419286526238597
+  },
+  {
+    "seconds": 1,
+    "channels": 1,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 16.1319500002719,
+      "p95": 69.39333499849454,
+      "p99": 110.20152399734826
+    },
+    "wall_seconds": 2.3600538999999117,
+    "states": 3120,
+    "span_references": 82285,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 44687360,
+      "peak_working_set_bytes": 44687360
+    },
+    "last_borrowed_pcm_bytes": 1920,
+    "retained_ndarray_bytes": 0,
+    "repeat": 2,
+    "cpu_seconds": 1.640625,
+    "rtf": 0.4237191362451669
+  },
+  {
+    "seconds": 1,
+    "channels": 4,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 165.17190000013215,
+      "p95": 293.65656499940076,
+      "p99": 416.2705100005774
+    },
+    "wall_seconds": 17.023140900000726,
+    "states": 12480,
+    "span_references": 1283746,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45699072,
+      "peak_working_set_bytes": 45699072
+    },
+    "last_borrowed_pcm_bytes": 7680,
+    "retained_ndarray_bytes": 0,
+    "repeat": 0,
+    "cpu_seconds": 14.109375,
+    "rtf": 0.058743565942049936
+  },
+  {
+    "seconds": 1,
+    "channels": 4,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 153.4246000010171,
+      "p95": 244.52866499923388,
+      "p99": 377.2350690007446
+    },
+    "wall_seconds": 15.544940700001462,
+    "states": 12480,
+    "span_references": 1283746,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45703168,
+      "peak_working_set_bytes": 45703168
+    },
+    "last_borrowed_pcm_bytes": 7680,
+    "retained_ndarray_bytes": 0,
+    "repeat": 1,
+    "cpu_seconds": 14.125,
+    "rtf": 0.06432961175592686
+  },
+  {
+    "seconds": 1,
+    "channels": 4,
+    "block_ms": 10,
+    "traced": false,
+    "process_ms_percentiles": {
+      "p50": 159.89339999759977,
+      "p95": 240.05119499997812,
+      "p99": 316.00443799929104
+    },
+    "wall_seconds": 15.888222800000221,
+    "states": 12480,
+    "span_references": 1283746,
+    "peak_retained_chunks": 10,
+    "peak_exposure_spans": 0,
+    "traced_current_peak_bytes": null,
+    "process_memory": {
+      "working_set_bytes": 45707264,
+      "peak_working_set_bytes": 45707264
+    },
+    "last_borrowed_pcm_bytes": 7680,
+    "retained_ndarray_bytes": 0,
+    "repeat": 2,
+    "cpu_seconds": 14.6875,
+    "rtf": 0.06293970147498096
+  }
+]

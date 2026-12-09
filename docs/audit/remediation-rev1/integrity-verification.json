@@ -1,0 +1,103 @@
+{
+  "baseline_files_checked": 297,
+  "changed_files": [
+    "FAR.local-affect-detector/src/far_local_affect_detector/contracts.py",
+    "FAR.local-affect-detector/src/far_local_affect_detector/detector.py",
+    "FAR.contracts/src/far_contracts/sensory.py"
+  ],
+  "unchanged_baseline_files": 294,
+  "errors": [],
+  "passed": true,
+  "source_scope": [
+    {
+      "file": "FAR.local-affect-detector/src/far_local_affect_detector/detector.py",
+      "unchanged_outside_authorized_validators": true
+    },
+    {
+      "file": "FAR.local-affect-detector/src/far_local_affect_detector/contracts.py",
+      "unchanged_outside_authorized_validators": true
+    },
+    {
+      "file": "FAR.contracts/src/far_contracts/sensory.py",
+      "unchanged_outside_authorized_validators": true
+    }
+  ],
+  "repos": {
+    "FAR.local-affect-detector": {
+      "head": null,
+      "new_files": [
+        "docs/audit/audio-pain-detector-correctness-remediation-rev1.md",
+        "docs/audit/remediation-rev1/README.md",
+        "docs/audit/remediation-rev1/after-regression.log",
+        "docs/audit/remediation-rev1/baseline-source/far_contracts/__init__.py",
+        "docs/audit/remediation-rev1/baseline-source/far_contracts/clock.py",
+        "docs/audit/remediation-rev1/baseline-source/far_contracts/detector.py",
+        "docs/audit/remediation-rev1/baseline-source/far_contracts/py.typed",
+        "docs/audit/remediation-rev1/baseline-source/far_contracts/sensitivity.py",
+        "docs/audit/remediation-rev1/baseline-source/far_contracts/sensory.py",
+        "docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/__init__.py",
+        "docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/_spectral.py",
+        "docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/contracts.py",
+        "docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/detector.py",
+        "docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/profile.py",
+        "docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/py.typed",
+        "docs/audit/remediation-rev1/baseline.json",
+        "docs/audit/remediation-rev1/before-independent.log",
+        "docs/audit/remediation-rev1/before-independent/independent-tests.json",
+        "docs/audit/remediation-rev1/before-original-tests.log",
+        "docs/audit/remediation-rev1/benchmarks.log",
+        "docs/audit/remediation-rev1/changed-source-ranges.json",
+        "docs/audit/remediation-rev1/commands.json",
+        "docs/audit/remediation-rev1/corrected-performance.json",
+        "docs/audit/remediation-rev1/equivalence-after.json",
+        "docs/audit/remediation-rev1/equivalence-after.log",
+        "docs/audit/remediation-rev1/equivalence-before.json",
+        "docs/audit/remediation-rev1/independent-after/independent-tests.json",
+        "docs/audit/remediation-rev1/integrity-verification.json",
+        "docs/audit/remediation-rev1/long-exposure.json",
+        "docs/audit/remediation-rev1/long-exposure.log",
+        "docs/audit/remediation-rev1/numerical-equivalence-result.json",
+        "docs/audit/remediation-rev1/performance-summary.json",
+        "docs/audit/remediation-rev1/production-changes.patch",
+        "docs/audit/remediation-rev1/reviewed-artifacts.json",
+        "docs/audit/remediation-rev1/targeted-final.log",
+        "docs/audit/remediation-rev1/targeted-result.json",
+        "docs/audit/remediation-rev1/test-results-summary.json",
+        "docs/audit/remediation-rev1/verification.py",
+        "docs/audit/remediation-rev1/verify_integrity.py",
+        "tests/test_correctness_remediation.py"
+      ],
+      "status": "?? .gitignore\n?? README.md\n?? benchmarks/results-2026-12-09.json\n?? benchmarks/synthetic.py\n?? docs/audit/README.md\n?? docs/audit/allocations.json\n?? docs/audit/audio-pain-detector-correctness-remediation-rev1.md\n?? docs/audit/audio-pain-detector-independent-technical-audit-rev1.md\n?? docs/audit/audio-pain-detector-performance-profiling-rev1.md\n?? docs/audit/audit_harness-measured.py\n?? docs/audit/audit_harness.py\n?? docs/audit/baseline-reproduction.json\n?? docs/audit/baseline.json\n?? docs/audit/benchmark-matrix.csv\n?? docs/audit/benchmark-matrix.json\n?? docs/audit/clock_control.py\n?? docs/audit/correctness-final.log\n?? docs/audit/correctness-initial.log\n?? docs/audit/correctness.log\n?? docs/audit/cpu-profiles.json\n?? docs/audit/delivery-latency.json\n?? docs/audit/evidence-manifest.json\n?? docs/audit/existing-tests-result.json\n?? docs/audit/existing-tests.log\n?? docs/audit/five-second-one-frame-stress.json\n?? docs/audit/hardware.json\n?? docs/audit/independent-tests-initial.json\n?? docs/audit/independent-tests.json\n?? docs/audit/integrity-verification.json\n?? docs/audit/invalid-1ch-480f-pre0.pstats\n?? docs/audit/latency.log\n?? docs/audit/matrix.log\n?? docs/audit/original-clock-control.json\n?? docs/audit/original-clock-mono.pstats\n?? docs/audit/packaging-and-test-inventory.json\n?? docs/audit/pipeline-status.json\n?? docs/audit/positive-1ch-4800f-pre5.pstats\n?? docs/audit/profile-analysis.json\n?? docs/audit/profiles.log\n?? docs/audit/remediation-rev1/README.md\n?? docs/audit/remediation-rev1/after-regression.log\n?? docs/audit/remediation-rev1/baseline-source/far_contracts/__init__.py\n?? docs/audit/remediation-rev1/baseline-source/far_contracts/clock.py\n?? docs/audit/remediation-rev1/baseline-source/far_contracts/detector.py\n?? docs/audit/remediation-rev1/baseline-source/far_contracts/py.typed\n?? docs/audit/remediation-rev1/baseline-source/far_contracts/sensitivity.py\n?? docs/audit/remediation-rev1/baseline-source/far_contracts/sensory.py\n?? docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/__init__.py\n?? docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/_spectral.py\n?? docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/contracts.py\n?? docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/detector.py\n?? docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/profile.py\n?? docs/audit/remediation-rev1/baseline-source/far_local_affect_detector/py.typed\n?? docs/audit/remediation-rev1/baseline.json\n?? docs/audit/remediation-rev1/before-independent.log\n?? docs/audit/remediation-rev1/before-independent/independent-tests.json\n?? docs/audit/remediation-rev1/before-original-tests.log\n?? docs/audit/remediation-rev1/benchmarks.log\n?? docs/audit/remediation-rev1/changed-source-ranges.json\n?? docs/audit/remediation-rev1/commands.json\n?? docs/audit/remediation-rev1/corrected-performance.json\n?? docs/audit/remediation-rev1/equivalence-after.json\n?? docs/audit/remediation-rev1/equivalence-after.log\n?? docs/audit/remediation-rev1/equivalence-before.json\n?? docs/audit/remediation-rev1/independent-after/independent-tests.json\n?? docs/audit/remediation-rev1/integrity-verification.json\n?? docs/audit/remediation-rev1/long-exposure.json\n?? docs/audit/remediation-rev1/long-exposure.log\n?? docs/audit/remediation-rev1/numerical-equivalence-result.json\n?? docs/audit/remediation-rev1/performance-summary.json\n?? docs/audit/remediation-rev1/production-changes.patch\n?? docs/audit/remediation-rev1/reviewed-artifacts.json\n?? docs/audit/remediation-rev1/targeted-final.log\n?? docs/audit/remediation-rev1/targeted-result.json\n?? docs/audit/remediation-rev1/test-results-summary.json\n?? docs/audit/remediation-rev1/verification.py\n?? docs/audit/remediation-rev1/verify_integrity.py\n?? docs/audit/reviewed-artifacts.json\n?? docs/audit/sample-edge-probes.json\n?? docs/audit/sample_edges.py\n?? docs/audit/silence-1ch-480f-pre0.pstats\n?? docs/audit/silence-4ch-480f-pre0.pstats\n?? docs/audit/source-index.json\n?? docs/audit/stress.log\n?? docs/audit/verify_baseline.py\n?? docs/implementation-verification.md\n?? pyproject.toml\n?? src/far_local_affect_detector/__init__.py\n?? src/far_local_affect_detector/_spectral.py\n?? src/far_local_affect_detector/contracts.py\n?? src/far_local_affect_detector/detector.py\n?? src/far_local_affect_detector/profile.py\n?? src/far_local_affect_detector/py.typed\n?? tests/run_tests.py\n?? tests/test_correctness_remediation.py\n?? tests/test_detector.py\n?? tests/test_numerics.py\n?? tests/test_safety.py\n"
+    },
+    "FAR.contracts": {
+      "head": "a450a8f54d104b046177f3eb429e8edeb7e35911",
+      "new_files": [],
+      "status": " M src/far_contracts/__init__.py\n?? src/far_contracts/detector.py\n?? src/far_contracts/sensory.py\n?? tests/test_sensory.py\n"
+    },
+    "FAR.clock": {
+      "head": "f87843acf00283df5fdf8c0e79523a43021d7a6d",
+      "new_files": [],
+      "status": ""
+    },
+    "FAR.audio-salience-detector": {
+      "head": "1d0c556777ada5bcebb6186e258160a921e26d06",
+      "new_files": [],
+      "status": ""
+    },
+    "FAR.thalamus": {
+      "head": "6e2c19b7547832170cfa1abe7535f7f6020fd79a",
+      "new_files": [],
+      "status": ""
+    },
+    "FAR.core": {
+      "head": "4fc2dfd3bdf0ff1091c314f4dca45ddf1ddea37f",
+      "new_files": [],
+      "status": "?? docs/runtime-composition-assessment.md\n?? docs/runtime-composition-validation.md\n?? docs/runtime-composition.md\n"
+    },
+    "FAR.intellectual-artifacts": {
+      "head": "9fd6347f5d20acef60e58dc60174d2a5359a2b18",
+      "new_files": [],
+      "status": "?? FAR.core/docs/design/FAR-audio-pain-streaming-state-compatibility-assessment-rev1.md\n?? FAR.core/docs/design/FAR-audio-pain-streaming-state-implementation-proposal-rev1.md\n?? FAR.core/docs/design/FAR-local-pain-streaming-state-design-rev1.md\n"
+    }
+  }
+}

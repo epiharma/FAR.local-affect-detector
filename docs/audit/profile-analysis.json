@@ -1,0 +1,768 @@
+[
+  {
+    "kind": "silence",
+    "channels": 1,
+    "states": 3120,
+    "seconds": 2.8737925999999985,
+    "disjoint_self_buckets": {
+      "Provenance construction/union/retention (own frames)": 0.41556329999999997,
+      "Hashing and equality": 0.593555,
+      "Contract validation (own frames)": 0.5188201999999998,
+      "Mechanism DSP/coordinator (own frame)": 0.11419470000000001,
+      "Dataclass reflection": 0.13738940000000002,
+      "Other runtime / nested numeric / dispatch": 0.7902268000000005,
+      "Aggregation/lifecycle/projection (own frame)": 0.0908005,
+      "Scheduling (own frames)": 0.1054438,
+      "Spectral/FFT Python frames": 0.058418700000000004,
+      "Resource accounting": 0.0366541,
+      "Ingestion/process (own frames)": 0.0085311,
+      "Input validation (own frames)": 0.004195000000000001
+    },
+    "validator_calls": [
+      {
+        "class": "AudioEvaluationContext",
+        "calls": 3120
+      },
+      {
+        "class": "MechanismContribution",
+        "calls": 4244
+      },
+      {
+        "class": "LocalPainState",
+        "calls": 3120
+      },
+      {
+        "class": "AudioPainStateBatch",
+        "calls": 100
+      },
+      {
+        "class": "EvidenceInterval",
+        "calls": 6340
+      },
+      {
+        "class": "AudioRegistration",
+        "calls": 200
+      },
+      {
+        "class": "InterleavedAudio",
+        "calls": 200
+      },
+      {
+        "class": "AudioPayload",
+        "calls": 200
+      },
+      {
+        "class": "SensoryChunk",
+        "calls": 200
+      },
+      {
+        "class": "AudioEvidenceSpan",
+        "calls": 18638
+      }
+    ],
+    "fft_functions": [
+      {
+        "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+        "line": 58,
+        "name": "_raw_fft",
+        "primitive_calls": 374,
+        "calls": 374,
+        "self_seconds": 0.0203933,
+        "cumulative_seconds": 0.0209574
+      },
+      {
+        "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+        "line": 324,
+        "name": "rfft",
+        "primitive_calls": 374,
+        "calls": 374,
+        "self_seconds": 0.0009707,
+        "cumulative_seconds": 0.0221517
+      }
+    ],
+    "function_breakdown": [
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 221,
+        "name": "_spans",
+        "primitive_calls": 3120,
+        "calls": 3120,
+        "self_seconds": 0.3138938,
+        "cumulative_seconds": 0.7139391
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+        "line": 78,
+        "name": "_validate_state",
+        "primitive_calls": 10584,
+        "calls": 10584,
+        "self_seconds": 0.21853430000000001,
+        "cumulative_seconds": 0.4078026
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+        "line": 224,
+        "name": "_validate",
+        "primitive_calls": 25778,
+        "calls": 25778,
+        "self_seconds": 0.1884183,
+        "cumulative_seconds": 0.3642402
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 247,
+        "name": "_evaluate",
+        "primitive_calls": 3120,
+        "calls": 3120,
+        "self_seconds": 0.11419470000000001,
+        "cumulative_seconds": 2.3551105000000003
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 235,
+        "name": "_union",
+        "primitive_calls": 5117,
+        "calls": 5117,
+        "self_seconds": 0.0968036,
+        "cumulative_seconds": 0.569149
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 308,
+        "name": "_snapshot",
+        "primitive_calls": 3120,
+        "calls": 3120,
+        "self_seconds": 0.0908005,
+        "cumulative_seconds": 1.1335513000000002
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 347,
+        "name": "_drain",
+        "primitive_calls": 100,
+        "calls": 100,
+        "self_seconds": 0.0534294,
+        "cumulative_seconds": 2.6287811000000003
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 302,
+        "name": "_due",
+        "primitive_calls": 36678,
+        "calls": 36678,
+        "self_seconds": 0.0520144,
+        "cumulative_seconds": 0.1056956
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+        "line": 4,
+        "name": "spectrum",
+        "primitive_calls": 374,
+        "calls": 374,
+        "self_seconds": 0.036842200000000005,
+        "cumulative_seconds": 0.0718008
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 359,
+        "name": "_check_limits",
+        "primitive_calls": 3220,
+        "calls": 3220,
+        "self_seconds": 0.0328557,
+        "cumulative_seconds": 0.08397030000000001
+      },
+      {
+        "file": "C:\\Python314\\Lib\\uuid.py",
+        "line": 774,
+        "name": "uuid4",
+        "primitive_calls": 3220,
+        "calls": 3220,
+        "self_seconds": 0.0104215,
+        "cumulative_seconds": 0.0250206
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+        "line": 35,
+        "name": "now",
+        "primitive_calls": 6240,
+        "calls": 6240,
+        "self_seconds": 0.0050124,
+        "cumulative_seconds": 0.0082009
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+        "line": 15,
+        "name": "concentration",
+        "primitive_calls": 47,
+        "calls": 47,
+        "self_seconds": 6.340000000000001e-05,
+        "cumulative_seconds": 0.0002746
+      }
+    ]
+  },
+  {
+    "kind": "silence",
+    "channels": 4,
+    "states": 12480,
+    "seconds": 19.583188800000002,
+    "disjoint_self_buckets": {
+      "Contract validation (own frames)": 3.816538800000002,
+      "Hashing and equality": 4.2166662,
+      "Provenance construction/union/retention (own frames)": 2.3834504,
+      "Aggregation/lifecycle/projection (own frame)": 0.827339,
+      "Dataclass reflection": 0.9274844999999999,
+      "Scheduling (own frames)": 1.1470482,
+      "Other runtime / nested numeric / dispatch": 5.425419800000002,
+      "Mechanism DSP/coordinator (own frame)": 0.4720961,
+      "Resource accounting": 0.1499645,
+      "Spectral/FFT Python frames": 0.19603890000000002,
+      "Ingestion/process (own frames)": 0.016255000000000002,
+      "Input validation (own frames)": 0.0048874
+    },
+    "validator_calls": [
+      {
+        "class": "AudioEvaluationContext",
+        "calls": 12480
+      },
+      {
+        "class": "MechanismContribution",
+        "calls": 22964
+      },
+      {
+        "class": "LocalPainState",
+        "calls": 12480
+      },
+      {
+        "class": "AudioPainStateBatch",
+        "calls": 100
+      },
+      {
+        "class": "EvidenceInterval",
+        "calls": 25060
+      },
+      {
+        "class": "AudioRegistration",
+        "calls": 200
+      },
+      {
+        "class": "InterleavedAudio",
+        "calls": 200
+      },
+      {
+        "class": "AudioPayload",
+        "calls": 200
+      },
+      {
+        "class": "SensoryChunk",
+        "calls": 200
+      },
+      {
+        "class": "AudioEvidenceSpan",
+        "calls": 200432
+      }
+    ],
+    "fft_functions": [
+      {
+        "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+        "line": 58,
+        "name": "_raw_fft",
+        "primitive_calls": 1496,
+        "calls": 1496,
+        "self_seconds": 0.0723574,
+        "cumulative_seconds": 0.0744412
+      },
+      {
+        "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+        "line": 324,
+        "name": "rfft",
+        "primitive_calls": 1496,
+        "calls": 1496,
+        "self_seconds": 0.0034014,
+        "cumulative_seconds": 0.0785193
+      }
+    ],
+    "function_breakdown": [
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+        "line": 224,
+        "name": "_validate",
+        "primitive_calls": 226292,
+        "calls": 226292,
+        "self_seconds": 1.5117034,
+        "cumulative_seconds": 2.8424029
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+        "line": 78,
+        "name": "_validate_state",
+        "primitive_calls": 48024,
+        "calls": 48024,
+        "self_seconds": 1.3550238000000001,
+        "cumulative_seconds": 2.8524682
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 221,
+        "name": "_spans",
+        "primitive_calls": 12480,
+        "calls": 12480,
+        "self_seconds": 1.2626194000000002,
+        "cumulative_seconds": 2.8401840000000003
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 235,
+        "name": "_union",
+        "primitive_calls": 20468,
+        "calls": 20468,
+        "self_seconds": 1.1074847,
+        "cumulative_seconds": 6.916630100000001
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 308,
+        "name": "_snapshot",
+        "primitive_calls": 12480,
+        "calls": 12480,
+        "self_seconds": 0.827339,
+        "cumulative_seconds": 11.4284911
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 302,
+        "name": "_due",
+        "primitive_calls": 539052,
+        "calls": 539052,
+        "self_seconds": 0.6513126,
+        "cumulative_seconds": 1.3759208
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 347,
+        "name": "_drain",
+        "primitive_calls": 100,
+        "calls": 100,
+        "self_seconds": 0.49573560000000005,
+        "cumulative_seconds": 18.9893979
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 247,
+        "name": "_evaluate",
+        "primitive_calls": 12480,
+        "calls": 12480,
+        "self_seconds": 0.4720961,
+        "cumulative_seconds": 16.2649686
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 359,
+        "name": "_check_limits",
+        "primitive_calls": 12580,
+        "calls": 12580,
+        "self_seconds": 0.1349292,
+        "cumulative_seconds": 0.5057551
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+        "line": 4,
+        "name": "spectrum",
+        "primitive_calls": 1496,
+        "calls": 1496,
+        "self_seconds": 0.1195085,
+        "cumulative_seconds": 0.22374940000000001
+      },
+      {
+        "file": "C:\\Python314\\Lib\\uuid.py",
+        "line": 774,
+        "name": "uuid4",
+        "primitive_calls": 12580,
+        "calls": 12580,
+        "self_seconds": 0.044403500000000005,
+        "cumulative_seconds": 0.10894590000000001
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+        "line": 35,
+        "name": "now",
+        "primitive_calls": 24960,
+        "calls": 24960,
+        "self_seconds": 0.0214949,
+        "cumulative_seconds": 0.0342721
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+        "line": 15,
+        "name": "concentration",
+        "primitive_calls": 188,
+        "calls": 188,
+        "self_seconds": 0.00023180000000000002,
+        "cumulative_seconds": 0.0009487
+      }
+    ]
+  },
+  {
+    "kind": "positive",
+    "channels": 1,
+    "states": 314,
+    "seconds": 0.3324844999999999,
+    "disjoint_self_buckets": {
+      "Provenance construction/union/retention (own frames)": 0.0509335,
+      "Contract validation (own frames)": 0.06308960000000001,
+      "Hashing and equality": 0.07666720000000002,
+      "Aggregation/lifecycle/projection (own frame)": 0.010960300000000001,
+      "Mechanism DSP/coordinator (own frame)": 0.010417800000000001,
+      "Other runtime / nested numeric / dispatch": 0.08838410000000003,
+      "Dataclass reflection": 0.0129121,
+      "Scheduling (own frames)": 0.0103357,
+      "Resource accounting": 0.0034862000000000005,
+      "Spectral/FFT Python frames": 0.005075200000000001,
+      "Ingestion/process (own frames)": 0.00018010000000000001,
+      "Input validation (own frames)": 4.27e-05
+    },
+    "validator_calls": [
+      {
+        "class": "AudioEvaluationContext",
+        "calls": 314
+      },
+      {
+        "class": "MechanismContribution",
+        "calls": 428
+      },
+      {
+        "class": "LocalPainState",
+        "calls": 314
+      },
+      {
+        "class": "AudioPainStateBatch",
+        "calls": 1
+      },
+      {
+        "class": "EvidenceInterval",
+        "calls": 629
+      },
+      {
+        "class": "AudioRegistration",
+        "calls": 2
+      },
+      {
+        "class": "InterleavedAudio",
+        "calls": 2
+      },
+      {
+        "class": "AudioPayload",
+        "calls": 2
+      },
+      {
+        "class": "SensoryChunk",
+        "calls": 2
+      },
+      {
+        "class": "AudioEvidenceSpan",
+        "calls": 2033
+      }
+    ],
+    "fft_functions": [
+      {
+        "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+        "line": 58,
+        "name": "_raw_fft",
+        "primitive_calls": 39,
+        "calls": 39,
+        "self_seconds": 0.0017985000000000002,
+        "cumulative_seconds": 0.0018511
+      },
+      {
+        "file": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py",
+        "line": 324,
+        "name": "rfft",
+        "primitive_calls": 39,
+        "calls": 39,
+        "self_seconds": 9.17e-05,
+        "cumulative_seconds": 0.0019584000000000003
+      }
+    ],
+    "function_breakdown": [
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 221,
+        "name": "_spans",
+        "primitive_calls": 314,
+        "calls": 314,
+        "self_seconds": 0.0309945,
+        "cumulative_seconds": 0.0658961
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+        "line": 78,
+        "name": "_validate_state",
+        "primitive_calls": 1057,
+        "calls": 1057,
+        "self_seconds": 0.029266300000000002,
+        "cumulative_seconds": 0.0631949
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 235,
+        "name": "_union",
+        "primitive_calls": 539,
+        "calls": 539,
+        "self_seconds": 0.0197499,
+        "cumulative_seconds": 0.1028415
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+        "line": 224,
+        "name": "_validate",
+        "primitive_calls": 2670,
+        "calls": 2670,
+        "self_seconds": 0.0176552,
+        "cumulative_seconds": 0.033575100000000004
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 308,
+        "name": "_snapshot",
+        "primitive_calls": 314,
+        "calls": 314,
+        "self_seconds": 0.010960300000000001,
+        "cumulative_seconds": 0.18695360000000003
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 247,
+        "name": "_evaluate",
+        "primitive_calls": 314,
+        "calls": 314,
+        "self_seconds": 0.010417800000000001,
+        "cumulative_seconds": 0.30640710000000004
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 302,
+        "name": "_due",
+        "primitive_calls": 4002,
+        "calls": 4002,
+        "self_seconds": 0.005268,
+        "cumulative_seconds": 0.010976600000000001
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 347,
+        "name": "_drain",
+        "primitive_calls": 2,
+        "calls": 2,
+        "self_seconds": 0.0050677000000000005,
+        "cumulative_seconds": 0.3340978
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 359,
+        "name": "_check_limits",
+        "primitive_calls": 316,
+        "calls": 316,
+        "self_seconds": 0.0031750000000000003,
+        "cumulative_seconds": 0.0078113
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+        "line": 4,
+        "name": "spectrum",
+        "primitive_calls": 39,
+        "calls": 39,
+        "self_seconds": 0.0029304,
+        "cumulative_seconds": 0.005564100000000001
+      },
+      {
+        "file": "C:\\Python314\\Lib\\uuid.py",
+        "line": 774,
+        "name": "uuid4",
+        "primitive_calls": 315,
+        "calls": 315,
+        "self_seconds": 0.0008119000000000001,
+        "cumulative_seconds": 0.0020652
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+        "line": 35,
+        "name": "now",
+        "primitive_calls": 628,
+        "calls": 628,
+        "self_seconds": 0.000491,
+        "cumulative_seconds": 0.0007653
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py",
+        "line": 15,
+        "name": "concentration",
+        "primitive_calls": 5,
+        "calls": 5,
+        "self_seconds": 0.0002459,
+        "cumulative_seconds": 0.0008388
+      }
+    ]
+  },
+  {
+    "kind": "invalid",
+    "channels": 1,
+    "states": 219,
+    "seconds": 0.11913990000000005,
+    "disjoint_self_buckets": {
+      "Contract validation (own frames)": 0.028385800000000003,
+      "Provenance construction/union/retention (own frames)": 0.0119665,
+      "Hashing and equality": 0.012716500000000002,
+      "Mechanism DSP/coordinator (own frame)": 0.0060198000000000005,
+      "Dataclass reflection": 0.007619,
+      "Aggregation/lifecycle/projection (own frame)": 0.0052006000000000005,
+      "Scheduling (own frames)": 0.0066265000000000004,
+      "Other runtime / nested numeric / dispatch": 0.03626590000000003,
+      "Resource accounting": 0.0029761,
+      "Ingestion/process (own frames)": 0.0009367000000000001,
+      "Input validation (own frames)": 0.0004265
+    },
+    "validator_calls": [
+      {
+        "class": "AudioEvaluationContext",
+        "calls": 219
+      },
+      {
+        "class": "MechanismContribution",
+        "calls": 315
+      },
+      {
+        "class": "LocalPainState",
+        "calls": 219
+      },
+      {
+        "class": "AudioPainStateBatch",
+        "calls": 10
+      },
+      {
+        "class": "EvidenceInterval",
+        "calls": 448
+      },
+      {
+        "class": "AudioRegistration",
+        "calls": 20
+      },
+      {
+        "class": "InterleavedAudio",
+        "calls": 20
+      },
+      {
+        "class": "AudioPayload",
+        "calls": 20
+      },
+      {
+        "class": "SensoryChunk",
+        "calls": 20
+      },
+      {
+        "class": "AudioEvidenceSpan",
+        "calls": 617
+      }
+    ],
+    "fft_functions": [],
+    "function_breakdown": [
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py",
+        "line": 78,
+        "name": "_validate_state",
+        "primitive_calls": 763,
+        "calls": 763,
+        "self_seconds": 0.013708900000000001,
+        "cumulative_seconds": 0.023434700000000003
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 221,
+        "name": "_spans",
+        "primitive_calls": 219,
+        "calls": 219,
+        "self_seconds": 0.009169700000000001,
+        "cumulative_seconds": 0.022885500000000003
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.contracts\\src\\far_contracts\\sensory.py",
+        "line": 224,
+        "name": "_validate",
+        "primitive_calls": 1145,
+        "calls": 1145,
+        "self_seconds": 0.0091199,
+        "cumulative_seconds": 0.0175388
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 247,
+        "name": "_evaluate",
+        "primitive_calls": 219,
+        "calls": 219,
+        "self_seconds": 0.0060198000000000005,
+        "cumulative_seconds": 0.0910051
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 308,
+        "name": "_snapshot",
+        "primitive_calls": 219,
+        "calls": 219,
+        "self_seconds": 0.0052006000000000005,
+        "cumulative_seconds": 0.0420639
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 347,
+        "name": "_drain",
+        "primitive_calls": 20,
+        "calls": 20,
+        "self_seconds": 0.0033881000000000002,
+        "cumulative_seconds": 0.106231
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 302,
+        "name": "_due",
+        "primitive_calls": 2149,
+        "calls": 2149,
+        "self_seconds": 0.0032384000000000002,
+        "cumulative_seconds": 0.006936100000000001
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 359,
+        "name": "_check_limits",
+        "primitive_calls": 239,
+        "calls": 239,
+        "self_seconds": 0.0026859,
+        "cumulative_seconds": 0.006693200000000001
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py",
+        "line": 235,
+        "name": "_union",
+        "primitive_calls": 379,
+        "calls": 379,
+        "self_seconds": 0.0025189,
+        "cumulative_seconds": 0.0140365
+      },
+      {
+        "file": "C:\\Python314\\Lib\\uuid.py",
+        "line": 774,
+        "name": "uuid4",
+        "primitive_calls": 229,
+        "calls": 229,
+        "self_seconds": 0.0006596000000000001,
+        "cumulative_seconds": 0.0014503
+      },
+      {
+        "file": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py",
+        "line": 35,
+        "name": "now",
+        "primitive_calls": 438,
+        "calls": 438,
+        "self_seconds": 0.0004198,
+        "cumulative_seconds": 0.0006559000000000001
+      }
+    ]
+  }
+]

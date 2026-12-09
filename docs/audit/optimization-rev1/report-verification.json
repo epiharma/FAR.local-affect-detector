@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "report_links_checked": 27,
+  "links": [
+    {
+      "target": "optimization-rev1/baseline-source",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline-source"
+    },
+    {
+      "target": "optimization-rev1/baseline.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\baseline.json"
+    },
+    {
+      "target": "optimization-rev1/final-source.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final-source.json"
+    },
+    {
+      "target": "optimization-rev1/performance-summary.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\performance-summary.json"
+    },
+    {
+      "target": "optimization-rev1/deferred-phases.md",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\deferred-phases.md"
+    },
+    {
+      "target": "optimization-rev1/final03b-random/result.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b-random\\result.json"
+    },
+    {
+      "target": "optimization-rev1/opt04/constructor-after.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt04\\constructor-after.json"
+    },
+    {
+      "target": "optimization-rev1/final-verification.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final-verification.json"
+    },
+    {
+      "target": "optimization-rev1/final03b/regression-final.log",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b\\regression-final.log"
+    },
+    {
+      "target": "optimization-rev1/final03b/regression-final-command.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b\\regression-final-command.json"
+    },
+    {
+      "target": "optimization-rev1/final03b/long-exposure.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b\\long-exposure.json"
+    },
+    {
+      "target": "optimization-rev1/final03b-paired",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b-paired"
+    },
+    {
+      "target": "optimization-rev1/final03b-experiments/primary.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b-experiments\\primary.json"
+    },
+    {
+      "target": "../../../FAR.intellectual-artifacts/FAR.core/docs/design/FAR-audio-pain-streaming-state-implementation-proposal-rev1.md",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.intellectual-artifacts\\FAR.core\\docs\\design\\FAR-audio-pain-streaming-state-implementation-proposal-rev1.md"
+    },
+    {
+      "target": "optimization-rev1/opt03b/profiles.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt03b\\profiles.json"
+    },
+    {
+      "target": "optimization-rev1/opt03b/4ch.pstats",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\opt03b\\4ch.pstats"
+    },
+    {
+      "target": "optimization-rev1/final03b-experiments/reference-visits.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b-experiments\\reference-visits.json"
+    },
+    {
+      "target": "optimization-rev1/final03b-post/one-frame-profiles.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b-post\\one-frame-profiles.json"
+    },
+    {
+      "target": "optimization-rev1/final03b-experiments/allocation-samples.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b-experiments\\allocation-samples.json"
+    },
+    {
+      "target": "optimization-rev1/stress-plan.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\stress-plan.json"
+    },
+    {
+      "target": "optimization-rev1/final03b-experiments/five-second-one-frame-stress.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b-experiments\\five-second-one-frame-stress.json"
+    },
+    {
+      "target": "optimization-rev1/final03b-experiments/stress-progress.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final03b-experiments\\stress-progress.json"
+    },
+    {
+      "target": "optimization-rev1/production-changes.patch",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\production-changes.patch"
+    },
+    {
+      "target": "optimization-rev1/final-source.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\final-source.json"
+    },
+    {
+      "target": "optimization-rev1/integrity-verification.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\integrity-verification.json"
+    },
+    {
+      "target": "optimization-rev1/README.md",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\README.md"
+    },
+    {
+      "target": "optimization-rev1/additional-repositories.json",
+      "resolved": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\additional-repositories.json"
+    }
+  ],
+  "manifest_self_link_checked_after_generation": true,
+  "production_python_311_grammar": "PASS"
+}

@@ -1,0 +1,194 @@
+{
+  "kind": "positive",
+  "seconds": 0.2,
+  "preload_seconds": 0,
+  "rate": 48000,
+  "channels": 1,
+  "block_frames": 480,
+  "layout": "interleaved",
+  "traced": true,
+  "profiled": false,
+  "wall_seconds": 0.8069438000020455,
+  "cpu_seconds": 0.796875,
+  "rtf": 0.2478487349422513,
+  "latency_ms": {
+    "p50": 41.1878,
+    "p95": 49.18472,
+    "p99": 49.210864,
+    "max": 49.2174
+  },
+  "states": 613,
+  "evidence_references": 18543,
+  "max_batch": 33,
+  "retained": [
+    {
+      "at_frame": 480,
+      "chunks": 1,
+      "lineage": 1,
+      "raw_frames": 480
+    },
+    {
+      "at_frame": 9600,
+      "chunks": 20,
+      "lineage": 20,
+      "raw_frames": 4800
+    }
+  ],
+  "resource_outcome": "SUCCESS",
+  "tracemalloc_current_peak": [
+    262774,
+    462695
+  ],
+  "allocation_live_deltas": [
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:486",
+      "size_diff": 160448,
+      "count_diff": 4885
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:487",
+      "size_diff": 43232,
+      "count_diff": 1
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py:36",
+      "size_diff": 31040,
+      "count_diff": 970
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py:37",
+      "size_diff": 9952,
+      "count_diff": 1
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py:58",
+      "size_diff": 2001,
+      "count_diff": 2
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:242",
+      "size_diff": 1512,
+      "count_diff": 21
+    },
+    {
+      "location": "C:\\Python314\\Lib\\uuid.py:271",
+      "size_diff": 1280,
+      "count_diff": 20
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:299",
+      "size_diff": 960,
+      "count_diff": 12
+    },
+    {
+      "location": "C:\\Users\\xarma\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py:54",
+      "size_diff": 957,
+      "count_diff": 12
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:229",
+      "size_diff": 936,
+      "count_diff": 13
+    },
+    {
+      "location": "C:\\Python314\\Lib\\uuid.py:778",
+      "size_diff": 880,
+      "count_diff": 20
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py:253",
+      "size_diff": 864,
+      "count_diff": 22
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py:59",
+      "size_diff": 824,
+      "count_diff": 22
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:306",
+      "size_diff": 736,
+      "count_diff": 23
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:226",
+      "size_diff": 736,
+      "count_diff": 23
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py:266",
+      "size_diff": 672,
+      "count_diff": 9
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py:252",
+      "size_diff": 608,
+      "count_diff": 19
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:393",
+      "size_diff": 568,
+      "count_diff": 1
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:216",
+      "size_diff": 552,
+      "count_diff": 2
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:232",
+      "size_diff": 360,
+      "count_diff": 5
+    },
+    {
+      "location": "C:\\Python314\\Lib\\tracemalloc.py:560",
+      "size_diff": 328,
+      "count_diff": 1
+    },
+    {
+      "location": "C:\\Python314\\Lib\\tracemalloc.py:423",
+      "size_diff": 328,
+      "count_diff": 1
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:376",
+      "size_diff": 288,
+      "count_diff": 9
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py:262",
+      "size_diff": 288,
+      "count_diff": 7
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:219",
+      "size_diff": 288,
+      "count_diff": 1
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:355",
+      "size_diff": 192,
+      "count_diff": 6
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:332",
+      "size_diff": 128,
+      "count_diff": 4
+    },
+    {
+      "location": "C:\\Python314\\Lib\\tracemalloc.py:420",
+      "size_diff": 128,
+      "count_diff": 1
+    },
+    {
+      "location": "C:\\Python314\\Lib\\tracemalloc.py:312",
+      "size_diff": 128,
+      "count_diff": 1
+    },
+    {
+      "location": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py:274",
+      "size_diff": 72,
+      "count_diff": 3
+    }
+  ]
+}

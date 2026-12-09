@@ -1,0 +1,51 @@
+[
+  {
+    "name": "after-regression",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\tests\\run_tests.py"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "wall_seconds": 40.187502400000085
+  },
+  {
+    "name": "equivalence-after",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\remediation-rev1\\verification.py",
+      "equivalence",
+      "after"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "wall_seconds": 5.308544999999867,
+    "equivalent": true
+  },
+  {
+    "name": "long-exposure",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\remediation-rev1\\verification.py",
+      "long_exposure"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "wall_seconds": 134.33886390000043
+  },
+  {
+    "name": "benchmarks",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\remediation-rev1\\verification.py",
+      "benchmarks"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "wall_seconds": 74.63080059999993
+  }
+]

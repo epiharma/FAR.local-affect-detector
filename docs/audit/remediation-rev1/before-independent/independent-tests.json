@@ -1,0 +1,359 @@
+[
+  {
+    "name": "independent_counts_all_rates_1_2_4_channels",
+    "status": "PASS",
+    "detail": [
+      [
+        8000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        8000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        8000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        16000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        16000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        16000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        24000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        24000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        24000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        44100,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        44100,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        44100,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        48000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        48000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        48000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        96000,
+        1,
+        300,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        96000,
+        2,
+        600,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ],
+      [
+        96000,
+        4,
+        1200,
+        [
+          48,
+          5,
+          2,
+          198,
+          22,
+          25
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "literal_approved_fixture",
+    "status": "PASS",
+    "detail": {
+      "matched": true
+    }
+  },
+  {
+    "name": "direct_dft_hann_parseval_independent_of_fft",
+    "status": "PASS",
+    "detail": {
+      "seed": 59,
+      "max_tolerance": 1e-13
+    }
+  },
+  {
+    "name": "forward_notification_accounts_for_entire_missing_interval",
+    "status": "FAIL",
+    "error": "AssertionError({'before': 0.0007004557733272319, 'after_notification': 0.0008755447018108886, 'after_valid_silence': 0.0008754446452768782, 'cursor': 10240})",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 87, in check\n    try: detail=fn();results.append(dict(name=name,status='PASS',detail=detail))\n                ~~^^\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 130, in gap_forward\n    assert resumed==0,dict(before=before,after_notification=after,after_valid_silence=resumed,cursor=d._lanes['ch0'].cursor)\n           ^^^^^^^^^^\nAssertionError: {'before': 0.0007004557733272319, 'after_notification': 0.0008755447018108886, 'after_valid_silence': 0.0008754446452768782, 'cursor': 10240}\n"
+  },
+  {
+    "name": "late_contradiction_rejected_while_different_gap_open",
+    "status": "FAIL",
+    "error": "AssertionError('Accepted gap [480,1200) contradicting previously used valid [528,1008) while another gap is open')",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 87, in check\n    try: detail=fn();results.append(dict(name=name,status='PASS',detail=detail))\n                ~~^^\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 138, in late_contradiction\n    raise AssertionError('Accepted gap [480,1200) contradicting previously used valid [528,1008) while another gap is open')\nAssertionError: Accepted gap [480,1200) contradicting previously used valid [528,1008) while another gap is open\n"
+  },
+  {
+    "name": "state_contract_rejects_foreign_contribution_provenance",
+    "status": "FAIL",
+    "error": "AssertionError('LocalPainState accepts contributor evidence from a foreign epoch absent from aggregate provenance')",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 87, in check\n    try: detail=fn();results.append(dict(name=name,status='PASS',detail=detail))\n                ~~^^\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 147, in contracts\n    raise AssertionError('LocalPainState accepts contributor evidence from a foreign epoch absent from aggregate provenance')\nAssertionError: LocalPainState accepts contributor evidence from a foreign epoch absent from aggregate provenance\n"
+  },
+  {
+    "name": "state_contract_excludes_identical_duplicate_spans",
+    "status": "FAIL",
+    "error": "AssertionError('LocalPainState accepts identical duplicate source spans, contrary to approved schema invariant')",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 87, in check\n    try: detail=fn();results.append(dict(name=name,status='PASS',detail=detail))\n                ~~^^\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 153, in duplicates\n    raise AssertionError('LocalPainState accepts identical duplicate source spans, contrary to approved schema invariant')\nAssertionError: LocalPainState accepts identical duplicate source spans, contrary to approved schema invariant\n"
+  },
+  {
+    "name": "occurrence_contract_excludes_duplicate_spans",
+    "status": "FAIL",
+    "error": "AssertionError('Shared LocalPain accepts identical duplicate evidence spans')",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 87, in check\n    try: detail=fn();results.append(dict(name=name,status='PASS',detail=detail))\n                ~~^^\n  File \"C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\audit_harness.py\", line 159, in occurrence_duplicates\n    raise AssertionError('Shared LocalPain accepts identical duplicate evidence spans')\nAssertionError: Shared LocalPain accepts identical duplicate evidence spans\n"
+  },
+  {
+    "name": "random_invalid_stereo_layout_partition_immutability",
+    "status": "PASS",
+    "detail": {
+      "seed": 20261209,
+      "partition_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "states": 580
+    }
+  },
+  {
+    "name": "independent_complement_channelmax_and_unknown",
+    "status": "PASS",
+    "detail": {
+      "complete": 0.5,
+      "partial_lower": 0.44000000000000006
+    }
+  },
+  {
+    "name": "fractional_exposure_and_terminal_exact_cover",
+    "status": "PASS",
+    "detail": {
+      "cells": 26,
+      "frames": 4410
+    }
+  },
+  {
+    "name": "concurrent_independent_instances",
+    "status": "PASS",
+    "detail": {
+      "states": 300
+    }
+  },
+  {
+    "name": "fault_injection_and_old_output_lifetime",
+    "status": "PASS",
+    "detail": {
+      "fail_stop": true,
+      "prior_unchanged": true
+    }
+  },
+  {
+    "name": "discontinuity_reason_matrix",
+    "status": "PASS",
+    "detail": [
+      [
+        "missing_data",
+        0.0007004557733272319
+      ],
+      [
+        "invalid_data",
+        0.0007004557733272319
+      ],
+      [
+        "source_restart",
+        0
+      ],
+      [
+        "source_reconfiguration",
+        0
+      ],
+      [
+        "source_unavailable",
+        0.0007004557733272319
+      ]
+    ]
+  }
+]

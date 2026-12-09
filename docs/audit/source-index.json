@@ -1,0 +1,1070 @@
+{
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py": [
+    {
+      "name": "_Lane",
+      "line": 21,
+      "end": 36
+    },
+    {
+      "name": "_Output",
+      "line": 38,
+      "end": 50
+    },
+    {
+      "name": "AudioPainDetector",
+      "line": 52,
+      "end": 608
+    },
+    {
+      "name": "__init__",
+      "line": 41,
+      "end": 44
+    },
+    {
+      "name": "append",
+      "line": 46,
+      "end": 50
+    },
+    {
+      "name": "__init__",
+      "line": 59,
+      "end": 93
+    },
+    {
+      "name": "sensor_id",
+      "line": 96,
+      "end": 97
+    },
+    {
+      "name": "detector_id",
+      "line": 100,
+      "end": 101
+    },
+    {
+      "name": "clock",
+      "line": 104,
+      "end": 105
+    },
+    {
+      "name": "state",
+      "line": 108,
+      "end": 109
+    },
+    {
+      "name": "profile",
+      "line": 112,
+      "end": 113
+    },
+    {
+      "name": "limits",
+      "line": 116,
+      "end": 117
+    },
+    {
+      "name": "_active",
+      "line": 119,
+      "end": 121
+    },
+    {
+      "name": "_now",
+      "line": 123,
+      "end": 129
+    },
+    {
+      "name": "_registration_preflight",
+      "line": 131,
+      "end": 147
+    },
+    {
+      "name": "start",
+      "line": 149,
+      "end": 159
+    },
+    {
+      "name": "_resource",
+      "line": 161,
+      "end": 163
+    },
+    {
+      "name": "_preflight",
+      "line": 165,
+      "end": 207
+    },
+    {
+      "name": "_bind",
+      "line": 209,
+      "end": 219
+    },
+    {
+      "name": "_spans",
+      "line": 221,
+      "end": 233
+    },
+    {
+      "name": "_union",
+      "line": 236,
+      "end": 245
+    },
+    {
+      "name": "_evaluate",
+      "line": 247,
+      "end": 300
+    },
+    {
+      "name": "_due",
+      "line": 302,
+      "end": 306
+    },
+    {
+      "name": "_snapshot",
+      "line": 308,
+      "end": 345
+    },
+    {
+      "name": "_drain",
+      "line": 347,
+      "end": 357
+    },
+    {
+      "name": "_check_limits",
+      "line": 359,
+      "end": 377
+    },
+    {
+      "name": "_trim",
+      "line": 379,
+      "end": 393
+    },
+    {
+      "name": "_gap",
+      "line": 395,
+      "end": 424
+    },
+    {
+      "name": "_reported_gap",
+      "line": 426,
+      "end": 432
+    },
+    {
+      "name": "_fragment",
+      "line": 434,
+      "end": 440
+    },
+    {
+      "name": "_ingest_slice",
+      "line": 442,
+      "end": 491
+    },
+    {
+      "name": "process",
+      "line": 493,
+      "end": 516
+    },
+    {
+      "name": "notify_discontinuity",
+      "line": 518,
+      "end": 583
+    },
+    {
+      "name": "_cleanup",
+      "line": 585,
+      "end": 591
+    },
+    {
+      "name": "close",
+      "line": 593,
+      "end": 608
+    }
+  ],
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py": [
+    {
+      "name": "MechanismId",
+      "line": 9,
+      "end": 15
+    },
+    {
+      "name": "ContributionStatus",
+      "line": 17,
+      "end": 21
+    },
+    {
+      "name": "AssessmentStatus",
+      "line": 23,
+      "end": 26
+    },
+    {
+      "name": "AudioEvaluationContext",
+      "line": 29,
+      "end": 34
+    },
+    {
+      "name": "MechanismContribution",
+      "line": 37,
+      "end": 48
+    },
+    {
+      "name": "LocalPainState",
+      "line": 51,
+      "end": 69
+    },
+    {
+      "name": "AudioPainStateBatch",
+      "line": 72,
+      "end": 76
+    },
+    {
+      "name": "_validate_state",
+      "line": 78,
+      "end": 137
+    },
+    {
+      "name": "__post_init__",
+      "line": 31,
+      "end": 32
+    },
+    {
+      "name": "__post_init__",
+      "line": 39,
+      "end": 40
+    },
+    {
+      "name": "__post_init__",
+      "line": 53,
+      "end": 54
+    },
+    {
+      "name": "__post_init__",
+      "line": 74,
+      "end": 75
+    }
+  ],
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py": [
+    {
+      "name": "_finite",
+      "line": 7,
+      "end": 11
+    },
+    {
+      "name": "PowerResponse",
+      "line": 14,
+      "end": 28
+    },
+    {
+      "name": "MechanismSchedule",
+      "line": 31,
+      "end": 37
+    },
+    {
+      "name": "LevelProfile",
+      "line": 40,
+      "end": 42
+    },
+    {
+      "name": "FrequencyProfile",
+      "line": 45,
+      "end": 51
+    },
+    {
+      "name": "ConcentrationProfile",
+      "line": 54,
+      "end": 60
+    },
+    {
+      "name": "TransientProfile",
+      "line": 63,
+      "end": 68
+    },
+    {
+      "name": "SharpnessProfile",
+      "line": 71,
+      "end": 78
+    },
+    {
+      "name": "ExposureProfile",
+      "line": 81,
+      "end": 86
+    },
+    {
+      "name": "RecoveryProfile",
+      "line": 89,
+      "end": 90
+    },
+    {
+      "name": "StreamingAudioPainProfile",
+      "line": 93,
+      "end": 149
+    },
+    {
+      "name": "AudioPainResourceLimits",
+      "line": 152,
+      "end": 168
+    },
+    {
+      "name": "__post_init__",
+      "line": 19,
+      "end": 21
+    },
+    {
+      "name": "__call__",
+      "line": 23,
+      "end": 28
+    },
+    {
+      "name": "__post_init__",
+      "line": 35,
+      "end": 37
+    },
+    {
+      "name": "__post_init__",
+      "line": 104,
+      "end": 149
+    },
+    {
+      "name": "__post_init__",
+      "line": 166,
+      "end": 168
+    }
+  ],
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py": [
+    {
+      "name": "spectrum",
+      "line": 4,
+      "end": 13
+    },
+    {
+      "name": "concentration",
+      "line": 15,
+      "end": 24
+    }
+  ],
+  "FAR.contracts\\src\\far_contracts\\sensory.py": [
+    {
+      "name": "TemporalStatus",
+      "line": 11,
+      "end": 14
+    },
+    {
+      "name": "EvidenceInterval",
+      "line": 17,
+      "end": 24
+    },
+    {
+      "name": "ClockStamp",
+      "line": 27,
+      "end": 32
+    },
+    {
+      "name": "AcquisitionQuality",
+      "line": 35,
+      "end": 41
+    },
+    {
+      "name": "AudioRegistration",
+      "line": 44,
+      "end": 53
+    },
+    {
+      "name": "InterleavedAudio",
+      "line": 56,
+      "end": 61
+    },
+    {
+      "name": "PlanarAudio",
+      "line": 64,
+      "end": 69
+    },
+    {
+      "name": "AudioPayload",
+      "line": 72,
+      "end": 82
+    },
+    {
+      "name": "SensoryChunk",
+      "line": 85,
+      "end": 92
+    },
+    {
+      "name": "AudioEvidenceSpan",
+      "line": 95,
+      "end": 103
+    },
+    {
+      "name": "LocalPain",
+      "line": 106,
+      "end": 117
+    },
+    {
+      "name": "LocalBliss",
+      "line": 120,
+      "end": 131
+    },
+    {
+      "name": "DetectorResultBatch",
+      "line": 135,
+      "end": 139
+    },
+    {
+      "name": "DiscontinuityReason",
+      "line": 141,
+      "end": 146
+    },
+    {
+      "name": "AudioDiscontinuityDetails",
+      "line": 149,
+      "end": 157
+    },
+    {
+      "name": "SensorDiscontinuity",
+      "line": 160,
+      "end": 169
+    },
+    {
+      "name": "DetectorState",
+      "line": 171,
+      "end": 175
+    },
+    {
+      "name": "DetectorError",
+      "line": 177,
+      "end": 178
+    },
+    {
+      "name": "DetectorConfigurationError",
+      "line": 180,
+      "end": 181
+    },
+    {
+      "name": "DetectorInputError",
+      "line": 183,
+      "end": 184
+    },
+    {
+      "name": "DetectorLifecycleError",
+      "line": 186,
+      "end": 187
+    },
+    {
+      "name": "DetectorProcessingError",
+      "line": 189,
+      "end": 190
+    },
+    {
+      "name": "DetectorResourceError",
+      "line": 192,
+      "end": 193
+    },
+    {
+      "name": "LocalAffectDetector",
+      "line": 195,
+      "end": 219
+    },
+    {
+      "name": "_integer",
+      "line": 221,
+      "end": 222
+    },
+    {
+      "name": "_validate",
+      "line": 224,
+      "end": 309
+    },
+    {
+      "name": "_immutable",
+      "line": 311,
+      "end": 320
+    },
+    {
+      "name": "__post_init__",
+      "line": 19,
+      "end": 20
+    },
+    {
+      "name": "__post_init__",
+      "line": 29,
+      "end": 30
+    },
+    {
+      "name": "__post_init__",
+      "line": 37,
+      "end": 38
+    },
+    {
+      "name": "__post_init__",
+      "line": 46,
+      "end": 47
+    },
+    {
+      "name": "__post_init__",
+      "line": 58,
+      "end": 59
+    },
+    {
+      "name": "__post_init__",
+      "line": 66,
+      "end": 67
+    },
+    {
+      "name": "__post_init__",
+      "line": 74,
+      "end": 75
+    },
+    {
+      "name": "__post_init__",
+      "line": 87,
+      "end": 88
+    },
+    {
+      "name": "__post_init__",
+      "line": 97,
+      "end": 98
+    },
+    {
+      "name": "__post_init__",
+      "line": 108,
+      "end": 109
+    },
+    {
+      "name": "__post_init__",
+      "line": 122,
+      "end": 123
+    },
+    {
+      "name": "__post_init__",
+      "line": 137,
+      "end": 138
+    },
+    {
+      "name": "__post_init__",
+      "line": 151,
+      "end": 152
+    },
+    {
+      "name": "__post_init__",
+      "line": 162,
+      "end": 163
+    },
+    {
+      "name": "detector_id",
+      "line": 198,
+      "end": 199
+    },
+    {
+      "name": "sensor_id",
+      "line": 202,
+      "end": 203
+    },
+    {
+      "name": "state",
+      "line": 206,
+      "end": 207
+    },
+    {
+      "name": "start",
+      "line": 209,
+      "end": 210
+    },
+    {
+      "name": "process",
+      "line": 212,
+      "end": 213
+    },
+    {
+      "name": "notify_discontinuity",
+      "line": 215,
+      "end": 216
+    },
+    {
+      "name": "close",
+      "line": 218,
+      "end": 219
+    }
+  ],
+  "FAR.clock\\src\\far_clock\\clock.py": [
+    {
+      "name": "ClockState",
+      "line": 14,
+      "end": 16
+    },
+    {
+      "name": "ClockSnapshot",
+      "line": 20,
+      "end": 26
+    },
+    {
+      "name": "_validate_snapshot",
+      "line": 29,
+      "end": 38
+    },
+    {
+      "name": "ClockController",
+      "line": 41,
+      "end": 48
+    },
+    {
+      "name": "_ClockView",
+      "line": 51,
+      "end": 62
+    },
+    {
+      "name": "AgentClock",
+      "line": 65,
+      "end": 137
+    },
+    {
+      "name": "__post_init__",
+      "line": 25,
+      "end": 26
+    },
+    {
+      "name": "state",
+      "line": 43,
+      "end": 43
+    },
+    {
+      "name": "start",
+      "line": 45,
+      "end": 45
+    },
+    {
+      "name": "pause",
+      "line": 46,
+      "end": 46
+    },
+    {
+      "name": "snapshot",
+      "line": 47,
+      "end": 47
+    },
+    {
+      "name": "restore",
+      "line": 48,
+      "end": 48
+    },
+    {
+      "name": "__init__",
+      "line": 54,
+      "end": 55
+    },
+    {
+      "name": "timeline_id",
+      "line": 58,
+      "end": 59
+    },
+    {
+      "name": "now",
+      "line": 61,
+      "end": 62
+    },
+    {
+      "name": "__init__",
+      "line": 68,
+      "end": 78
+    },
+    {
+      "name": "view",
+      "line": 81,
+      "end": 82
+    },
+    {
+      "name": "timeline_id",
+      "line": 85,
+      "end": 87
+    },
+    {
+      "name": "state",
+      "line": 90,
+      "end": 92
+    },
+    {
+      "name": "_read_source",
+      "line": 94,
+      "end": 99
+    },
+    {
+      "name": "_current",
+      "line": 101,
+      "end": 105
+    },
+    {
+      "name": "now",
+      "line": 107,
+      "end": 109
+    },
+    {
+      "name": "start",
+      "line": 111,
+      "end": 115
+    },
+    {
+      "name": "pause",
+      "line": 117,
+      "end": 122
+    },
+    {
+      "name": "snapshot",
+      "line": 124,
+      "end": 126
+    },
+    {
+      "name": "restore",
+      "line": 128,
+      "end": 137
+    }
+  ],
+  "FAR.audio-salience-detector\\src\\far_audio_salience\\contracts.py": [
+    {
+      "name": "new_id",
+      "line": 12,
+      "end": 14
+    },
+    {
+      "name": "StructuralInputError",
+      "line": 17,
+      "end": 18
+    },
+    {
+      "name": "StateError",
+      "line": 21,
+      "end": 22
+    },
+    {
+      "name": "SnapshotError",
+      "line": 25,
+      "end": 26
+    },
+    {
+      "name": "ClockStamp",
+      "line": 30,
+      "end": 32
+    },
+    {
+      "name": "ChannelKey",
+      "line": 36,
+      "end": 38
+    },
+    {
+      "name": "SourceRef",
+      "line": 42,
+      "end": 45
+    },
+    {
+      "name": "SourceSpec",
+      "line": 49,
+      "end": 119
+    },
+    {
+      "name": "SourceInterval",
+      "line": 123,
+      "end": 126
+    },
+    {
+      "name": "DataSpan",
+      "line": 130,
+      "end": 132
+    },
+    {
+      "name": "InterleavedAudio",
+      "line": 136,
+      "end": 139
+    },
+    {
+      "name": "PlanarAudio",
+      "line": 143,
+      "end": 146
+    },
+    {
+      "name": "AcquisitionQuality",
+      "line": 150,
+      "end": 153
+    },
+    {
+      "name": "AudioChunk",
+      "line": 157,
+      "end": 163
+    },
+    {
+      "name": "UnavailableObservation",
+      "line": 167,
+      "end": 174
+    },
+    {
+      "name": "SourceWatermark",
+      "line": 178,
+      "end": 181
+    },
+    {
+      "name": "MicrophonePosition",
+      "line": 185,
+      "end": 187
+    },
+    {
+      "name": "MicrophoneGeometry",
+      "line": 191,
+      "end": 194
+    },
+    {
+      "name": "ResourceLimits",
+      "line": 198,
+      "end": 213
+    },
+    {
+      "name": "ResourceReporting",
+      "line": 217,
+      "end": 229
+    },
+    {
+      "name": "DetectorConfig",
+      "line": 233,
+      "end": 254
+    },
+    {
+      "name": "Provenance",
+      "line": 258,
+      "end": 264
+    },
+    {
+      "name": "EmissionHeader",
+      "line": 268,
+      "end": 272
+    },
+    {
+      "name": "AcousticQuantity",
+      "line": 276,
+      "end": 279
+    },
+    {
+      "name": "AcousticBandChange",
+      "line": 283,
+      "end": 289
+    },
+    {
+      "name": "AcousticChange",
+      "line": 303,
+      "end": 319
+    },
+    {
+      "name": "AcousticBandPower",
+      "line": 323,
+      "end": 328
+    },
+    {
+      "name": "AcousticWindow",
+      "line": 332,
+      "end": 346
+    },
+    {
+      "name": "SalienceResult",
+      "line": 350,
+      "end": 366
+    },
+    {
+      "name": "ResourceHit",
+      "line": 370,
+      "end": 375
+    },
+    {
+      "name": "ResourceEpisode",
+      "line": 379,
+      "end": 385
+    },
+    {
+      "name": "SensorHealthEvent",
+      "line": 405,
+      "end": 411
+    },
+    {
+      "name": "BaselineCompatibility",
+      "line": 415,
+      "end": 421
+    },
+    {
+      "name": "BaselineRecord",
+      "line": 425,
+      "end": 439
+    },
+    {
+      "name": "SensorBaselineLifecycleEvent",
+      "line": 459,
+      "end": 466
+    },
+    {
+      "name": "CandidateCommand",
+      "line": 470,
+      "end": 476
+    },
+    {
+      "name": "CommandReceipt",
+      "line": 480,
+      "end": 485
+    },
+    {
+      "name": "Refusal",
+      "line": 489,
+      "end": 494
+    },
+    {
+      "name": "InputReceipt",
+      "line": 498,
+      "end": 502
+    },
+    {
+      "name": "OutputBatch",
+      "line": 509,
+      "end": 530
+    },
+    {
+      "name": "microphone",
+      "line": 57,
+      "end": 69
+    },
+    {
+      "name": "new_session",
+      "line": 71,
+      "end": 79
+    },
+    {
+      "name": "chunk",
+      "line": 81,
+      "end": 119
+    },
+    {
+      "name": "__post_init__",
+      "line": 209,
+      "end": 213
+    },
+    {
+      "name": "__post_init__",
+      "line": 221,
+      "end": 229
+    },
+    {
+      "name": "__post_init__",
+      "line": 241,
+      "end": 254
+    },
+    {
+      "name": "ordered",
+      "line": 523,
+      "end": 530
+    }
+  ],
+  "FAR.thalamus\\src\\far_thalamus\\audio.py": [
+    {
+      "name": "AudioSession",
+      "line": 16,
+      "end": 22
+    },
+    {
+      "name": "Timing",
+      "line": 26,
+      "end": 29
+    },
+    {
+      "name": "Samples",
+      "line": 33,
+      "end": 41
+    },
+    {
+      "name": "Gap",
+      "line": 45,
+      "end": 48
+    },
+    {
+      "name": "Watermark",
+      "line": 52,
+      "end": 55
+    },
+    {
+      "name": "Evidence",
+      "line": 62,
+      "end": 65
+    },
+    {
+      "name": "AudioDelivery",
+      "line": 69,
+      "end": 78
+    },
+    {
+      "name": "DetectorRefusal",
+      "line": 81,
+      "end": 84
+    },
+    {
+      "name": "_process",
+      "line": 94,
+      "end": 132
+    },
+    {
+      "name": "AudioRoute",
+      "line": 135,
+      "end": 240
+    },
+    {
+      "name": "__post_init__",
+      "line": 39,
+      "end": 41
+    },
+    {
+      "name": "__init__",
+      "line": 82,
+      "end": 84
+    },
+    {
+      "name": "__init__",
+      "line": 138,
+      "end": 147
+    },
+    {
+      "name": "run",
+      "line": 149,
+      "end": 240
+    },
+    {
+      "name": "publish",
+      "line": 179,
+      "end": 207
+    },
+    {
+      "name": "release_source",
+      "line": 214,
+      "end": 216
+    }
+  ],
+  "FAR.core\\core\\hearing.py": [
+    {
+      "name": "HearingOrgan",
+      "line": 38,
+      "end": 233
+    },
+    {
+      "name": "__init__",
+      "line": 39,
+      "end": 83
+    },
+    {
+      "name": "capture_stats",
+      "line": 86,
+      "end": 88
+    },
+    {
+      "name": "_open_input_stream",
+      "line": 90,
+      "end": 111
+    },
+    {
+      "name": "capture",
+      "line": 227,
+      "end": 229
+    },
+    {
+      "name": "closed",
+      "line": 232,
+      "end": 233
+    },
+    {
+      "name": "close",
+      "line": 121,
+      "end": 125
+    }
+  ]
+}

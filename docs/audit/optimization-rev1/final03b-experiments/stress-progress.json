@@ -1,0 +1,302 @@
+[
+  {
+    "frames": 4800,
+    "audio_seconds": 0.1,
+    "wall_seconds": 17.830123199997615,
+    "states": 300,
+    "published_evidence_references": 1549968,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 2.503150000848109,
+      "p95": 10.63833499902103,
+      "p99": 27.85582699834786,
+      "max": 151.04510000310256
+    },
+    "process_memory": {
+      "working_set_bytes": 50331648,
+      "peak_working_set_bytes": 50331648
+    }
+  },
+  {
+    "frames": 9600,
+    "audio_seconds": 0.2,
+    "wall_seconds": 51.28940739999962,
+    "states": 613,
+    "published_evidence_references": 5100048,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 4.786699999385746,
+      "p95": 17.319355001382068,
+      "p99": 51.99057299723819,
+      "max": 257.25880000027246
+    },
+    "process_memory": {
+      "working_set_bytes": 51650560,
+      "peak_working_set_bytes": 51650560
+    }
+  },
+  {
+    "frames": 14400,
+    "audio_seconds": 0.3,
+    "wall_seconds": 71.42849759999808,
+    "states": 927,
+    "published_evidence_references": 8658192,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 2.096950000122888,
+      "p95": 10.040244999072456,
+      "p99": 36.80680000034059,
+      "max": 266.3319000021147
+    },
+    "process_memory": {
+      "working_set_bytes": 51503104,
+      "peak_working_set_bytes": 51650560
+    }
+  },
+  {
+    "frames": 19200,
+    "audio_seconds": 0.4,
+    "wall_seconds": 84.40855819999706,
+    "states": 1240,
+    "published_evidence_references": 12216048,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.660249999986263,
+      "p95": 4.950639998241969,
+      "p99": 20.75510299993771,
+      "max": 68.4906000024057
+    },
+    "process_memory": {
+      "working_set_bytes": 51658752,
+      "peak_working_set_bytes": 51658752
+    }
+  },
+  {
+    "frames": 24000,
+    "audio_seconds": 0.5,
+    "wall_seconds": 97.17028579999896,
+    "states": 1553,
+    "published_evidence_references": 15766128,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.6250499993475387,
+      "p95": 4.824765002376811,
+      "p99": 20.64519700059468,
+      "max": 80.46079999985523
+    },
+    "process_memory": {
+      "working_set_bytes": 51744768,
+      "peak_working_set_bytes": 51744768
+    }
+  },
+  {
+    "frames": 28800,
+    "audio_seconds": 0.6,
+    "wall_seconds": 109.98579109999991,
+    "states": 1867,
+    "published_evidence_references": 19324272,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.626350000151433,
+      "p95": 5.118889998993839,
+      "p99": 19.93587300145013,
+      "max": 74.95159999962198
+    },
+    "process_memory": {
+      "working_set_bytes": 51736576,
+      "peak_working_set_bytes": 51744768
+    }
+  },
+  {
+    "frames": 33600,
+    "audio_seconds": 0.7,
+    "wall_seconds": 123.51841799999966,
+    "states": 2180,
+    "published_evidence_references": 22882128,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.6011499992600875,
+      "p95": 6.1290599995118304,
+      "p99": 21.378009001528003,
+      "max": 193.57949999903212
+    },
+    "process_memory": {
+      "working_set_bytes": 51736576,
+      "peak_working_set_bytes": 51744768
+    }
+  },
+  {
+    "frames": 38400,
+    "audio_seconds": 0.8,
+    "wall_seconds": 136.68005579999954,
+    "states": 2493,
+    "published_evidence_references": 26432208,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.5476000007765833,
+      "p95": 6.15723500031891,
+      "p99": 20.978743999876322,
+      "max": 79.19869999750517
+    },
+    "process_memory": {
+      "working_set_bytes": 51748864,
+      "peak_working_set_bytes": 51748864
+    }
+  },
+  {
+    "frames": 43200,
+    "audio_seconds": 0.9,
+    "wall_seconds": 149.79192839999814,
+    "states": 2807,
+    "published_evidence_references": 29990352,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.5763500014145393,
+      "p95": 5.85755000156496,
+      "p99": 20.08740699773627,
+      "max": 73.79859999855398
+    },
+    "process_memory": {
+      "working_set_bytes": 51933184,
+      "peak_working_set_bytes": 51933184
+    }
+  },
+  {
+    "frames": 48000,
+    "audio_seconds": 1.0,
+    "wall_seconds": 162.80950719999964,
+    "states": 3120,
+    "published_evidence_references": 33548208,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.6049000005295966,
+      "p95": 5.587419998482806,
+      "p99": 22.012743997002023,
+      "max": 69.12720000036643
+    },
+    "process_memory": {
+      "working_set_bytes": 51949568,
+      "peak_working_set_bytes": 51949568
+    }
+  },
+  {
+    "frames": 52800,
+    "audio_seconds": 1.1,
+    "wall_seconds": 175.59916969999904,
+    "states": 3433,
+    "published_evidence_references": 37098288,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.5954000009514857,
+      "p95": 5.355254998175954,
+      "p99": 20.473337000912608,
+      "max": 70.22549999965122
+    },
+    "process_memory": {
+      "working_set_bytes": 51875840,
+      "peak_working_set_bytes": 51957760
+    }
+  },
+  {
+    "frames": 57600,
+    "audio_seconds": 1.2,
+    "wall_seconds": 189.1352313999996,
+    "states": 3747,
+    "published_evidence_references": 40656432,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.584900001034839,
+      "p95": 6.277859998954231,
+      "p99": 21.57329100013169,
+      "max": 87.3102999976254
+    },
+    "process_memory": {
+      "working_set_bytes": 51957760,
+      "peak_working_set_bytes": 51957760
+    }
+  },
+  {
+    "frames": 62400,
+    "audio_seconds": 1.3,
+    "wall_seconds": 202.84965969999757,
+    "states": 4060,
+    "published_evidence_references": 44214288,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.5861499996390194,
+      "p95": 6.690145000538906,
+      "p99": 21.195844001486055,
+      "max": 79.50580000033369
+    },
+    "process_memory": {
+      "working_set_bytes": 51990528,
+      "peak_working_set_bytes": 51990528
+    }
+  },
+  {
+    "frames": 67200,
+    "audio_seconds": 1.4,
+    "wall_seconds": 216.35108689999834,
+    "states": 4373,
+    "published_evidence_references": 47764368,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.58364999879268,
+      "p95": 6.356560001222541,
+      "p99": 21.115951996907924,
+      "max": 84.65060000162339
+    },
+    "process_memory": {
+      "working_set_bytes": 52015104,
+      "peak_working_set_bytes": 52015104
+    }
+  },
+  {
+    "frames": 72000,
+    "audio_seconds": 1.5,
+    "wall_seconds": 229.88292,
+    "states": 4687,
+    "published_evidence_references": 51322512,
+    "chunks": 4800,
+    "lineage": 0,
+    "raw_frames": 4800,
+    "process_latency_ms": {
+      "p50": 1.583950001077028,
+      "p95": 6.167115000425838,
+      "p99": 23.731876999045213,
+      "max": 176.0506999999052
+    },
+    "process_memory": {
+      "working_set_bytes": 52080640,
+      "peak_working_set_bytes": 52080640
+    }
+  }
+]

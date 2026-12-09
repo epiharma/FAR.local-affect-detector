@@ -1,0 +1,28 @@
+{
+  "seconds": 1,
+  "channels": 1,
+  "block_ms": 10,
+  "traced": false,
+  "process_ms_percentiles": {
+    "p50": 22.112299999207607,
+    "p95": 84.08808000021963,
+    "p99": 101.61472300242178,
+    "max": 125.01070000143955
+  },
+  "wall_seconds": 3.209149199999956,
+  "states": 3120,
+  "span_references": 82285,
+  "peak_retained_chunks": 10,
+  "peak_exposure_spans": 0,
+  "traced_current_peak_bytes": null,
+  "process_memory": {
+    "working_set_bytes": 34619392,
+    "peak_working_set_bytes": 34619392
+  },
+  "last_borrowed_pcm_bytes": 1920,
+  "retained_ndarray_bytes": 0,
+  "label": "baseline",
+  "repeat": 1,
+  "cpu_seconds": 1.90625,
+  "rtf": 0.31160907071569427
+}

@@ -1,0 +1,243 @@
+"""Render the report only from complete retained measurement files."""
+import ast
+import json
+from pathlib import Path
+base=Path(__file__).resolve().parent
+def read(name):return json.loads((base/name).read_text(encoding='utf-8'))
+m=read('performance-summary.json');integrity=read('integrity-verification.json')
+assert integrity['passed']
+assert all(v['returncode']==0 for v in read('final03b/commands.json'))
+assert all(v['returncode']==0 for v in read('final03b-post/commands.json'))
+assert m['long_exposure']['span_references']==15175918
+def n(v):return f'{v:,.0f}'
+def f(v):return f'{v:.3f}'
+lines=[]
+def add(s=''):lines.append(s)
+add('''# Audio Pain Detector Performance Optimization — Revision 1
+
+Date: 2026-12-09. Overall verdict: **PERFORMANCE OPTIMIZATION COMPLETE WITH EXPLICIT LIMITATIONS.**
+
+## Executive summary and verdicts
+
+The corrected implementation was reproduced and optimized in five independently gated production phases (OPT-02/03 combined). Range provenance, canonical immutable union reuse, scalar-key projections, fully active specialized validation, indexed coverage checking and a bounded ready heap preserve the approved model and exact outputs. No unchecked construction, persistent public evidence handle, cadence reduction, retained-history truncation or resource-limit relaxation was introduced.
+
+Functional correctness: **PASS for the executed scope**. Architecture compliance: **PASS**. Performance optimization: **COMPLETE WITH EXPLICIT LIMITATIONS**. Real-time readiness: **NOT VERIFIED; approved targets remain unmet**. Packaging readiness: **NOT ASSESSED**, a separate task. Integration readiness: **NOT ASSESSED / EXCLUDED**. H01 remains outside scope.
+
+The complete 40-second analytic fixture passes. The full five-second one-frame fixture was attempted with its exact stimulus, corrected weak-phase RMS and original approved overrides, under a predeclared 240-second wall budget. Its partial outcome below is **not a pass**. No architecture decision is required to accept the completed internal changes; redesign, native migration, packaging work and integration remain future tasks.
+
+## Reference implementation and controlled methodology
+
+The reference is the correctness-remediated source captured before production edits in [baseline-source](optimization-rev1/baseline-source), with initial fingerprints and repository states in [baseline.json](optimization-rev1/baseline.json). It is not the defect-bearing original implementation. Historical audit/remediation reports, assertions and evidence were preserved.
+
+Named reference machine: Windows 11 build 26300, Intel Core Ultra 7 155U, 14 logical processors; Python 3.14.2, NumPy 2.4.6. Source fingerprints are available for the baseline, every accepted phase and [final source](optimization-rev1/final-source.json). All benchmarks were synthetic. No microphone or physical painful exposure was used.
+
+Each phase ran the unchanged regression discovery harness, all 14 original independent checks, all ten exact semantic fixtures, three uninstrumented original-harness mono/four-channel runs, cProfile and a separate tracemalloc run. A separate 100 ms warm-up precedes original-harness trials. Experiments ran serially; lightweight source/document inspections occurred during long runs. No two audit compute benchmarks ran concurrently. Wall time includes input construction and reference counting; process latency brackets processing only. CPU time is `process_time`. RTF is audio seconds / wall seconds.
+
+Wall time varies materially on this shared workstation. Final primary results therefore include three mono/stereo/four-channel repetitions, and a second fresh-process alternating baseline/final comparison with three repetitions per channel count. The paired harness adds only reporting of the maximum percentile after the original timed loop. Raw trials are retained. Instrumented cProfile/tracemalloc/line-tracing/delivery times are never substituted for uninstrumented throughput.
+
+Counts follow the original benchmark: processing outputs, with close-time partial outputs verified separately by regressions and equivalence fixtures. Published reference cardinality counts positions in public evidence tuples, including repeated immutable references. It is not a unique allocation count, byte estimate or CPU visit count.
+
+## Corrected baseline reproduction and phase history
+''')
+add('| Phase | Change | Mono wall s | Four-channel wall s | Incremental speedup mono / four | Cumulative speedup mono / four | Result |')
+add('|---|---|---:|---:|---:|---:|---|')
+names={'baseline':'Corrected reference','opt01':'Range provenance','opt02':'Canonical union and projection reuse (OPT-02/03)','opt04':'Specialized validation and indexed coverage','opt05':'Ready heap and conservative scratch reserves','opt03b':'Scalar-key retirement after fragmented profile'}
+for phase,values in m['phases'].items():
+    a,b=values['1'],values['4']
+    add(f"| {phase.upper()} | {names[phase]} | {f(a['wall_median'])} | {f(b['wall_median'])} | {a['incremental_speedup']:.2f}× / {b['incremental_speedup']:.2f}× | {a['cumulative_speedup']:.2f}× / {b['cumulative_speedup']:.2f}× | {'Verified reference' if phase=='baseline' else 'Accepted; exact equivalence'} |")
+add('''
+These are observed per-phase medians, not controlled causal estimates under identical scheduling conditions. OPT-02 mono wall time regressed in this run set while median CPU decreased; OPT-05 mono wall time also increased slightly. OPT-03b four-channel primary wall time increased slightly; its benefit is measured separately on its intended fragmented-input workload below. The later paired comparison supports the cumulative result. The ready heap was retained for its exact ordering, bounded scratch and large reduction in scheduling checks; no isolated mono speedup is claimed for it.
+
+Baseline reproduction and per-phase raw distributions/CPU times are in [performance-summary.json](optimization-rev1/performance-summary.json), with individual commands/logs and source snapshots under `optimization-rev1/opt*/`. OPT-01 passed 63 tests, OPT-02/03 66, OPT-04, OPT-05 and OPT-03b 68; an additional final retirement regression brings the complete final suite to 69. Each phase passed the 14 independent checks and exact ten-fixture comparison before the next production phase began. No attempted production phase was rejected. OPT-06/07 were evaluated and skipped for measured reasons below.
+
+### Implementation and complexity
+
+- **OPT-01** — `detector.py`: `_Lane`, `_index_source`, `_spans`, ingestion, gap reset and trimming use ordered source runs plus binary search. A window query changes from scanning every sample UUID to O(log R + intersected runs), where R is retained runs. Intersections remain exact, contiguous and fail-stop on holes. Coarse chunks benefit strongly; one-frame chunks have R near the sample count, so required flat provenance remains expensive. Raw samples are unchanged. The former 64 bytes/raw-frame charge remains; 256 bytes per range is added.
+- **OPT-02/03** — `_union` groups proven same-registration evidence by channel tuple and UUID integer value, sorts/merges intervals, reuses a covering immutable span and returns an existing canonical tuple only when every result object matches by identity. Mixed registrations retain the original general path. Integer UUID sorting equals big-endian UUID-byte order. `_snapshot` projects full chunk IDs with integer keys and reuses a single immutable unmapped interval. UUIDs and Clock readings are still generated/read at their original boundaries; projection construction follows the aggregate Clock read. Union work remains input/history dependent: grouping plus bucket sorting and interval merging, not constant time. No persistent union/projection cache exists.
+- **OPT-04** — local `contracts.py` specializes scalar checks by exact record type, retains the reflective subclass fallback, validates all public scalars/rosters/bounds/projections/registrations/duplicates, and indexes missing dependency coverage by chunk/channel. Same-registration scalar keys replace deep dataclass/UUID hashing after registration equality is established. Coverage builds one transient index instead of scanning the entire aggregate separately for each missing dependency. Public fragmented intervals still have range-dependent worst cases; no unconditional linear-time claim is made. Shared `sensory.py` specializes only exact `AudioEvidenceSpan`, with every original check retained; all other shared validation, including generic unhashable evidence duplicate checks, is unchanged. Every public `__post_init__` remains active, including detector publication. A trusted bypass was not implemented: these checks establish new aggregate relationships and remain the defensive publication boundary.
+- **OPT-05** — `_drain` creates at most six ready entries per lane, ordered by endpoint, mechanism enumeration and channel order. It updates only the consumed schedule. Full rescans O(SCM) become O(CM + S log(CM)) for S completed evaluations, C channels, M=6 mechanisms. Exact rational deadlines and partial-channel progress remain unchanged. The heap is rebuilt per drain, so no persistent scheduling cache can survive a gap/epoch incorrectly.
+- **OPT-03b** — a later fragmented-input profile found `_trim` consuming 72.8% / 74.7% cumulative CPU in 30 ms silence/positive prefixes. Retirement membership now uses UUID integer values in temporary sets while retaining the original UUID objects and insertion order in `_chunks`. Exact UUID equality is equivalent to integer-value equality after strict UUID validation. This removes repeated Python UUID hashing without a persistent reference index, changed lifetime, changed admission formula or additional retained storage. Complexity remains O(retained runs + retained evidence + retained chunk records) per trim; this phase removes overhead rather than claiming constant-time retirement. A permanent independent UUID-set oracle covers positive history, invalid input, gaps, epochs, value-equal distinct UUID instances and cleanup. The additional final regression passes as part of the 69-test suite.
+
+**OPT-06 skipped:** the updated four-channel profile spends 0.4252 s cumulatively in `fsum` including its nested generator, plus 0.0220 s in `expm1`, out of 23.4898 s: about 1.9%. Incremental arithmetic caching would add input comparisons, retained state and invalidation while leaving the dominant evidence/validation work. No division update or numerical ordering change was justified.
+
+**OPT-07 skipped:** `spectrum` cumulative cost is 0.4430 s (1.89%); `numpy.asarray` self is 0.2940 s (1.25%, overlapping spectrum/other preparation); `rfft` cumulative is 0.1385 s within spectrum. Sample/ring-buffer or FFT rewrites do not address the measured dominant costs. No sample storage, normalization, intrinsic threshold, DSP schedule or dependency changed. [Decision record](optimization-rev1/deferred-phases.md).
+
+## Correctness verification
+
+- **69/69 complete regressions pass**: all 60 existing checks, including the permanent F01–F04 cases and original shared/Clock checks, plus nine new optimization tests. New coverage checks one-frame/large-coordinate intersections, trimming, invalid/epoch reset, damaged-index fail-stop, independent canonical union/containment, scalar/tuple guards and equal-registration instances.
+- **14/14 original independent audit checks pass** after every accepted phase; assertions were not edited.
+- **Exact semantic equivalence:** the original ten fixtures preserve all 3,573 states, their order, contexts, endpoints, completeness, every contribution/status/value/support endpoint, exact bounds, chunk projections and canonical evidence coordinates/channel attribution. No floating tolerance is used to conceal change. UUID/Clock semantics and old-output immutability are checked separately.
+- **Longer seeded irregular equivalence:** ten 500 ms cases preserve all 18,608 states exactly against the isolated corrected baseline, with partitions 1/37/48/240/480/960/4800 frames and seed 20261209. Includes invalid runs, gaps, epochs, supported rates, multiple channels and huge coordinates. [Results](optimization-rev1/final03b-random/result.json).
+- **Public constructors:** all 1,078 field mutations have identical accepted/rejected outcomes against the corrected reference. This compares acceptance, not exception wording. Public provenance/duplicate/missing-dependency assertions, equal registration objects, multi-channel coverage, merged/adjacent/overlap intervals and unhashable generic evidence remain covered. [Constructor evidence](optimization-rev1/opt04/constructor-after.json).
+- **Sample edges:** ten probes pass: signed zero, smallest positive float32 subnormal, ±1, NaN, infinities and out-of-range ±1.01. Fault-injection, input atomicity, future/historical notification rejection, resource exhaustion, historical output immutability and cleanup retry remain in the full regression/independent suites. Range indexes are exercised after invalid input, gaps and epochs; the heap has no persistent recovery state.
+
+[Consolidated assertions](optimization-rev1/final-verification.json), [complete final regression log](optimization-rev1/final03b/regression-final.log), [final regression command](optimization-rev1/final03b/regression-final-command.json).
+
+### Complete long exposure/decay fixture
+''')
+l=m['long_exposure']
+add(f"The complete 40 seconds at 48 kHz / 250 ms chunks produced **{n(l['states'])} states**, first positive at frame **{n(l['first_positive_frame'])} / 20.628 s**, **{n(l['span_references'])} published evidence references**, and maximum analytic absolute error **{l['max_ode_absolute_error']:.12g} < 1.3e-9**. All **160 source chunks** remain in the final evidence; every final span is checked against its source range and registration. Wall time was {f(l['wall_seconds'])} s. [Raw result](optimization-rev1/final03b/long-exposure.json).")
+add('''
+The onset is independently derived from S=(18/35)^1.1 and E(t)=0.1·35·S·(1−exp(−t/35)): solve E=0.75, then take the first 192-frame grid endpoint strictly above the crossing. Evaluation counts are independently enumerated from all six exact window/hop formulas, yielding 125,320. The implementation contains no hardcoded expected onset/count. Recovery after 30 seconds follows analytic decay. Cardinality is checked against 15,175,918; no reference traversal estimate is substituted for it.
+
+## Final primary performance
+
+Original benchmark, one second of 48 kHz silence, 10 ms chunks, three uninstrumented repetitions each. Latency columns are medians of the per-run percentiles.
+''')
+add('| Channels | Wall min / median / max s | CPU median s | RTF | Process p50 / p95 / p99 ms | States | Published references |')
+add('|---:|---:|---:|---:|---:|---:|---:|')
+for ch,r in m['primary'].items():
+    p=r['latency_medians'];add(f"| {ch} | {f(r['wall_min'])} / {f(r['wall_median'])} / {f(r['wall_max'])} | {f(r['cpu_median'])} | {f(r['rtf'])} | {f(p['p50'])} / {f(p['p95'])} / {f(p['p99'])} | {n(r['states'])} | {n(r['references'])} |")
+add('''
+### Alternating fresh-process baseline/final comparison
+
+Three repetitions each, alternating order across repetitions; identical original timed loop, input definitions and warm-up. Maximum process latency is reported from the same raw durations after timing.
+''')
+add('| Channels | Baseline wall median s | Final wall median s | Wall speedup | Baseline / final CPU median s | Final RTF | Final p50 / p95 / p99 / max ms |')
+add('|---:|---:|---:|---:|---:|---:|---:|')
+for ch in ('1','4'):
+    a,b=m['paired']['baseline'][ch],m['paired']['final'][ch];p=b['latency_medians']
+    add(f"| {ch} | {f(a['wall_median'])} | {f(b['wall_median'])} | {m['paired']['speedup'][ch]:.2f}× | {f(a['cpu_median'])} / {f(b['cpu_median'])} | {f(b['rtf'])} | {f(p['p50'])} / {f(p['p95'])} / {f(p['p99'])} / {f(p['max'])} |")
+add('''
+The two final measurement sets are shown separately because workstation variability is large. No favorable isolated run is selected as representative. [All paired trials and commands](optimization-rev1/final03b-paired), [all final primary trials](optimization-rev1/final03b-experiments/primary.json).
+
+### Sustained execution and headroom
+''')
+for r in m['sustained']:
+    if 'total_wall_seconds' in r:
+        add(f"Five seconds of {r['channels']}-channel silence in 10 ms chunks required {f(r['total_wall_seconds'])} s wall / {f(r['cpu_seconds'])} s CPU (RTF {5/r['total_wall_seconds']:.3f}), preserving {n(r['states'])} states and {n(r['evidence_references'])} references. No resource failure occurred.")
+add('''
+The per-second windows show variable latency and service times above the incoming audio budget; stable bounded streaming latency is not established. These are service-time experiments, not integrated queue measurements. With serial 10 ms arrivals and no drops, average service above 10 ms necessarily accumulates backlog. There is **no verified real-time headroom for concurrent FAR components**. The four-channel residual acceleration required for average throughput is the final wall/audio ratio in the tables; p95/p99 and history growth impose additional limits even if average RTF later reaches one.
+''')
+quiet=m['paired']['final']['1']['wall_median'];four=m['paired']['final']['4']['wall_median'];regular=m['primary']['4']['wall_median']
+add(f"The later paired mono window leaves an observed {100*(1-quiet):.1f}% of the one-second wall budget unused, but the earlier final primary and sustained mono runs do not reproduce that headroom. It cannot be promised for concurrent FAR execution. Four-channel average throughput still needs **{four:.2f}×** further acceleration in the later paired window and **{regular:.2f}×** under the earlier final primary conditions. Host-condition variability is a material limitation; neither window is silently selected as the sole readiness result.")
+add('''
+
+The exact approved Gate E target is mono48kHz processing median below the observed chunk duration, four-channel aggregate real-time throughput on a named reference host, and no state/source-data drops below accepted resource bounds. See the [approved proposal, Gate E](../../../FAR.intellectual-artifacts/FAR.core/docs/design/FAR-audio-pain-streaming-state-implementation-proposal-rev1.md). Targets were not replaced with the older design's different channel/median goals or with an output-thinned workload. RTF≥1 establishes average throughput only for that measured case; it is not an integration certificate.
+
+## Representative stimuli, partitions and channel scaling
+
+The matrix is exploratory (one run/case) and must not be used as a stable-speed certification. Original matrix cases are unchanged; additions cover one-frame fragmentation, 44.1/96 kHz, three channels, planar invalid input and longer positive histories. Additional probes cover all remaining supported rates, deterministic irregular partitions, an exact-frontier known gap and staggered channel subsets. Full Cartesian timing is intentionally avoided; all six rates and 1/2/3/4 channels are represented across these measurements and correctness tests.
+''')
+add('| Stimulus | Audio s / preload s | Channels / rate | Block frames | Wall s / CPU s | RTF | p50 / p95 / p99 / max ms | States / references | Outcome |')
+add('|---|---:|---:|---:|---:|---:|---:|---:|---|')
+matrix=read('final03b-experiments/benchmark-matrix.json')+read('final03b-post/rate-scaling.json')+read('final03b-experiments/irregular-and-discontinuities.json')
+for r in matrix:
+    if 'wall_seconds' not in r:add(f"| {r['kind']} | {r['seconds']} | {r.get('channels',1)} | {r.get('block_frames','varied')} | — | — | — | — | {r['resource_outcome']} |");continue
+    p=r['latency_ms'];add(f"| {r['kind']} | {r['seconds']} / {r.get('preload_seconds',0)} | {r['channels']} / {r.get('rate',48000)} | {r.get('block_frames','seeded')} | {f(r['wall_seconds'])} / {f(r['cpu_seconds'])} | {f(r['rtf'])} | {f(p['p50'])} / {f(p['p95'])} / {f(p['p99'])} / {f(p['max'])} | {n(r['states'])} / {n(r['evidence_references'])} | {r['resource_outcome']} |")
+add('''
+At equivalent 250 ms positive audio, all regular 1/5/10/20/100/250 ms partition cases preserve 768 process states; reference cardinality varies with legitimate source fragmentation. The separate one-frame case covers 100 ms and produces 300 states; it is not claimed equivalent in duration to the 250 ms cases. All partition sizes are exercised without suppressing outputs or increasing the caller chunk size to meet a target. Coarse chunks reduce metadata fragmentation but delay synchronous publication; this is a measured tradeoff, not a free performance change.
+
+Three-second positive histories grow to 2,214,596 / 8,623,670 / 34,025,252 published references for mono/stereo/four channels. Exact flat aggregate materialization and public checking still produce super-proportional channel cost: every channel evaluation publishes an aggregate containing the other channels' retained evidence. Immutable sharing reduces allocation, not flat tuple cardinality or every validation traversal.
+
+## Final CPU breakdown and operation counts
+
+The following are normalized **profiled self costs**, not uninstrumented wall-time categories or direct process-CPU measurements. Cumulative columns in the raw files overlap. Process CPU totals are measured separately with `process_time`; cProfile timings remain instrumented attributions. Top four-channel rows after OPT-03b:
+''')
+add('| Function | Calls | Self s | Share of total self |')
+add('|---|---:|---:|---:|')
+last=next(x for x in m['profiles'] if x['phase']=='opt03b' and x['channels']==4)
+for r in last['top_self'][:12]:add(f"| `{r['name']}` | {n(r['calls'])} | {f(r['self'])} | {r['percent']:.2f}% |")
+add('')
+tree=ast.parse((base/'baseline-source/far_contracts/sensory.py').read_text());cl=next(x for x in tree.body if isinstance(x,ast.ClassDef) and x.name=='AudioEvidenceSpan');spanline=next(x.lineno for x in cl.body if isinstance(x,ast.FunctionDef) and x.name=='__post_init__')
+counts=[]
+for phase in ('baseline','opt01','opt02','opt04','opt05','opt03b'):
+    for r in read(phase+'/profiles.json'):
+        fs=r['functions'];row=dict(phase=phase,channels=r['channels'],spans=sum(x['calls'] for x in fs if x['line']==spanline and x['name']=='__post_init__' and x['file'].endswith('sensory.py')),uuid_eq=sum(x['calls'] for x in fs if x['file'].endswith('uuid.py') and x['name']=='__eq__'),uuid_hash=sum(x['calls'] for x in fs if x['file'].endswith('uuid.py') and x['name']=='__hash__'),due=sum(x['calls'] for x in fs if x['file'].endswith('detector.py') and x['name']=='_due'));counts.append(row)
+(base/'profile-operation-counts.json').write_text(json.dumps(counts,indent=2),encoding='utf-8')
+add('| Four-channel phase | Evidence-span constructions | UUID equality | UUID hashing | Scheduling `_due` |')
+add('|---|---:|---:|---:|---:|')
+for r in counts:
+    if r['channels']==4:add(f"| {r['phase']} | {n(r['spans'])} | {n(r['uuid_eq'])} | {n(r['uuid_hash'])} | {n(r['due'])} |")
+add('''
+The same four-channel workload still publishes 12,480 states and 1,283,746 references. Fewer constructions/hash/schedule calls therefore reflect internal work reductions, not output suppression. [Raw CPU profiles](optimization-rev1/opt03b/profiles.json), [pstats](optimization-rev1/opt03b/4ch.pstats). Final 100 ms line-traced probes separately count executed union bucket insertions, aggregate-coverage visits and required-span checks in [reference-visits.json](optimization-rev1/final03b-experiments/reference-visits.json). These are actual selected loop-body visits, not inferred cardinality; they do not count every CPU memory access.
+
+The additional one-frame profiles use only 30 ms of silence/positive input, before full spectral startup, and are explicitly prefix diagnostics, not the full stress fixture. They quantify Python provenance, validation and retirement costs before long exposure history. [Fragmentation profiles](optimization-rev1/final03b-post/one-frame-profiles.json).
+
+### Measured retirement refinement
+''')
+add('| 30 ms one-frame profile | Before / after total profiled self s | Before / after `_trim` cumulative s | Before / after UUID hash calls |')
+add('|---|---:|---:|---:|')
+old=read('post/one-frame-profiles.json');new=read('final03b-post/one-frame-profiles.json')
+for before,after in zip(old,new):
+    def selected(row,name):return sum(v['cumulative'] for v in row['functions'] if v['name']==name)
+    def hashes(row):return sum(v['calls'] for v in row['functions'] if v['name']=='__hash__' and v['file'].endswith('uuid.py'))
+    add(f"| {before['kind']} | {f(before['total_self'])} / {f(after['total_self'])} | {f(selected(before,'_trim'))} / {f(selected(after,'_trim'))} | {n(hashes(before))} / {n(hashes(after))} |")
+add('')
+add('| Alternating 30 ms positive one-frame trials | Median wall s | Median CPU s | States | Published references |')
+add('|---|---:|---:|---:|---:|')
+import statistics
+fragmented={}
+for phase in ('opt05','opt03b'):
+    rows=[json.loads(p.read_text()) for p in (base/'final03b-fragmented').glob(phase+'-*.json')]
+    assert len(rows)==3 and len({(v['states'],v['evidence_references']) for v in rows})==1
+    fragmented[phase]=statistics.median(v['wall_seconds'] for v in rows)
+    add(f"| {phase}, three fresh processes | {f(fragmented[phase])} | {f(statistics.median(v['cpu_seconds'] for v in rows))} | {n(rows[0]['states'])} | {n(rows[0]['evidence_references'])} |")
+add(f"\nThe observed prefix wall speedup from OPT-03b is **{fragmented['opt05']/fragmented['opt03b']:.2f}×** under this controlled comparison. cProfile amplifies Python-call overhead, so the profile-table reduction is not presented as an uninstrumented speedup. This is a separate workload from the primary one-second/10 ms phase table; it is not extrapolated to full stress completion. Full final experiments, including the 40-second fixture and a new 240-second full-target stress attempt, were repeated after OPT-03b. The earlier completed experiments remain under `final/`, `final-experiments/`, `post/`, `paired/` and `pre-opt03b-*`. No earlier measured result was overwritten.")
+add('''
+
+## Allocations, ownership and resource accounting
+
+Original-harness mono, one-second silence, 10 ms chunks, separate tracemalloc measurements:
+''')
+add('| Source | Traced current / peak bytes | Instrumented wall s | Whole-process working set bytes |')
+add('|---|---:|---:|---:|')
+for phase in ('baseline','opt01','opt02','opt04','opt05','opt03b'):
+    r=read(phase+'/allocation.json');cur,peak=r['traced_current_peak_bytes'];add(f"| {phase} | {n(cur)} / {n(peak)} | {f(r['wall_seconds'])} | {n(r['process_memory']['working_set_bytes'])} |")
+add('''
+The corrected-baseline trace was measured separately after final experiments using the archived source, not a different implementation. Trace timing is instrumentation overhead, not throughput. Additional final allocation snapshots cover mono/stereo/four-channel silence, a preloaded positive history and a one-frame positive prefix; line-level live deltas and peaks are retained in [allocation-samples.json](optimization-rev1/final03b-experiments/allocation-samples.json). Peak allocation is not measured inside every uninstrumented matrix trial; representative traced experiments are separate. Working set includes Python, NumPy/native allocations, harness and caller memory, so it is not detector-private logical state. Caller-retained output memory remains outside detector ownership. There are no retained private NumPy arrays in the original workload; exact float samples remain in private bounded lists. PCM bytes remain caller-owned immutable data.
+
+No existing logical charge or configured limit was reduced. The added retained range index costs 256 bytes/range. Validation scratch reserves 512 bytes per maximum simultaneous public evidence input reference in an operation; six ready heap entries reserve 1536 bytes/lane. Scalar-key sets, interval lists and wanted-channel sets exist only during construction. These reserves are additional to the original sample, DSP scratch, chunk/notification/epoch/gap, retained-span and every-output-object/reference charges. The single immutable unmapped interval fits the fixed base reserve. There is no unbounded interner, output replay cache or permanent aggregate cache.
+
+The conservative new charges can reject a workload closer to its configured logical cap earlier; no formerly rejected workload was admitted by weakening accounting. Resource failure remains explicit and postmutation failure remains FAILED without partial publication. Regression checks cover metadata/output/lineage/logical caps, exhaustion and cleanup retry. Logical admission estimates, retained Python allocations, temporary peaks, NumPy/native allocations, process RSS and caller-retained outputs are distinct quantities. Flat exact exposure history retains its approved finite-session limitation; this task does not promise indefinite streaming.
+
+## Mandatory complete-target one-frame stress attempt
+''')
+s=m['stress']
+add(f"**{s['status']} — NOT A PASS.** Requested 240,000 frames / five seconds; completed **{n(s['completed_frames'])} frames / {s['completed_audio_seconds']:.9f} s**, **{n(s['states'])} states**, **{n(s['published_evidence_references'])} published references**, in **{f(s['wall_seconds'])} s wall / {f(s['cpu_seconds'])} s CPU**. Exact termination: {s['exception'] or s['status']}. Final retained chunks {n(s['final_chunks'])}, exposure lineage spans {n(s['final_lineage'])}; final working set {n(s['process_memory']['working_set_bytes'])} bytes.")
+t=s['completed_audio_seconds']
+phase=('initial silence only; no weak or positive phase executed' if t<1 else 'initial silence completed and first weak phase partially executed; positive phase not reached' if t<2 else 'positive phase partially executed; later recovery not reached' if t<3 else 'positive phase completed and second weak phase partially executed; final silence not reached' if t<4 else 'final silence partially executed' if t<5 else 'all five stimulus phases executed')
+add(f"\nExecuted phase coverage: **{phase}**. " + ('Final exposure lineage is zero; the full-target attempt does not measure positive exposure-history cost.' if s['final_lineage']==0 else 'Positive exposure lineage exists, but partial execution is not certification of the complete history/recovery fixture.'))
+add('\nPublished references above are cumulative across operations. The 20,000,000 batch-reference override applies to each operation, not to that cumulative total.')
+add('''
+The complete approved stimulus remained one second zero, one second 1 kHz RMS −70 dBFS, one second constant 0.8, one second RMS −70 dBFS, one second zero, all in one-frame submissions. The weak amplitude includes sqrt(2); an independent full-period numerical check verifies −70 dBFS. The corrected historical harness was inspected. Original overrides: 300,000 chunk records, 600,000 retained span references, 20,000,000 batch references, 512 MiB logical budget. No configured override was changed to obtain success.
+
+The [240-second plan](optimization-rev1/stress-plan.json) was recorded before execution; budget checks occur between processing calls. [Full outcome](optimization-rev1/final03b-experiments/five-second-one-frame-stress.json) and [0.1-second checkpoints](optimization-rev1/final03b-experiments/stress-progress.json) include output/reference growth, p50/p95/p99/max latency, retained metadata and working set. Checkpoint lineage distinguishes initial-window fragmentation from retained positive exposure history. The separate 100 ms positive one-frame matrix case does exercise retained positive history but cannot stand in for the full five-second fixture. Previous 120-second and current 240-second prefixes are not a controlled speedup comparison under different budgets/workstation conditions.
+
+Initial one-frame cost comes from constructing/checking many exact window-evidence spans and repeatedly retiring/traversing fragmented metadata. Positive histories additionally grow exposure lineage and flat evidence in every required aggregate. Range indexing cannot make a one-frame window contain fewer required distinct source chunks. Public flat materialization has at least output-cardinality cost. Retirement bookkeeping may admit further internal improvement, but it does not eliminate the required flat publication cost or establish full-stress feasibility.
+
+## Internal detection-to-return latency
+
+Instrumented positive mono input, actual Clock readings preserved. First positive source endpoint is frame 288 (6 ms) in all cases. Totals include wrapper overhead, and input acquisition/buffering before entry is excluded.
+''')
+add('| Input ms | Mechanism work excluding aggregate ms | Aggregate assessments ms | First positive after entry ms | Remaining to return ms | Batch construction ms | Caller return ms |')
+add('|---:|---:|---:|---:|---:|---:|---:|')
+for r in m['delivery']:add(f"| {r['block_frames']/48:g} | {f(r['mechanism_work_ms_excluding_aggregate'])} | {f(r['aggregate_assessment_ms'])} | {f(r['first_positive_after_entry_ms'])} | {f(r['remaining_to_return_ms'])} | {f(r['batch_construction_ms'])} | {f(r['caller_return_ms'])} |")
+add('''
+The Clock read occurs after mechanism computation for contributions and after aggregate calculation/evidence union, before public allocation/projection, for assessments. A positive detection timestamp therefore identifies internal assessment, not caller delivery. The caller receives the batch only after remaining evaluations, validation and batch construction finish. No callback, iterator, partial publication or asynchronous API was introduced. Reducing this synchronous delay through a new delivery API requires a separate architecture-owner decision.
+
+## Prioritized remaining work
+
+| Priority / classification | Evidence and possible benefit | Uncertainty / decision |
+|---|---|---|
+| 1 — NATIVE IMPLEMENTATION CANDIDATE | Union, scalar-key coverage, validation and flat record construction dominate final profiles. Optimize these loops while preserving all public records, ordering, clocks and failure checks. | No native speedup was measured. Python object construction/public tuple cardinality remain costs. New dependencies or language migration need separate authorization. |
+| 2 — INTERNAL OPTIMIZATION | Investigate incremental chunk-retirement membership for highly fragmented one-frame inputs, and avoid repeated private metadata scans. | A new bounded reference index would need proof across every gap, epoch, expiry and cleanup path, conservative accounting and differential fail-stop tests. Benefit is workload specific; the original 10 ms profile has tiny `_trim` self time. Not implemented as an unverified lifetime cache. |
+| 3 — PUBLIC CONTRACT CHANGE REQUIRED | Persistent/lazy public provenance could avoid flattening and rechecking full history in every aggregate. | Changes evidence representation, equality/ownership/lifetime and validation guarantees; owner approval required. No such change made. |
+| 4 — ARCHITECTURAL DECISION REQUIRED | Incremental delivery could expose a positive result before the rest of a large synchronous call completes. | Changes operation atomicity/delivery and possibly concurrency. Requires owner-defined semantics and separate work. |
+| 5 — NOT JUSTIFIED BY MEASUREMENTS | Aggregate arithmetic cache, FFT kernels and sample-ring rewrite. | Current measured shares are small; no benefit sufficient to justify implementation risk/complexity. Reconsider only after metadata costs move. |
+
+No proposed future acceleration is presented as measured. No concurrency, native dependency, history relaxation, model/cadence change or downstream integration was silently adopted.
+
+## Artifacts, production scope and repository integrity
+
+Production changes are exactly `FAR.local-affect-detector/src/far_local_affect_detector/detector.py`, its `contracts.py`, and `FAR.contracts/src/far_contracts/sensory.py`. Supporting changes are the new `tests/test_optimization.py`, this report and the isolated `docs/audit/optimization-rev1/` evidence tree. [Production patch](optimization-rev1/production-changes.patch), [final source hashes](optimization-rev1/final-source.json), [integrity verification](optimization-rev1/integrity-verification.json), [reproduction commands](optimization-rev1/README.md).
+
+All 338 initial files across the seven captured repositories were checked: only the three authorized production files differ, and the other 335 match byte-for-byte, including historical reports/evidence, existing tests, profiles, package configuration and approved designs. HEADs and staging are unchanged. Public class fields, annotations, frozen/slots decorators and method signatures match the corrected baseline; exported package files and dependency declarations are unchanged. Final production hashes match the last accepted OPT-03b source snapshot.
+
+The initial hash baseline covers local detector, contracts, Clock, audio-salience, Thalamus, core and intellectual-artifacts. Additional excluded repositories were never written by this task; their final read-only status is recorded separately in [additional-repositories.json](optimization-rev1/additional-repositories.json), without claiming an initial hash comparison for them. No commit, push, dependency installation, sensor acquisition, architecture redesign, packaging remediation or integration occurred.
+
+A startup-only final harness error (class objects were mistaken for functions while redirecting output globals) was corrected before measurement; its failed command/log is preserved as `final/startup-failure-*`. It was not a production or correctness failure. All subsequent final/post subprocess checks returned zero; the stress subprocess returning normally means its partial outcome was recorded, not that the workload passed. [Evidence manifest](optimization-rev1/evidence-manifest.json) fingerprints the finished artifacts, excluding itself.
+''')
+report=base.parent/'audio-pain-detector-performance-optimization-rev1.md'
+report.write_text('\n'.join(lines)+'\n',encoding='utf-8')
+print(report)

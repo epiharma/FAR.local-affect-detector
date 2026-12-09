@@ -1,0 +1,76 @@
+[
+  {
+    "name": "regression",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\tests\\run_tests.py"
+    ],
+    "returncode": 0,
+    "wall": 37.19711189999725
+  },
+  {
+    "name": "independent",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\verify.py",
+      "independent",
+      "after",
+      "opt05"
+    ],
+    "returncode": 0,
+    "wall": 8.97280099999989
+  },
+  {
+    "name": "equivalence",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\verify.py",
+      "equivalence",
+      "after",
+      "opt05"
+    ],
+    "returncode": 0,
+    "wall": 5.309438399999635,
+    "exact_equivalence": true
+  },
+  {
+    "name": "benchmarks",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\verify.py",
+      "benchmarks",
+      "after",
+      "opt05"
+    ],
+    "returncode": 0,
+    "wall": 33.889747199998965
+  },
+  {
+    "name": "profile",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\worker.py",
+      "profile",
+      "opt05"
+    ],
+    "returncode": 0,
+    "wall": 29.04378120000183
+  },
+  {
+    "name": "allocation",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\worker.py",
+      "allocation",
+      "opt05"
+    ],
+    "returncode": 0,
+    "wall": 5.472854199997528
+  }
+]

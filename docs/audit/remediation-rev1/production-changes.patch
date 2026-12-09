@@ -1,0 +1,108 @@
+--- before/FAR.local-affect-detector/src/far_local_affect_detector/detector.py
++++ after/FAR.local-affect-detector/src/far_local_affect_detector/detector.py
+@@ -544,12 +544,16 @@
+                         if old is None or b>old[0] or (unknown and not old[1]):
+                             raise ValueError('new facts for a retired registration cannot be recovered safely')
+                         continue
++                    if lane.started and a > lane.cursor:
++                        raise ValueError('gap begins beyond the established channel frontier')
+                     if lane.started and a < lane.cursor and (old is None):
+                         raise ValueError('gap contradicts admitted samples')
+-                    if old is not None and b > old[0] and (lane.cursor > old[0]) and (not lane.unavailable):
++                    # A different open gap does not prove that the interval
++                    # after this historical gap contained no valid evidence.
++                    if old is not None and b > old[0] and lane.cursor > old[0]:
+                         raise ValueError('gap refinement contradicts admitted samples')
+                     unknown=d.start_frame is None or value.reason in (DiscontinuityReason.SOURCE_RESTART,DiscontinuityReason.SOURCE_RECONFIGURATION)
+-                    if old is not None and not old[1] and unknown and lane.cursor>old[0] and not lane.unavailable:
++                    if old is not None and not old[1] and unknown and lane.cursor>old[0]:
+                         raise ValueError('late unknown refinement cannot safely recover used evidence')
+         except (ValueError, TypeError, AttributeError) as e:
+             raise DetectorInputError(str(e)) from e
+--- before/FAR.local-affect-detector/src/far_local_affect_detector/contracts.py
++++ after/FAR.local-affect-detector/src/far_local_affect_detector/contracts.py
+@@ -97,6 +97,8 @@
+             raise ValueError('invalid contribution type')
+         if type(x.channel_id) is not str or not x.channel_id or any(type(s) is not AudioEvidenceSpan or s.channel_ids!=(x.channel_id,) for s in x.source_evidence):
+             raise ValueError('invalid contributor evidence/channel')
++        if len(set(x.source_evidence)) != len(x.source_evidence):
++            raise ValueError('duplicate contributor evidence')
+         if x.status is ContributionStatus.VALID:
+             if x.value is None or x.evaluated_at is None or x.supported_until_frame is None or (not x.source_evidence) or type(x.evidence_interval) is not EvidenceInterval:
+                 raise ValueError('valid contribution missing evidence')
+@@ -109,12 +111,21 @@
+             raise ValueError('invalid state context/interval')
+         if any(type(s) is not AudioEvidenceSpan or s.registration!=x.context.registration for s in x.source_evidence):
+             raise ValueError('invalid state source evidence')
++        aggregate_spans = set(x.source_evidence)
++        if len(aggregate_spans) != len(x.source_evidence):
++            raise ValueError('duplicate state source evidence')
+         if not x.source_evidence or set(x.chunk_ids) != {s.chunk_id for s in x.source_evidence}:
+             raise ValueError('invalid evidence projection')
+         if len(set(x.chunk_ids))!=len(x.chunk_ids) or any(type(v) is not UUID for v in x.chunk_ids):raise ValueError('invalid chunk identities')
+         if not x.mechanisms or any(type(v) is not MechanismContribution for v in x.mechanisms):raise ValueError('invalid mechanism records')
+         pairs={(v.mechanism,v.channel_id) for v in x.mechanisms};channels={v.channel_id for v in x.mechanisms}
+         if len(pairs)!=len(x.mechanisms) or pairs!={(m,c) for m in MechanismId for c in channels} or not channels<=set(x.context.registration.channel_ids):raise ValueError('incomplete contributor roster')
++        for contribution in x.mechanisms:
++            for span in contribution.source_evidence:
++                if span.registration != x.context.registration:
++                    raise ValueError('contributor evidence outside state registration')
++                if span not in aggregate_spans and not _evidence_is_covered(span, x.source_evidence):
++                    raise ValueError('aggregate evidence does not cover contributor evidence')
+         valid=[v for v in x.mechanisms if v.status is ContributionStatus.VALID]
+         expected=AssessmentStatus.COMPLETE if len(valid)==len(x.mechanisms) else AssessmentStatus.PARTIAL if valid else AssessmentStatus.UNAVAILABLE
+         if x.assessment is not expected:raise ValueError('inconsistent completeness')
+@@ -135,3 +146,26 @@
+     if type(x) is AudioEvaluationContext and type(x.registration) is not AudioRegistration:raise ValueError('invalid registration')
+     if type(x) is AudioPainStateBatch and any((type(v) is not LocalPainState for v in x.states)):
+         raise ValueError('wrong state family')
++
++
++def _evidence_is_covered(required, aggregate):
++    """Check interval coverage, including merged, adjacent or overlapping spans.
++
++    Source registration is checked by the caller. A range from another chunk
++    or channel cannot satisfy a direct dependency at the same coordinates.
++    No evidence is changed or retained by this constructor check.
++    """
++    intervals = sorted(
++        (span.start_frame, span.stop_frame)
++        for span in aggregate
++        if span.chunk_id == required.chunk_id
++        and all(channel in span.channel_ids for channel in required.channel_ids)
++    )
++    covered_until = required.start_frame
++    for start, stop in intervals:
++        if start > covered_until:
++            break
++        covered_until = max(covered_until, stop)
++        if covered_until >= required.stop_frame:
++            return True
++    return False
+--- before/FAR.contracts/src/far_contracts/sensory.py
++++ after/FAR.contracts/src/far_contracts/sensory.py
+@@ -303,10 +303,24 @@
+             raise ValueError('missing evidence')
+         if type(value.evidence_interval) is not EvidenceInterval or not _immutable(value.source_evidence):
+             raise ValueError('immutable typed evidence required')
++        _validate_unique_evidence(value.source_evidence)
+         if all((type(x) is AudioEvidenceSpan for x in value.source_evidence)) and set(value.chunk_ids) != {x.chunk_id for x in value.source_evidence}:
+             raise ValueError('evidence projection mismatch')
+     if n == 'DetectorResultBatch' and (type(value.signals) is not tuple or any((type(s) not in (LocalPain, LocalBliss) for s in value.signals))):
+         raise ValueError('immutable occurrence batch required')
++
++
++def _validate_unique_evidence(evidence):
++    """Reject duplicates without requiring generic modality evidence to hash."""
++    try:
++        unique_count = len(set(evidence))
++    except TypeError:
++        for index, item in enumerate(evidence):
++            if item in evidence[:index]:
++                raise ValueError('duplicate source evidence')
++    else:
++        if unique_count != len(evidence):
++            raise ValueError('duplicate source evidence')
+ 
+ def _immutable(x):
+     from dataclasses import is_dataclass, fields

@@ -1,0 +1,31 @@
+{
+  "seconds": 40,
+  "channels": 1,
+  "block_ms": 250,
+  "traced": false,
+  "process_ms_percentiles": {
+    "p50": 381.4041499990708,
+    "p95": 524.4194999972023,
+    "p99": 653.9162200018108
+  },
+  "wall_seconds": 61.668792100001156,
+  "states": 125320,
+  "span_references": 15175918,
+  "peak_retained_chunks": 160,
+  "peak_exposure_spans": 160,
+  "traced_current_peak_bytes": null,
+  "process_memory": {
+    "working_set_bytes": 48893952,
+    "peak_working_set_bytes": 49328128
+  },
+  "last_borrowed_pcm_bytes": 48000,
+  "retained_ndarray_bytes": 0,
+  "first_positive_frame": 990144,
+  "expected_first_positive_frame": 990144,
+  "max_ode_absolute_error": 1.2468961418932167e-09,
+  "last_exposure": 0.7285344380947029,
+  "derived_first_positive_frame": 990144,
+  "derived_state_count": 125320,
+  "retained_all_160_chunks": true,
+  "final_evidence_coverage": "PASS"
+}

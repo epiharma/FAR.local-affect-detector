@@ -1,0 +1,20 @@
+{
+  "FAR.memory-core": {
+    "head": "ecc5284f7a5d1d5996a1e3dc85b7fdad42820689",
+    "status": "",
+    "staged": "",
+    "observation": "Final read-only observation; not part of the seven-repository initial hash baseline. No task command wrote to this repository."
+  },
+  "FAR.video-salience-detector": {
+    "head": "1a5ada71f8ad2c0774292e2f84b6947ae64cd198",
+    "status": "",
+    "staged": "",
+    "observation": "Final read-only observation; not part of the seven-repository initial hash baseline. No task command wrote to this repository."
+  },
+  "ai-entity": {
+    "head": "223ea8bb30417bdb876a8b0bc366a57ed0931d5f",
+    "status": " M docs/.obsidian/appearance.json\n M docs/.obsidian/workspace.json\n?? docs/.obsidian/graph.json\n?? docs/adr/ADR-004-intellectual-property-and-licensing.md\n?? \"docs/design/DESIGN-008-next steps.md\"\n?? docs/design/DESIGN-009-edge-cloud-physical-deployment.md\n?? docs/design/DESIGN-009-thalamus-sensory-routing-and-live-observation.md\n?? docs/design/FAR_local_audio_salience_detector_v1_design.md\n?? docs/design/thalamus.png\n",
+    "staged": "",
+    "observation": "Final read-only observation; not part of the seven-repository initial hash baseline. No task command wrote to this repository."
+  }
+}

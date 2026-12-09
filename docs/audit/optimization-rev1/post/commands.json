@@ -1,0 +1,46 @@
+[
+  {
+    "name": "paired",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\paired.py"
+    ],
+    "returncode": 0,
+    "wall": 100.06167950000236
+  },
+  {
+    "name": "baseline-allocation",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\worker.py",
+      "allocation",
+      "baseline"
+    ],
+    "returncode": 0,
+    "wall": 9.356103699999949
+  },
+  {
+    "name": "rate-scaling",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\supplement.py",
+      "rates"
+    ],
+    "returncode": 0,
+    "wall": 2.805443400000513
+  },
+  {
+    "name": "one-frame-profile",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\supplement.py",
+      "fragmented-profile"
+    ],
+    "returncode": 0,
+    "wall": 25.269916600002034
+  }
+]

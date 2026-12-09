@@ -1,0 +1,68 @@
+[
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\fragmented_comparison.py",
+      "opt05",
+      "0"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\fragmented_comparison.py",
+      "opt03b",
+      "0"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\fragmented_comparison.py",
+      "opt03b",
+      "1"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\fragmented_comparison.py",
+      "opt05",
+      "1"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\fragmented_comparison.py",
+      "opt05",
+      "2"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\fragmented_comparison.py",
+      "opt03b",
+      "2"
+    ],
+    "returncode": 0,
+    "output": ""
+  }
+]

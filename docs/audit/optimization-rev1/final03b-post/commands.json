@@ -1,0 +1,46 @@
+[
+  {
+    "name": "paired",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\paired.py"
+    ],
+    "returncode": 0,
+    "wall": 38.01106720000098
+  },
+  {
+    "name": "rate-scaling",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\supplement.py",
+      "rates",
+      "final03b-post"
+    ],
+    "returncode": 0,
+    "wall": 0.8956569000001764
+  },
+  {
+    "name": "one-frame-profile",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\supplement.py",
+      "fragmented-profile",
+      "final03b-post"
+    ],
+    "returncode": 0,
+    "wall": 5.293727100000979
+  },
+  {
+    "name": "fragmented-comparison",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\optimization-rev1\\fragmented_comparison.py"
+    ],
+    "returncode": 0,
+    "wall": 9.788901399999304
+  }
+]
