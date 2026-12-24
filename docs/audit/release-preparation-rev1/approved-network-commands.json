@@ -1,0 +1,49 @@
+{
+  "permission": "approved require_escalated tool access; normal pip retrieval, no policy changes",
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--retries",
+        "1",
+        "--timeout",
+        "20",
+        "--report",
+        "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\build-install-report-approved-network.json",
+        "setuptools>=77",
+        "build>=1.2",
+        "wheel"
+      ],
+      "returncode": 0,
+      "evidence": "build-install-report-approved-network.json plus environment inventory; stdout in tool execution transcript"
+    },
+    {
+      "argv": [
+        "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "pip",
+        "download",
+        "--disable-pip-version-check",
+        "--retries",
+        "1",
+        "--timeout",
+        "20",
+        "--dest",
+        "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\wheelhouse",
+        "setuptools>=77",
+        "build>=1.2",
+        "wheel",
+        "pytest>=8",
+        "numpy==2.4.6"
+      ],
+      "returncode": 0,
+      "evidence": "wheelhouse files and hashes; stdout in tool execution transcript"
+    }
+  ]
+}

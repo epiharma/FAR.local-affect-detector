@@ -1,0 +1,6 @@
+{
+  "declared": ">=3.11",
+  "source_syntax_python311": true,
+  "installed_runtime_tested": "CPython3.14.2 Windows x64 only",
+  "other_supported_runtimes": "not executed in this task"
+}

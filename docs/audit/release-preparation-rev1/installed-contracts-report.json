@@ -1,0 +1,58 @@
+{
+  "version": "1",
+  "pip_version": "25.3",
+  "install": [
+    {
+      "download_info": {
+        "url": "file:///C:/Users/xarma/Projects/FAR/FAR.local-affect-detector/docs/audit/release-preparation-rev1/dist/far_contracts-0.1.0.dev0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=01bcef2fefd4d65c77cc0eedd2a4b85e68427a590afec2cde5fcf927de39ee84",
+          "hashes": {
+            "sha256": "01bcef2fefd4d65c77cc0eedd2a4b85e68427a590afec2cde5fcf927de39ee84"
+          }
+        }
+      },
+      "is_direct": true,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "far-contracts",
+        "version": "0.1.0.dev0",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Shared FAR clock and detector sensitivity contracts",
+        "description": "# FAR.contracts\r\n\r\n## Local affect states\r\n\r\n`LocalPainState` and `LocalBlissState` are distinct frozen types, each containing exactly `id`, `sensor_id`, `detector_id`, `detected_at`, `intensity`. Identities are UUIDs; detected_at is a mandatory nonnegative strict AgentTimestamp even for zero/None. Intensity is finite in [0,1] or None. `DetectorResultBatch[T].signals` is an immutable tuple containing one affect-state family. Empty batch and a None-valued state are distinct. Legacy LocalPain/LocalBliss occurrences are retired; Memory affect nodes are separate and unchanged.\r\n\r\n`AudioDiscontinuityDetails.registration` identifies current/previous registration. Epoch transitions additionally set `next_registration`, require SOURCE_RESTART/SOURCE_RECONFIGURATION and prohibit gap coordinates. Ordinary gap notifications omit next_registration and retain known-range or unknown-anchor semantics. SensoryChunk capture intervals, AudioEvidenceSpan and unrelated time/sensitivity contracts remain available.\r\n\r\n## Shared Agent Clock\r\n\r\n`AgentTimestamp` and `AgentDuration` are distinct semantic `NewType` wrappers over integer nanoseconds. `Clock` exposes read-only `timeline_id: UUID` and `now() -> AgentTimestamp`. The implementation and controller live in FAR.clock. Core supplies a separate read-only view to consumers. Runtime value validation belongs to concrete clock/snapshot boundaries. Integer resolution does not establish physical accuracy. Compare experience times only within the same timeline. Existing sensitivity APIs remain available.\r\n\r\n`far-contracts` provides a typed Python 3.11+ interface for controlling detector sensitivity. Consumers accept a `far_contracts.SensitivityControllable` by dependency injection. Detectors satisfy the protocol by implementing its three methods.\r\n\r\n| Method | Contract |\r\n|---|---|\r\n| `get_sensitivity_range()` | Returns a frozen `SensitivityRange(minimum, maximum)` with inclusive, finite, positive bounds containing 1.0. |\r\n| `get_sensitivity()` | Returns the effective multiplier currently applied. A fresh detector starts at 1.0. |\r\n| `set_sensitivity(value)` | Applies a finite positive request and returns the effective multiplier within the advertised bounds. Out-of-range requests clamp to the nearest bound. A subsequent query reflects the applied value until the next change. |\r\n\r\nA multiplier above 1.0 increases sensitivity. A multiplier below 1.0 reduces it. Sending 1.0 restores default sensitivity. Each detector owns its bounds and the interpretation of the applied multiplier. Modulation must preserve original sensor data, learned baselines and internal learning mechanisms.\r\n\r\nThe Python API accepts floats and integers representable as finite floats. Booleans and other types raise `TypeError`. Zero, negative and nonfinite values, and integer overflow raise `ValueError`. A rejected request preserves the previous sensitivity. Detector authors can use `SensitivityRange.clamp(value)` for validation and clamping.\r\n\r\n## Try it locally\r\n\r\n```sh\r\npython -m pip install -e \".[dev]\"\r\npython examples/reference_detector.py\r\npython -m pytest -q\r\n```\r\n\r\n[Implementation handoff](docs/implementation.md) · [Proprietary license](LICENSE)\r\n",
+        "description_content_type": "text/markdown",
+        "license_expression": "LicenseRef-Proprietary",
+        "license_file": [
+          "LICENSE"
+        ],
+        "requires_dist": [
+          "build>=1.2; extra == \"dev\"",
+          "pytest>=8; extra == \"dev\"",
+          "ruff>=0.11; extra == \"dev\"",
+          "mypy>=1.15; extra == \"dev\""
+        ],
+        "requires_python": ">=3.11",
+        "provides_extra": [
+          "dev"
+        ]
+      }
+    }
+  ],
+  "environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.14.2",
+    "os_name": "nt",
+    "platform_machine": "AMD64",
+    "platform_release": "11",
+    "platform_system": "Windows",
+    "platform_version": "10.0.26300",
+    "python_full_version": "3.14.2",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.14",
+    "sys_platform": "win32"
+  }
+}

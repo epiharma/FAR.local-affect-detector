@@ -1,0 +1,33 @@
+{
+  "available": true,
+  "correct_location": true,
+  "unchanged": true,
+  "sha256": "448fdbc1096cc00d3ece5d642b7fbb6ea56cabbb93693006e226cdf24c614440",
+  "references": [
+    {
+      "path": "FAR.intellectual-artifacts/FAR.core/docs/design/FAR-local-affect-streaming-state-simplification-design-rev1.md",
+      "exists": true
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/audio-pain-detector-architecture-simplification-rev1.md",
+      "exists": true
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/audio-pain-detector-simplified-architecture-audit-rev1.md",
+      "exists": true
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/simplification-rev1/README.md",
+      "exists": true
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/simplification-rev1/independent/independent-review.md",
+      "exists": true
+    },
+    {
+      "path": "FAR.local-affect-detector/docs/audit/simplification-rev1/integrity-verification.json",
+      "exists": true
+    }
+  ],
+  "classification": "historical retrospective research, not architecture authority; older packaging blocker is an as-of-case-study observation"
+}

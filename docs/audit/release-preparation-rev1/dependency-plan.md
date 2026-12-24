@@ -1,0 +1,11 @@
+# Isolated dependency resolution plan
+
+Recorded before installing verification dependencies. Production modules match the final simplification fingerprints. Both packages declare setuptools.build_meta with setuptools>=77, Python>=3.11 and unchanged version0.1.0.dev0. System Python3.14.2 has no setuptools/build/wheel/pytest; setuptools is absent rather than merely an incompatible backend. No cached locally built wheels were found.
+
+Create dedicated venvs under C:/Users/xarma/Projects/FAR/.verification-envs/release-preparation-rev1: build, installed, sdist-build and sdist-installed. Do not modify global packages, existing venvs, OS/security/power settings or other repositories. Preserve the normal trusted pip retrieval mechanism and record URLs/versions through pip reports. No backend/framework/name/version migration is needed.
+
+Build environment: declared setuptools>=77 plus build>=1.2 and wheel, including only required transitives. Installed verification environment: pytest>=8 for the complete applicable test inventory, NumPy==2.4.6 to match the verified numerical dependency, and both locally built FAR wheels. Install FAR.contracts by exact wheel path and install detector by exact wheel path with --no-deps; never resolve private FAR package names from a public index. Verify Requires-Dist separately, then pip check.
+
+Download reusable dependency wheels to a dedicated local wheelhouse when possible. A separate clean sdist-build venv receives the same recorded build wheels; build both wheels from inspected/extracted sdists with no dependency retrieval during build. A separate sdist-installed venv receives those rebuilt local wheels and pinned runtime/test dependencies. Noneditable installed tests run from copied test/harness files with Python isolated mode and no checkout source paths; assert every imported production path is within that venv. Static source probes remain separately classified.
+
+If normal retrieval is blocked, retain the exact error and do not bypass restrictions. Production algorithms, dependencies and versions remain unchanged. Current regression/audit/numerical/stress fixtures are copied/adapted only for installed-path isolation; historical scripts/evidence remain immutable.

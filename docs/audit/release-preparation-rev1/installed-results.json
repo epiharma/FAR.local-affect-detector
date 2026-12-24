@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "source_checkout_imports": false,
+  "editable": false,
+  "regression_environments": [
+    "installed",
+    "sdist-installed"
+  ],
+  "full_fixture_environment": "installed",
+  "sdist_equivalence": "identical production bytes plus complete installed regression/audit/public API smoke"
+}

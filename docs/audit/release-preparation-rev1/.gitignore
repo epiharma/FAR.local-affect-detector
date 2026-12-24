@@ -1,0 +1,8 @@
+dist/
+rebuilt/
+wheelhouse/
+projects/
+extracted/
+source/
+__pycache__/
+*.pyc

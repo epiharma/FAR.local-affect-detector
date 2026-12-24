@@ -1,0 +1,11 @@
+Looking in links: c:\Users\xarma\Projects\FAR\FAR.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\numpy-2.4.6-cp314-cp314-win_amd64.whl
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\pytest-9.2.0-py3-none-any.whl
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\colorama-0.4.6-py2.py3-none-any.whl (from pytest>=8)
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\iniconfig-2.3.1-py3-none-any.whl (from pytest>=8)
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\packaging-26.4-py3-none-any.whl (from pytest>=8)
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\pluggy-1.7.0-py3-none-any.whl (from pytest>=8)
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\pygments-2.21.0-py3-none-any.whl (from pytest>=8)
+Installing collected packages: pygments, pluggy, packaging, numpy, iniconfig, colorama, pytest
+
+Successfully installed colorama-0.4.6 iniconfig-2.3.1 numpy-2.4.6 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0

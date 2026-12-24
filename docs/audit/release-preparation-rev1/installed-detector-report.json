@@ -1,0 +1,46 @@
+{
+  "version": "1",
+  "pip_version": "25.3",
+  "install": [
+    {
+      "download_info": {
+        "url": "file:///C:/Users/xarma/Projects/FAR/FAR.local-affect-detector/docs/audit/release-preparation-rev1/dist/far_local_affect_detector-0.1.0.dev0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=dbcbe64f2d8e5e798962852b7f69f0c7bc6f406c63187d76ef3cb2a9322fb172",
+          "hashes": {
+            "sha256": "dbcbe64f2d8e5e798962852b7f69f0c7bc6f406c63187d76ef3cb2a9322fb172"
+          }
+        }
+      },
+      "is_direct": true,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "far-local-affect-detector",
+        "version": "0.1.0.dev0",
+        "summary": "Experimental uncalibrated Audio Pain streaming states",
+        "description": "# FAR Audio Pain Detector\r\n\r\nStandalone synchronous acoustic pain computation. The approved simplification publishes shared far_contracts.LocalPainState records with exactly id, sensor_id, detector_id, detected_at and intensity. Intensity is None with no valid contribution, otherwise the available-contribution aggregate in [0,1], including zero. LocalBlissState is a separate shared contract; no Bliss algorithm is implemented.\r\n\r\nAudioPainDetector preserves its sensor_id/detector_id/Clock/profile/limits constructor and start/process/notify_discontinuity/close operations. Each returns DetectorResultBatch[LocalPainState] with an immutable signals tuple. Every completed mechanism/channel evaluation publishes a distinct state, including repeated zero values. detected_at is the actual Shared Agent Clock reading at determination, before allocation. Calls are externally serialized; there are no workers, callbacks or timers.\r\n\r\nThe six computations retain approved DSP/profile/schedule/exposure mathematics. Private state contains bounded sample lookback, current contributions/support, source cursors, transient previous features, exposure E and active gaps. No computational evidence, chunk projection, exposure lineage or lifetime notification/gap/epoch ledger is retained. Caller-retained output history remains caller-owned.\r\n\r\nOverlapping/historical input rejects before mutation. Forward missing ranges are classified as gaps. Known gaps up to and including150ms freeze exposure across missing time; longer gaps reset it. Unknown gaps immediately reset affected context; valid ordered input resumes without another notification. Active repeated facts are idempotent; historical refinements reject after resume.\r\n\r\nAn epoch change requires SensorDiscontinuity with SOURCE_RESTART or SOURCE_RECONFIGURATION and AudioDiscontinuityDetails(registration=previous, channel_ids=all_monitored_channels, next_registration=next). All gap coordinates must be None in this variant. Previous must match the current registration, next must identify a compatible new acquisition of the same source. A chunk cannot authorize the transition. Reset preserves logical identities, intrinsic profile, Clock and lifecycle. Producers guarantee epoch uniqueness; no history is retained to detect their reuse.\r\n\r\nInput rejection is atomic; postmutation failures are fail-stop and return no partial successful batch. A failed close can be retried for cleanup without replay. Resource limits cover channels, input/lookback, scalar output count, logical bytes and coordinate/identity widths. Exact-history limits are retired. Shared raw sensory envelopes and Memory node semantics remain independent.\r\n\r\nRun current tests with python -B tests/run_tests.py. Historical tests are archived with an assertion migration register in docs/audit/simplification-rev1/historical-tests. See the [implementation report](docs/audit/audio-pain-detector-architecture-simplification-rev1.md), [audit](docs/audit/audio-pain-detector-simplified-architecture-audit-rev1.md) and [evidence](docs/audit/simplification-rev1/README.md). Performance is experimental; standalone throughput does not establish integration readiness. No downstream integration or Memory mapping is implemented.\r\n",
+        "description_content_type": "text/markdown",
+        "requires_dist": [
+          "far-contracts==0.1.0.dev0",
+          "numpy>=1.26"
+        ],
+        "requires_python": ">=3.11"
+      }
+    }
+  ],
+  "environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.14.2",
+    "os_name": "nt",
+    "platform_machine": "AMD64",
+    "platform_release": "11",
+    "platform_system": "Windows",
+    "platform_version": "10.0.26300",
+    "python_full_version": "3.14.2",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.14",
+    "sys_platform": "win32"
+  }
+}

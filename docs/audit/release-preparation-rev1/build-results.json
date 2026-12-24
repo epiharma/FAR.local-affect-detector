@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "wheels": 2,
+  "sdists": 2,
+  "rebuilt_wheels": 2,
+  "production_content_equal": true,
+  "backend": "setuptools.build_meta",
+  "build_framework_unchanged": true,
+  "installed_envs": [
+    "installed",
+    "sdist-installed"
+  ]
+}

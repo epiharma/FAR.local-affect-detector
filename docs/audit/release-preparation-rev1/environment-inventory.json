@@ -1,0 +1,547 @@
+{
+  "isolated": {
+    "build": {
+      "executable": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build\\Scripts\\python.exe",
+      "prefix": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build",
+      "base_prefix": "C:\\Python314",
+      "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=0, no_user_site=1, no_site=0, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "user_site_enabled": false,
+      "packages": [
+        {
+          "name": "build",
+          "version": "1.6.1"
+        },
+        {
+          "name": "colorama",
+          "version": "0.4.6"
+        },
+        {
+          "name": "packaging",
+          "version": "26.4"
+        },
+        {
+          "name": "pip",
+          "version": "25.3"
+        },
+        {
+          "name": "pyproject_hooks",
+          "version": "1.3.3"
+        },
+        {
+          "name": "setuptools",
+          "version": "84.2.1"
+        },
+        {
+          "name": "wheel",
+          "version": "0.48.0"
+        }
+      ],
+      "selected": {
+        "setuptools": "84.2.1",
+        "build": "1.6.1",
+        "wheel": "0.48.0",
+        "pytest": null,
+        "numpy": null
+      },
+      "pyvenv_cfg": "home = C:\\Python314\ninclude-system-site-packages = false\nversion = 3.14.2\nexecutable = C:\\Python314\\python.exe\ncommand = C:\\Python314\\python.exe -m venv C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build\n"
+    },
+    "installed": {
+      "executable": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "prefix": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed",
+      "base_prefix": "C:\\Python314",
+      "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=0, no_user_site=1, no_site=0, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "user_site_enabled": false,
+      "packages": [
+        {
+          "name": "colorama",
+          "version": "0.4.6"
+        },
+        {
+          "name": "far-contracts",
+          "version": "0.1.0.dev0"
+        },
+        {
+          "name": "far-local-affect-detector",
+          "version": "0.1.0.dev0"
+        },
+        {
+          "name": "iniconfig",
+          "version": "2.3.1"
+        },
+        {
+          "name": "numpy",
+          "version": "2.4.6"
+        },
+        {
+          "name": "packaging",
+          "version": "26.4"
+        },
+        {
+          "name": "pip",
+          "version": "25.3"
+        },
+        {
+          "name": "pluggy",
+          "version": "1.7.0"
+        },
+        {
+          "name": "Pygments",
+          "version": "2.21.0"
+        },
+        {
+          "name": "pytest",
+          "version": "9.2.0"
+        }
+      ],
+      "selected": {
+        "setuptools": null,
+        "build": null,
+        "wheel": null,
+        "pytest": "9.2.0",
+        "numpy": "2.4.6"
+      },
+      "pyvenv_cfg": "home = C:\\Python314\ninclude-system-site-packages = false\nversion = 3.14.2\nexecutable = C:\\Python314\\python.exe\ncommand = C:\\Python314\\python.exe -m venv C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\n"
+    },
+    "sdist-build": {
+      "executable": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-build\\Scripts\\python.exe",
+      "prefix": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-build",
+      "base_prefix": "C:\\Python314",
+      "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=0, no_user_site=1, no_site=0, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "user_site_enabled": false,
+      "packages": [
+        {
+          "name": "build",
+          "version": "1.6.1"
+        },
+        {
+          "name": "colorama",
+          "version": "0.4.6"
+        },
+        {
+          "name": "packaging",
+          "version": "26.4"
+        },
+        {
+          "name": "pip",
+          "version": "25.3"
+        },
+        {
+          "name": "pyproject_hooks",
+          "version": "1.3.3"
+        },
+        {
+          "name": "setuptools",
+          "version": "84.2.1"
+        },
+        {
+          "name": "wheel",
+          "version": "0.48.0"
+        }
+      ],
+      "selected": {
+        "setuptools": "84.2.1",
+        "build": "1.6.1",
+        "wheel": "0.48.0",
+        "pytest": null,
+        "numpy": null
+      },
+      "pyvenv_cfg": "home = C:\\Python314\ninclude-system-site-packages = false\nversion = 3.14.2\nexecutable = C:\\Python314\\python.exe\ncommand = C:\\Python314\\python.exe -m venv C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-build\n"
+    },
+    "sdist-installed": {
+      "executable": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "prefix": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed",
+      "base_prefix": "C:\\Python314",
+      "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=0, no_user_site=1, no_site=0, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "user_site_enabled": false,
+      "packages": [
+        {
+          "name": "colorama",
+          "version": "0.4.6"
+        },
+        {
+          "name": "far-contracts",
+          "version": "0.1.0.dev0"
+        },
+        {
+          "name": "far-local-affect-detector",
+          "version": "0.1.0.dev0"
+        },
+        {
+          "name": "iniconfig",
+          "version": "2.3.1"
+        },
+        {
+          "name": "numpy",
+          "version": "2.4.6"
+        },
+        {
+          "name": "packaging",
+          "version": "26.4"
+        },
+        {
+          "name": "pip",
+          "version": "25.3"
+        },
+        {
+          "name": "pluggy",
+          "version": "1.7.0"
+        },
+        {
+          "name": "Pygments",
+          "version": "2.21.0"
+        },
+        {
+          "name": "pytest",
+          "version": "9.2.0"
+        }
+      ],
+      "selected": {
+        "setuptools": null,
+        "build": null,
+        "wheel": null,
+        "pytest": "9.2.0",
+        "numpy": "2.4.6"
+      },
+      "pyvenv_cfg": "home = C:\\Python314\ninclude-system-site-packages = false\nversion = 3.14.2\nexecutable = C:\\Python314\\python.exe\ncommand = C:\\Python314\\python.exe -m venv C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\n"
+    }
+  },
+  "global_after": {
+    "executable": "C:\\Python314\\python.exe",
+    "prefix": "C:\\Python314",
+    "base_prefix": "C:\\Python314",
+    "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=0, no_site=0, ignore_environment=0, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=0, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=False, int_max_str_digits=4300)",
+    "user_site_enabled": true,
+    "packages": [
+      {
+        "name": "annotated-types",
+        "version": "0.7.0"
+      },
+      {
+        "name": "anyio",
+        "version": "4.12.1"
+      },
+      {
+        "name": "astroid",
+        "version": "4.0.3"
+      },
+      {
+        "name": "audioop-lts",
+        "version": "0.2.2"
+      },
+      {
+        "name": "black",
+        "version": "26.1.0"
+      },
+      {
+        "name": "certifi",
+        "version": "2026.1.4"
+      },
+      {
+        "name": "cffi",
+        "version": "2.0.0"
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.4.4"
+      },
+      {
+        "name": "click",
+        "version": "8.3.1"
+      },
+      {
+        "name": "colorama",
+        "version": "0.4.6"
+      },
+      {
+        "name": "comtypes",
+        "version": "1.4.15"
+      },
+      {
+        "name": "cryptography",
+        "version": "46.0.4"
+      },
+      {
+        "name": "dill",
+        "version": "0.4.1"
+      },
+      {
+        "name": "distro",
+        "version": "1.9.0"
+      },
+      {
+        "name": "elevenlabs",
+        "version": "2.33.0"
+      },
+      {
+        "name": "google-ai-generativelanguage",
+        "version": "0.6.15"
+      },
+      {
+        "name": "google-api-core",
+        "version": "2.25.2"
+      },
+      {
+        "name": "google-api-python-client",
+        "version": "2.188.0"
+      },
+      {
+        "name": "google-auth",
+        "version": "2.49.0.dev0"
+      },
+      {
+        "name": "google-auth-httplib2",
+        "version": "0.3.0"
+      },
+      {
+        "name": "google-generativeai",
+        "version": "0.8.6"
+      },
+      {
+        "name": "googleapis-common-protos",
+        "version": "1.72.0"
+      },
+      {
+        "name": "grpcio",
+        "version": "1.76.0"
+      },
+      {
+        "name": "grpcio-status",
+        "version": "1.71.2"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "name": "httpcore",
+        "version": "1.0.9"
+      },
+      {
+        "name": "httplib2",
+        "version": "0.31.2"
+      },
+      {
+        "name": "httpx",
+        "version": "0.28.1"
+      },
+      {
+        "name": "idna",
+        "version": "3.11"
+      },
+      {
+        "name": "isort",
+        "version": "7.0.0"
+      },
+      {
+        "name": "jiter",
+        "version": "0.12.0"
+      },
+      {
+        "name": "mccabe",
+        "version": "0.7.0"
+      },
+      {
+        "name": "MouseInfo",
+        "version": "0.1.3"
+      },
+      {
+        "name": "mypy_extensions",
+        "version": "1.1.0"
+      },
+      {
+        "name": "neo4j",
+        "version": "6.1.0"
+      },
+      {
+        "name": "numpy",
+        "version": "2.4.6"
+      },
+      {
+        "name": "openai",
+        "version": "2.16.0"
+      },
+      {
+        "name": "packaging",
+        "version": "26.0"
+      },
+      {
+        "name": "pathspec",
+        "version": "1.0.4"
+      },
+      {
+        "name": "pip",
+        "version": "25.3"
+      },
+      {
+        "name": "platformdirs",
+        "version": "4.5.1"
+      },
+      {
+        "name": "proto-plus",
+        "version": "1.27.0"
+      },
+      {
+        "name": "protobuf",
+        "version": "5.29.5"
+      },
+      {
+        "name": "pyaes",
+        "version": "1.6.1"
+      },
+      {
+        "name": "pyasn1",
+        "version": "0.6.2"
+      },
+      {
+        "name": "pyasn1_modules",
+        "version": "0.4.2"
+      },
+      {
+        "name": "PyAutoGUI",
+        "version": "0.9.54"
+      },
+      {
+        "name": "pycparser",
+        "version": "3.0"
+      },
+      {
+        "name": "pydantic",
+        "version": "2.12.5"
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.41.5"
+      },
+      {
+        "name": "PyGetWindow",
+        "version": "0.0.9"
+      },
+      {
+        "name": "pylint",
+        "version": "4.0.4"
+      },
+      {
+        "name": "PyMsgBox",
+        "version": "2.0.1"
+      },
+      {
+        "name": "pyparsing",
+        "version": "3.3.2"
+      },
+      {
+        "name": "pyperclip",
+        "version": "1.11.0"
+      },
+      {
+        "name": "PyRect",
+        "version": "0.2.0"
+      },
+      {
+        "name": "PyScreeze",
+        "version": "1.0.1"
+      },
+      {
+        "name": "python-dotenv",
+        "version": "1.2.1"
+      },
+      {
+        "name": "pytokens",
+        "version": "0.4.0"
+      },
+      {
+        "name": "pytweening",
+        "version": "1.2.0"
+      },
+      {
+        "name": "pytz",
+        "version": "2025.2"
+      },
+      {
+        "name": "pywin32",
+        "version": "311"
+      },
+      {
+        "name": "pywinauto",
+        "version": "0.6.9"
+      },
+      {
+        "name": "requests",
+        "version": "2.32.5"
+      },
+      {
+        "name": "rsa",
+        "version": "4.9.1"
+      },
+      {
+        "name": "six",
+        "version": "1.17.0"
+      },
+      {
+        "name": "sniffio",
+        "version": "1.3.1"
+      },
+      {
+        "name": "sounddevice",
+        "version": "0.5.5"
+      },
+      {
+        "name": "SpeechRecognition",
+        "version": "3.14.5"
+      },
+      {
+        "name": "standard-aifc",
+        "version": "3.13.0"
+      },
+      {
+        "name": "standard-chunk",
+        "version": "3.13.0"
+      },
+      {
+        "name": "Telethon",
+        "version": "1.42.0"
+      },
+      {
+        "name": "tomlkit",
+        "version": "0.14.0"
+      },
+      {
+        "name": "tqdm",
+        "version": "4.67.1"
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.2"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.15.0"
+      },
+      {
+        "name": "uritemplate",
+        "version": "4.2.0"
+      },
+      {
+        "name": "urllib3",
+        "version": "2.6.3"
+      },
+      {
+        "name": "websockets",
+        "version": "16.0"
+      }
+    ],
+    "selected": {
+      "setuptools": null,
+      "build": null,
+      "wheel": null,
+      "pytest": null,
+      "numpy": "2.4.6"
+    }
+  },
+  "global_selected_packages_unchanged": true,
+  "scope": "Only newly created dedicated venvs receive installations; no existing development environment or OS policy changed."
+}

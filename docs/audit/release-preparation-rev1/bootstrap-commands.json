@@ -1,0 +1,32 @@
+[
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "-m",
+      "venv",
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build"
+    ],
+    "returncode": 0,
+    "wall": 16.379808800003957,
+    "log": "create-build-env.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "install",
+      "--disable-pip-version-check",
+      "--report",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\build-install-report.json",
+      "setuptools>=77",
+      "build>=1.2",
+      "wheel"
+    ],
+    "returncode": 1,
+    "wall": 11.213853300003393,
+    "log": "install-build-tools.log"
+  }
+]

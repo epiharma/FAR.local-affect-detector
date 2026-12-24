@@ -1,0 +1,74 @@
+{
+  "kind": "silence",
+  "baseline": false,
+  "clock": "incrementing structural Clock",
+  "source_fingerprints": {
+    "far_local_affect_detector.detector": "56e032266d7f92e9b3c18f0fd2dbbed54456bb2f1a56fe307cb1ef710dca1b49",
+    "far_local_affect_detector.profile": "bb32089203e6786ea0f19b22adbf2bf6679c78d41e8a15342a70a89ee7a59ea9",
+    "far_local_affect_detector._spectral": "597b9f154ab17ef8b4ce87473d8ff19357734b0585929b3736de96c260924ca9",
+    "far_contracts.sensory": "5133398fcebd905619bf12e947a4846ad8964ca427de41dcc1dd50a3d77b1f5b"
+  },
+  "limits": {
+    "max_channels": 4,
+    "max_input_duration_ns": 250000000,
+    "max_raw_lookback_duration_ns": 100000000,
+    "max_states_per_operation": 8192,
+    "max_logical_state_bytes": 50331648,
+    "max_identity_utf8_bytes": 192,
+    "max_integer_bits": 128,
+    "max_frequency_knots": 32
+  },
+  "channels": 4,
+  "seconds": 1,
+  "completed_frames": 48000,
+  "wall": 0.8626402000008966,
+  "cpu": 0.84375,
+  "rtf": 1.1592318558756718,
+  "states": 12480,
+  "latency_ms": {
+    "p50": 8.492249999108026,
+    "p95": 12.205500000709435,
+    "p99": 13.379653996598794,
+    "max": 13.820600004692096
+  },
+  "retained": {
+    "raw": 19200,
+    "values": 24,
+    "lanes": 4,
+    "active_gaps": 0,
+    "registration": true,
+    "owner_keys": [
+      "_clock",
+      "_detector_id",
+      "_frontier",
+      "_lanes",
+      "_last_time",
+      "_limits",
+      "_profile",
+      "_registration",
+      "_registration_charge",
+      "_sensor_id",
+      "_specs",
+      "_state",
+      "_timeline",
+      "_values"
+    ]
+  },
+  "checkpoints": [],
+  "traced_current_peak": null,
+  "exposure_error": null,
+  "exposure_onset": null,
+  "diagnostic_kind": "installed",
+  "repeat": 1,
+  "python": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+  "numpy_path": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\numpy\\__init__.py",
+  "module_path": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_local_affect_detector\\__init__.py",
+  "sys_path": [
+    "C:\\Python314\\python314.zip",
+    "C:\\Python314\\DLLs",
+    "C:\\Python314\\Lib",
+    "C:\\Python314",
+    "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed",
+    "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages"
+  ]
+}

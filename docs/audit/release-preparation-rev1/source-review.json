@@ -1,0 +1,82 @@
+[
+  {
+    "path": "FAR.intellectual-artifacts\\FAR-architecture-and-design-specification.md",
+    "exists": true,
+    "sha256": "cc00025049fb24fe5a1b89d848daa29f2305e457758f4a0ed71562c498ad6905"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\FAR-local-affect-streaming-state-simplification-design-rev1.md",
+    "exists": true,
+    "sha256": "19b448ecd67383a2fa32d472d96729199ff56f3a2a74d3f933b00913f59f51bf"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-24-FAR-clock-design.md",
+    "exists": true,
+    "sha256": "80c027379c4a8ca6d210640ec7cc29b5f5f441c7f7b60ac54ca20bb0ba1bcb79"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-architecture-simplification-rev1.md",
+    "exists": true,
+    "sha256": "f149f3666a51855d671e4d7cf73dcddafbfc1d407f40bc53adf40bd911159510"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\audio-pain-detector-simplified-architecture-audit-rev1.md",
+    "exists": true,
+    "sha256": "0f09971d43af9e249dc56fe449ae048da1746d483114d3ed5d2bb56f0bd822d1"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\README.md",
+    "exists": true,
+    "sha256": "7d104fb281af32b523fddb5916bd3db2ca29d0448826f665b4d2e5989a6d9884"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\independent\\independent-review.md",
+    "exists": true,
+    "sha256": "d0a5e9a414b66f880c0cc01c99ee21c14143f969654887a99231fc61554fc397"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\test-migration.json",
+    "exists": true,
+    "sha256": "49d1451af52164a6c076b726a5d3bd0887d96d9c9e39cac76466de47410d947d"
+  },
+  {
+    "path": "FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\integrity-verification.json",
+    "exists": true,
+    "sha256": "dbc30e4b72b03a04a420b74367a3df425a648b9e6203f313f01fbdcac4e41620"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\research\\case-studies\\FAR-research-case-study-001-architecture-driven-simplification.md",
+    "exists": true,
+    "sha256": "448fdbc1096cc00d3ece5d642b7fbb6ea56cabbb93693006e226cdf24c614440"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-26-FAR-local-affect-detectors-design-rev2.md",
+    "exists": true,
+    "sha256": "2b3dd2a927b87defc0ab04910f50c598403eb7b49948aff747b74cc53adb7db5"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-26-FAR-local-pain-bliss-design-rev1.md",
+    "exists": true,
+    "sha256": "8eabdc602efeefbc8e31f8bbaf7b86f48d0d43095afc1cb6285375e467c11ec1"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-27-FAR-local-affect-detectors-design-rev3.md",
+    "exists": true,
+    "sha256": "5c1f147234a3604b568e31f03b8c676a1784de0d817531649facf52566c93c8b"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-28-FAR-local-affect-detectors-design-rev4.md",
+    "exists": true,
+    "sha256": "05793ca1ea0631cbc64581846d6c625d46255bd7da984c9913b035f3fb7016a5"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-29-FAR-acoustic-pain-detector-algorithmic-specification-rev1.md",
+    "exists": true,
+    "sha256": "cadda26892c95c9ef61272ae5e2c7a6dcf0896ca1f65852d4b1d02466d6c691e"
+  },
+  {
+    "path": "FAR.intellectual-artifacts\\FAR.core\\docs\\design\\DESIGN-29-FAR-acoustic-pain-detector-implementation-readiness-review-rev1.md",
+    "exists": true,
+    "sha256": "1587720ab94348e97a63cde0274f4f0401ad66542a172370fa29dbad2f6be729"
+  }
+]

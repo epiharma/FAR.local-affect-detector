@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "counts": {
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xml_reported_tests": 24,
+    "subtest_passes": 0
+  },
+  "sys_path": [
+    "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-tests",
+    "C:\\Python314\\python314.zip",
+    "C:\\Python314\\DLLs",
+    "C:\\Python314\\Lib",
+    "C:\\Python314",
+    "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed",
+    "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages"
+  ],
+  "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+  "prefix": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed",
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "far-contracts": "0.1.0.dev0",
+    "far-local-affect-detector": "0.1.0.dev0",
+    "numpy": "2.4.6",
+    "pytest": "9.2.0"
+  },
+  "modules": {
+    "far_contracts.clock": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_contracts\\clock.py",
+      "sha256": "6a9aaf12a30a24c7d11036783ed01cc7633602f3055f7b0829bc8276f2e5a160"
+    },
+    "far_contracts.sensitivity": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_contracts\\sensitivity.py",
+      "sha256": "d2cf9881d8ba2c05c7ae34badf6561b5a970d7abf1e9de151f53177ad96d842d"
+    },
+    "far_contracts.sensory": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_contracts\\sensory.py",
+      "sha256": "5133398fcebd905619bf12e947a4846ad8964ca427de41dcc1dd50a3d77b1f5b"
+    },
+    "far_contracts": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_contracts\\__init__.py",
+      "sha256": "e342d0790d560956edf17709b31152daaed917cd8238bd93c12553a40c3fe6ab"
+    },
+    "far_local_affect_detector.contracts": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_local_affect_detector\\contracts.py",
+      "sha256": "5f459eb01791da6119775614598ed6f24874fabe094679c61e85ada4b16a7649"
+    },
+    "far_local_affect_detector.profile": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_local_affect_detector\\profile.py",
+      "sha256": "bb32089203e6786ea0f19b22adbf2bf6679c78d41e8a15342a70a89ee7a59ea9"
+    },
+    "far_local_affect_detector._spectral": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_local_affect_detector\\_spectral.py",
+      "sha256": "597b9f154ab17ef8b4ce87473d8ff19357734b0585929b3736de96c260924ca9"
+    },
+    "far_local_affect_detector.detector": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_local_affect_detector\\detector.py",
+      "sha256": "56e032266d7f92e9b3c18f0fd2dbbed54456bb2f1a56fe307cb1ef710dca1b49"
+    },
+    "far_local_affect_detector": {
+      "file": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Lib\\site-packages\\far_local_affect_detector\\__init__.py",
+      "sha256": "77b9f4e06ea82e4c8a0af6b28da0f4f293a0e913669d643e4b83341cf8f1892d"
+    }
+  },
+  "count_basis": "JUnit testcase nodes and pytest terminal top-level total; aggregate XML tests includes successful subtests in pytest9.2"
+}

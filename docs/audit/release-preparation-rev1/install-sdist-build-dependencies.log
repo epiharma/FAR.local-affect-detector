@@ -1,0 +1,10 @@
+Looking in links: c:\Users\xarma\Projects\FAR\FAR.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\setuptools-84.2.1-py3-none-any.whl
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\build-1.6.1-py3-none-any.whl
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\wheel-0.48.0-py3-none-any.whl
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\packaging-26.4-py3-none-any.whl (from build>=1.2)
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\pyproject_hooks-1.3.3-py3-none-any.whl (from build>=1.2)
+Processing c:\users\xarma\projects\far\far.local-affect-detector\docs\audit\release-preparation-rev1\wheelhouse\colorama-0.4.6-py2.py3-none-any.whl (from build>=1.2)
+Installing collected packages: setuptools, pyproject_hooks, packaging, colorama, wheel, build
+
+Successfully installed build-1.6.1 colorama-0.4.6 packaging-26.4 pyproject_hooks-1.3.3 setuptools-84.2.1 wheel-0.48.0

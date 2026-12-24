@@ -1,0 +1,68 @@
+[
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\throughput_diagnostic.py",
+      "source",
+      "0"
+    ],
+    "returncode": 0,
+    "wall": 1.2424173000035807
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\throughput_diagnostic.py",
+      "installed",
+      "0"
+    ],
+    "returncode": 0,
+    "wall": 1.2228189000015846
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\throughput_diagnostic.py",
+      "installed",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 1.4597283999974024
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\throughput_diagnostic.py",
+      "source",
+      "1"
+    ],
+    "returncode": 0,
+    "wall": 1.4525557999950252
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\throughput_diagnostic.py",
+      "source",
+      "2"
+    ],
+    "returncode": 0,
+    "wall": 1.1909259000021848
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\throughput_diagnostic.py",
+      "installed",
+      "2"
+    ],
+    "returncode": 0,
+    "wall": 1.2656158000027062
+  }
+]

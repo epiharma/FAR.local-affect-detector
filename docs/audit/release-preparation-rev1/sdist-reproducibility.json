@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "comparisons": [
+    {
+      "name": "far-contracts",
+      "production_files_equal": true,
+      "metadata_equal": true,
+      "requires_dist_equal": true,
+      "archive_equal": false
+    },
+    {
+      "name": "far-local-affect-detector",
+      "production_files_equal": true,
+      "metadata_equal": true,
+      "requires_dist_equal": true,
+      "archive_equal": false
+    }
+  ],
+  "criterion": "equal production content, metadata, dependencies and installed runtime tests; byte-identical zip archive not required"
+}

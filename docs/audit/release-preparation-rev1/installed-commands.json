@@ -1,0 +1,173 @@
+[
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed_suite.py",
+      "installed",
+      "contracts"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 4.741533599997638,
+    "log": "installed-contracts.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed_suite.py",
+      "installed",
+      "detector"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 7.041274899995187,
+    "log": "installed-detector.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed_suite.py",
+      "installed",
+      "independent"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 4.7573938999994425,
+    "log": "installed-independent.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\public_smoke.py",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\public-smoke.json"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 1.1078875000021071,
+    "log": "installed-public-smoke.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\runtime_fixture.py",
+      "long"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 21.19075029999658,
+    "log": "installed-long.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\runtime_fixture.py",
+      "stress"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 98.50010359999578,
+    "log": "installed-stress.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\runtime_fixture.py",
+      "bench",
+      "current",
+      "1",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\throughput-1.json"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 1.7301790999990772,
+    "log": "installed-throughput-1.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\runtime_fixture.py",
+      "bench",
+      "current",
+      "2",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\throughput-2.json"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 2.3208310999980313,
+    "log": "installed-throughput-2.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\runtime_fixture.py",
+      "bench",
+      "current",
+      "4",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed\\throughput-4.json"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\installed",
+    "returncode": 0,
+    "wall": 3.5385306000025594,
+    "log": "installed-throughput-4.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed_suite.py",
+      "sdist-installed",
+      "contracts"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\sdist-installed",
+    "returncode": 0,
+    "wall": 4.413273799997114,
+    "log": "sdist-installed-contracts.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed_suite.py",
+      "sdist-installed",
+      "detector"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\sdist-installed",
+    "returncode": 0,
+    "wall": 6.502363899999182,
+    "log": "sdist-installed-detector.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed_suite.py",
+      "sdist-installed",
+      "independent"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\sdist-installed",
+    "returncode": 0,
+    "wall": 4.884385999997903,
+    "log": "sdist-installed-independent.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\public_smoke.py",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\sdist-installed\\public-smoke.json"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\runtime-results\\sdist-installed",
+    "returncode": 0,
+    "wall": 1.0229355999981635,
+    "log": "sdist-installed-public-smoke.log"
+  }
+]

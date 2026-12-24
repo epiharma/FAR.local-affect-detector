@@ -1,0 +1,19 @@
+{
+  "dist/far_contracts-0.1.0.dev0-py3-none-any.whl": "01bcef2fefd4d65c77cc0eedd2a4b85e68427a590afec2cde5fcf927de39ee84",
+  "dist/far_contracts-0.1.0.dev0.tar.gz": "b720ad80d2387e395f3d0535adeb9ddf22f323cdbe5d53595bfbdd2db1cf7e5d",
+  "dist/far_local_affect_detector-0.1.0.dev0-py3-none-any.whl": "dbcbe64f2d8e5e798962852b7f69f0c7bc6f406c63187d76ef3cb2a9322fb172",
+  "dist/far_local_affect_detector-0.1.0.dev0.tar.gz": "fdc0a11a57aca5d7dc06f4fd8f0361bf784f94ad367ea00f6dbea788340023ac",
+  "rebuilt/far_contracts-0.1.0.dev0-py3-none-any.whl": "4069268db383e02258691ccfe41fd4a3e45c4abee322c13d4b5267ed60a90ce2",
+  "rebuilt/far_local_affect_detector-0.1.0.dev0-py3-none-any.whl": "ed3ce04855328230839482b6ffc7fc26b43dd0980235c6d2c5f0c267ec6d2520",
+  "wheelhouse/build-1.6.1-py3-none-any.whl": "ecd351a4be9d35a9eaaba244a7687143c9c7d4aea6ac964e7e7ddab20cbcf4e7",
+  "wheelhouse/colorama-0.4.6-py2.py3-none-any.whl": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+  "wheelhouse/iniconfig-2.3.1-py3-none-any.whl": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+  "wheelhouse/numpy-2.4.6-cp314-cp314-win_amd64.whl": "b507f5c4c1d508876d1819b6bf9a49d365b96320b5d4993426b33a23ca4b8261",
+  "wheelhouse/packaging-26.4-py3-none-any.whl": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+  "wheelhouse/pluggy-1.7.0-py3-none-any.whl": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+  "wheelhouse/pygments-2.21.0-py3-none-any.whl": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+  "wheelhouse/pyproject_hooks-1.3.3-py3-none-any.whl": "5fc53fdac9f7bd63fbcdc868fb5f90b4784d78a53a3d3388cd738b807441a20b",
+  "wheelhouse/pytest-9.2.0-py3-none-any.whl": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+  "wheelhouse/setuptools-84.2.1-py3-none-any.whl": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+  "wheelhouse/wheel-0.48.0-py3-none-any.whl": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "artifact": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\rebuilt\\far_contracts-0.1.0.dev0-py3-none-any.whl",
+    "sha256": "4069268db383e02258691ccfe41fd4a3e45c4abee322c13d4b5267ed60a90ce2",
+    "name": "far-contracts",
+    "version": "0.1.0.dev0",
+    "requires_python": ">=3.11",
+    "requires_dist": [
+      "build>=1.2; extra == \"dev\"",
+      "pytest>=8; extra == \"dev\"",
+      "ruff>=0.11; extra == \"dev\"",
+      "mypy>=1.15; extra == \"dev\""
+    ],
+    "files": {
+      "far_contracts/__init__.py": "e342d0790d560956edf17709b31152daaed917cd8238bd93c12553a40c3fe6ab",
+      "far_contracts/clock.py": "6a9aaf12a30a24c7d11036783ed01cc7633602f3055f7b0829bc8276f2e5a160",
+      "far_contracts/detector.py": "c54679748b0c5f5c46ad7c1c98d09c492840d097f76de844ca1684f996f8284c",
+      "far_contracts/py.typed": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "far_contracts/sensitivity.py": "d2cf9881d8ba2c05c7ae34badf6561b5a970d7abf1e9de151f53177ad96d842d",
+      "far_contracts/sensory.py": "5133398fcebd905619bf12e947a4846ad8964ca427de41dcc1dd50a3d77b1f5b",
+      "far_contracts-0.1.0.dev0.dist-info/licenses/LICENSE": "460b7caf80866a33ad6e6885301c7fb19f63c003aa7891ab65677773e9053c17",
+      "far_contracts-0.1.0.dev0.dist-info/METADATA": "0776576e8f36871d225fdf8df2c83955c63db7c692ad6ff6330ee16b08d2f69d",
+      "far_contracts-0.1.0.dev0.dist-info/WHEEL": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+      "far_contracts-0.1.0.dev0.dist-info/top_level.txt": "7bf1baeafba953b23cd2c7ab08fa90ffcdeffe45bdc842d541cb1d184f300606",
+      "far_contracts-0.1.0.dev0.dist-info/RECORD": "1430add1a8aa37b4185c8cdff019575f54c30a0688a785b13513e93afff1c320"
+    },
+    "prohibited_files": [],
+    "machine_paths": [],
+    "credential_markers": []
+  },
+  {
+    "artifact": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\rebuilt\\far_local_affect_detector-0.1.0.dev0-py3-none-any.whl",
+    "sha256": "ed3ce04855328230839482b6ffc7fc26b43dd0980235c6d2c5f0c267ec6d2520",
+    "name": "far-local-affect-detector",
+    "version": "0.1.0.dev0",
+    "requires_python": ">=3.11",
+    "requires_dist": [
+      "far-contracts==0.1.0.dev0",
+      "numpy>=1.26"
+    ],
+    "files": {
+      "far_local_affect_detector/__init__.py": "77b9f4e06ea82e4c8a0af6b28da0f4f293a0e913669d643e4b83341cf8f1892d",
+      "far_local_affect_detector/_spectral.py": "597b9f154ab17ef8b4ce87473d8ff19357734b0585929b3736de96c260924ca9",
+      "far_local_affect_detector/contracts.py": "5f459eb01791da6119775614598ed6f24874fabe094679c61e85ada4b16a7649",
+      "far_local_affect_detector/detector.py": "56e032266d7f92e9b3c18f0fd2dbbed54456bb2f1a56fe307cb1ef710dca1b49",
+      "far_local_affect_detector/profile.py": "bb32089203e6786ea0f19b22adbf2bf6679c78d41e8a15342a70a89ee7a59ea9",
+      "far_local_affect_detector/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "far_local_affect_detector-0.1.0.dev0.dist-info/METADATA": "9945d98bbf568903cdc26599acf7b144b0f063c134119fa12c34719106ab01a9",
+      "far_local_affect_detector-0.1.0.dev0.dist-info/WHEEL": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+      "far_local_affect_detector-0.1.0.dev0.dist-info/top_level.txt": "6555f4d5d93d7a84de2ecc850ad98669772c0da7259d5ae3026bbab0b9be418a",
+      "far_local_affect_detector-0.1.0.dev0.dist-info/RECORD": "9187b2dc566f0e9cc5e0215bc2e9f1a1a91bc8f55d0dd9fad3ac828c66de1714"
+    },
+    "prohibited_files": [],
+    "machine_paths": [],
+    "credential_markers": []
+  }
+]

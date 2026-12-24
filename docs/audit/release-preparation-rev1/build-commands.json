@@ -1,0 +1,322 @@
+[
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "freeze",
+      "--all"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 1.7878557000003639,
+    "log": "build-freeze.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--sdist",
+      "--wheel",
+      "--outdir",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\dist",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\projects\\FAR.contracts"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 10.045141199996579,
+    "log": "build-FAR.contracts.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\build\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--sdist",
+      "--wheel",
+      "--outdir",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\dist",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\projects\\FAR.local-affect-detector"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 9.915693899994949,
+    "log": "build-FAR.local-affect-detector.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "-m",
+      "venv",
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 16.233727999999246,
+    "log": "create-installed.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--find-links",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\wheelhouse",
+      "--report",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed-dependency-report.json",
+      "numpy==2.4.6",
+      "pytest>=8"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 27.255804700005683,
+    "log": "install-installed-dependencies.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "freeze",
+      "--all"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 1.8952868999986094,
+    "log": "installed-freeze.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--no-deps",
+      "--report",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed-contracts-report.json",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\dist\\far_contracts-0.1.0.dev0-py3-none-any.whl"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 3.873841700005869,
+    "log": "installed-contracts.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--no-deps",
+      "--report",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\installed-detector-report.json",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\dist\\far_local_affect_detector-0.1.0.dev0-py3-none-any.whl"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 3.8061431999958586,
+    "log": "installed-detector.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 2.223379600000044,
+    "log": "installed-pip-check.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "-m",
+      "venv",
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-build"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 16.275079899998673,
+    "log": "create-sdist-build.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-build\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--find-links",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\wheelhouse",
+      "--report",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\sdist-build-dependency-report.json",
+      "setuptools>=77",
+      "build>=1.2",
+      "wheel"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 11.011773099999118,
+    "log": "install-sdist-build-dependencies.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-build\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "freeze",
+      "--all"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 2.0112160999997286,
+    "log": "sdist-build-freeze.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-build\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--wheel",
+      "--outdir",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\rebuilt",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\extracted\\far_contracts-0.1.0.dev0\\far_contracts-0.1.0.dev0"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 5.979115500005719,
+    "log": "rebuild-far_contracts-0.1.0.dev0.tar.gz.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-build\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--wheel",
+      "--outdir",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\rebuilt",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\extracted\\far_local_affect_detector-0.1.0.dev0\\far_local_affect_detector-0.1.0.dev0"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 5.9370468000051915,
+    "log": "rebuild-far_local_affect_detector-0.1.0.dev0.tar.gz.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "-m",
+      "venv",
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 16.336506200001168,
+    "log": "create-sdist-installed.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--find-links",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\wheelhouse",
+      "--report",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\sdist-installed-dependency-report.json",
+      "numpy==2.4.6",
+      "pytest>=8"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 26.594473699995433,
+    "log": "install-sdist-installed-dependencies.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "freeze",
+      "--all"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 1.8237547999960952,
+    "log": "sdist-installed-freeze.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--no-deps",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\rebuilt\\far_contracts-0.1.0.dev0-py3-none-any.whl"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 3.981938799995987,
+    "log": "sdist-install-far_contracts-0.1.0.dev0-py3-none-any.whl.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--no-deps",
+      "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1\\rebuilt\\far_local_affect_detector-0.1.0.dev0-py3-none-any.whl"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 4.031361099994683,
+    "log": "sdist-install-far_local_affect_detector-0.1.0.dev0-py3-none-any.whl.log"
+  },
+  {
+    "command": [
+      "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Scripts\\python.exe",
+      "-I",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "cwd": "C:\\Users\\xarma\\Projects\\FAR\\FAR.local-affect-detector\\docs\\audit\\release-preparation-rev1",
+    "returncode": 0,
+    "wall": 2.1793949999992037,
+    "log": "sdist-pip-check.log"
+  }
+]

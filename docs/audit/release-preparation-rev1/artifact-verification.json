@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "wheels": 2,
+  "sdists": 2,
+  "independent_rebuilt_wheels": 2,
+  "clean_runtime_environments": 2,
+  "contract_tests_each": 24,
+  "detector_top_level_tests_each": 23,
+  "detector_subtest_passes_each": 15,
+  "reviewer_authored_runtime_probes_each": 20,
+  "installed_full_exposure": true,
+  "installed_full_stress": true,
+  "production_content_unchanged": true,
+  "global_tools_still_absent": true,
+  "metadata_versions_unchanged": true,
+  "links_checked": 13,
+  "commit_plan_excludes_generated_binaries": true,
+  "staging_commit_push_publication": false
+}

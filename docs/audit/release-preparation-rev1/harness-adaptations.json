@@ -1,0 +1,16 @@
+[
+  {
+    "original": "FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\independent\\audit.py",
+    "sha256": "0d3cf6c44828adf2c3450277955d855418a19ee2229abae6c839855535c77db4",
+    "copy": "test_independent.py",
+    "changes": "Removed checkout sys.path insertions; asserted production modules under isolated sys.prefix; test/fixture bodies unchanged.",
+    "diff": "--- \n+++ \n@@ -16,10 +16,11 @@\n \n HERE=Path(__file__).resolve().parent\n ROOT=HERE.parents[4]\n-sys.path[:0]=[str(ROOT/p/'src') for p in ('FAR.contracts','FAR.local-affect-detector')]\n import numpy as np\n import far_contracts as fc\n import far_local_affect_detector as lad\n+assert Path(fc.__file__).resolve().is_relative_to(Path(sys.prefix).resolve()), 'contracts source leakage'\n+assert Path(lad.__file__).resolve().is_relative_to(Path(sys.prefix).resolve()), 'detector source leakage'\n \n class AuditClock:\n     def __init__(self):self._timeline=uuid4();self.tick=100;self.calls=[]\n"
+  },
+  {
+    "original": "FAR.local-affect-detector\\docs\\audit\\simplification-rev1\\verify.py",
+    "sha256": "c420055837a6b4f16b385e956e1dc018e9be085ff8f806efb9e9b442acf18452",
+    "copy": "runtime_fixture.py",
+    "changes": "Removed checkout sys.path insertions; asserted production modules under isolated sys.prefix; test/fixture bodies unchanged.",
+    "diff": "--- \n+++ \n@@ -6,9 +6,10 @@\n import numpy as np\n BASE=Path(__file__).resolve().parent;ROOT=BASE.parents[3]\n mode=sys.argv[1];old=len(sys.argv)>2 and sys.argv[2]=='baseline'\n-sys.path[:0]=[str(BASE/'source') if old else str(ROOT/'FAR.contracts/src'),str(BASE/'source') if old else str(ROOT/'FAR.local-affect-detector/src')]\n import far_contracts as fc\n import far_local_affect_detector as lad\n+assert Path(fc.__file__).resolve().is_relative_to(Path(sys.prefix).resolve()), 'contracts source leakage'\n+assert Path(lad.__file__).resolve().is_relative_to(Path(sys.prefix).resolve()), 'detector source leakage'\n from far_local_affect_detector.detector import MechanismId\n class Clock:\n     timeline_id=UUID(int=1)\n@@ -21,7 +22,6 @@\n     if flat:p=replace(p,frequency=replace(p.frequency,knots_hz_gain_db=((100.,0.),(22000.,0.))))\n     clock=Clock()\n     if mode=='bench-agent':\n-        sys.path.insert(0,str(ROOT/'FAR.clock/src'))\n         from far_clock import AgentClock,ManualTimeSource\n         owner=AgentClock(ManualTimeSource());owner.start();clock=owner.view\n     r=fc.AudioRegistration('synthetic','session','epoch','adc',48000,ids)\n"
+  }
+]

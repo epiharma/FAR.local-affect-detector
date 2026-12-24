@@ -1,0 +1,19 @@
+{
+  "FAR.contracts\\src\\far_contracts\\clock.py": true,
+  "FAR.contracts\\src\\far_contracts\\detector.py": true,
+  "FAR.contracts\\src\\far_contracts\\py.typed": true,
+  "FAR.contracts\\src\\far_contracts\\sensitivity.py": true,
+  "FAR.contracts\\src\\far_contracts\\sensory.py": true,
+  "FAR.contracts\\src\\far_contracts\\__init__.py": true,
+  "FAR.contracts\\src\\far_contracts.egg-info\\dependency_links.txt": true,
+  "FAR.contracts\\src\\far_contracts.egg-info\\PKG-INFO": true,
+  "FAR.contracts\\src\\far_contracts.egg-info\\requires.txt": true,
+  "FAR.contracts\\src\\far_contracts.egg-info\\SOURCES.txt": true,
+  "FAR.contracts\\src\\far_contracts.egg-info\\top_level.txt": true,
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\contracts.py": true,
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\detector.py": true,
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\profile.py": true,
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\py.typed": true,
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\_spectral.py": true,
+  "FAR.local-affect-detector\\src\\far_local_affect_detector\\__init__.py": true
+}

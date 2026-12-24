@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "zero_states": 300,
+  "none_states": 23,
+  "positive_states": 23,
+  "clock": "contract-compliant deterministic Clock; no extra FAR implementation dependency",
+  "import_paths": {
+    "far_contracts": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Lib\\site-packages\\far_contracts\\__init__.py",
+    "far_local_affect_detector": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Lib\\site-packages\\far_local_affect_detector\\__init__.py",
+    "numpy": "C:\\Users\\xarma\\Projects\\FAR\\.verification-envs\\release-preparation-rev1\\sdist-installed\\Lib\\site-packages\\numpy\\__init__.py"
+  }
+}
